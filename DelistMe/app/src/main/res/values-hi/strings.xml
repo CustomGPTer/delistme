@@ -28,6 +28,8 @@
     <string name="no_browser">इस फ़ोन पर ऐसा कोई ब्राउज़र नहीं है जो यह पेज खोल सके।</string>
     <string name="no_mail">इस फ़ोन पर कोई ईमेल ऐप सेट नहीं है। आप पत्र कॉपी कर सकते हैं।</string>
     <string name="copied_letter">पत्र कॉपी हो गया।</string>
+    <string name="full_title">यह सहेजा नहीं जा सका</string>
+    <string name="full_body">हो सकता है फ़ोन में जगह न बची हो। थोड़ी जगह खाली करें, फिर ऐप में कुछ बदलें ताकि सब कुछ सहेजा जा सके। पहले ऐप बंद किया तो आख़िरी बदलाव खो जाएँगे।</string>
     <string name="tagline">अपना नाम वापस पाएँ।</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">आप</string>
@@ -533,6 +535,7 @@
     <string name="con_address">ईमेल पता</string>
     <string name="con_password">ऐप पासवर्ड</string>
     <string name="con_password_hint">ख़ाली जगह से फ़र्क़ नहीं पड़ता</string>
+    <string name="con_password_bad">यहाँ सिर्फ़ सादे अंग्रेज़ी अक्षर, अंक और चिह्न चलते हैं। पासवर्ड जाँचें।</string>
     <string name="con_paste_go">पेस्ट करें</string>
     <string name="con_imap">आने वाली मेल का सर्वर (IMAP)</string>
     <string name="con_imap_hint">जैसे imap.example.com</string>

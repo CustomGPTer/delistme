@@ -24,6 +24,8 @@ d_dob|Tanggal lahir
 no_browser|Tidak ada browser di ponsel ini yang bisa membuka halaman tersebut.
 no_mail|Tidak ada aplikasi email di ponsel ini. Anda bisa menyalin suratnya.
 copied_letter|Surat disalin.
+full_title|Tidak bisa disimpan
+full_body|Penyimpanan ponsel mungkin penuh. Kosongkan sedikit ruang, lalu ubah sesuatu di aplikasi agar semuanya tersimpan. Jika aplikasi ditutup lebih dulu, perubahan terakhir akan hilang.
 tagline|Ambil kembali nama Anda.
 opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
 opening_you|Anda
@@ -529,6 +531,7 @@ con_paste|Langkah 2: tambahkan di sini
 con_address|Alamat email
 con_password|Sandi aplikasi
 con_password_hint|Spasi tidak masalah
+con_password_bad|Di sini hanya huruf, angka, dan simbol biasa yang bisa dipakai. Periksa kata sandinya.
 con_paste_go|Tempel
 con_imap|Server email masuk (IMAP)
 con_imap_hint|Misalnya imap.example.com

@@ -55,7 +55,8 @@ object PhoneCheck {
         @Suppress("DEPRECATION") (if (Build.VERSION.SDK_INT >= 30) m.canAuthenticate(Authenticators.BIOMETRIC_STRONG) else m.canAuthenticate()) == android.hardware.biometrics.BiometricManager.BIOMETRIC_SUCCESS
     } catch (_: Exception) { false }
 
-    fun cancel() { active?.cancel(); active = null }
+    /** Also ends the extra time the prompt was given, or the app would stay open long after the user left it. */
+    fun cancel() { active?.cancel(); active = null; Lock.release() }
 
     /** Fingerprint, face or phone PIN. Used when the app lock follows the phone. */
     fun ask(a: Activity, done: (Boolean) -> Unit) {
@@ -92,6 +93,6 @@ object PhoneCheck {
             override fun onAuthenticationSucceeded(r: BiometricPrompt.AuthenticationResult) { if (active === signal) { active = null; Lock.release(); done(true, r.cryptoObject?.cipher) } }
             override fun onAuthenticationError(code: Int, m: CharSequence) { if (active === signal) { active = null; Lock.release(); done(false, null) } }
         }
-        try { b.setConfirmationRequired(false).build().let { if (cipher == null) it.authenticate(signal, a.mainExecutor, back) else it.authenticate(BiometricPrompt.CryptoObject(cipher), signal, a.mainExecutor, back) } } catch (_: Exception) { active = null; done(false, null) }
+        try { b.setConfirmationRequired(false).build().let { if (cipher == null) it.authenticate(signal, a.mainExecutor, back) else it.authenticate(BiometricPrompt.CryptoObject(cipher), signal, a.mainExecutor, back) } } catch (_: Exception) { active = null; Lock.release(); done(false, null) }
     }
 }

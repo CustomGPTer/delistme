@@ -76,7 +76,7 @@ fun OptOutScreen(nav: Nav) {
 /** How to cover what a firm doesn't need on a photo of ID, using Torus Gallery exactly as it is. */
 @Composable
 fun IdHelpScreen(nav: Nav) {
-    val p = P; val c = LocalContext.current; val open = remember { c.packageManager.getLaunchIntentForPackage("uk.jj.torusgallery") }; var note by remember { mutableStateOf<Int?>(null) }
+    val p = P; val c = LocalContext.current; val open = remember(Now.visits) { c.packageManager.getLaunchIntentForPackage("uk.jj.torusgallery") }; var note by remember { mutableStateOf<Int?>(null) }
     Page(s(R.string.id_title), nav::back, bottom = { PrimaryButton(s(if (open != null) R.string.id_open else R.string.id_get), icon = if (open != null) Icons.Rounded.Photo else Icons.Rounded.Download) { if (!(if (open != null) c.go(open) else c.openPage("https://torusapps.com/torus-gallery/"))) note = R.string.no_browser } }) {
         Text(s(R.string.id_body), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 12.dp, bottom = 16.dp))
         GlassCard(tint = p.mint) { Text(s(R.string.id_first), style = MaterialTheme.typography.titleMedium); Text(s(R.string.id_first_b), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp)) }

@@ -24,6 +24,8 @@ d_dob|Geburtsdatum
 no_browser|Auf diesem Handy gibt es keinen Browser, der die Seite öffnen kann.
 no_mail|Auf diesem Handy ist keine E-Mail-App eingerichtet. Du kannst den Brief stattdessen kopieren.
 copied_letter|Brief kopiert.
+full_title|Das konnte nicht gespeichert werden
+full_body|Vielleicht ist der Speicher voll. Schaffe etwas Platz und ändere dann etwas in der App, damit alles gespeichert wird. Schließt du die App vorher, gehen die letzten Änderungen verloren.
 tagline|Hol dir deinen Namen zurück.
 opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
 opening_you|Du
@@ -529,6 +531,7 @@ con_paste|Schritt 2: hier eintragen
 con_address|E-Mail-Adresse
 con_password|App-Passwort
 con_password_hint|Leerzeichen sind egal
+con_password_bad|Hier gehen nur einfache Buchstaben, Ziffern und Zeichen. Prüfe das Passwort.
 con_paste_go|Einfügen
 con_imap|Posteingangsserver (IMAP)
 con_imap_hint|Zum Beispiel imap.example.com

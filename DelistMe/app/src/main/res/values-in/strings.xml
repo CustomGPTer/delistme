@@ -28,6 +28,8 @@
     <string name="no_browser">Tidak ada browser di ponsel ini yang bisa membuka halaman tersebut.</string>
     <string name="no_mail">Tidak ada aplikasi email di ponsel ini. Anda bisa menyalin suratnya.</string>
     <string name="copied_letter">Surat disalin.</string>
+    <string name="full_title">Tidak bisa disimpan</string>
+    <string name="full_body">Penyimpanan ponsel mungkin penuh. Kosongkan sedikit ruang, lalu ubah sesuatu di aplikasi agar semuanya tersimpan. Jika aplikasi ditutup lebih dulu, perubahan terakhir akan hilang.</string>
     <string name="tagline">Ambil kembali nama Anda.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Anda</string>
@@ -533,6 +535,7 @@
     <string name="con_address">Alamat email</string>
     <string name="con_password">Sandi aplikasi</string>
     <string name="con_password_hint">Spasi tidak masalah</string>
+    <string name="con_password_bad">Di sini hanya huruf, angka, dan simbol biasa yang bisa dipakai. Periksa kata sandinya.</string>
     <string name="con_paste_go">Tempel</string>
     <string name="con_imap">Server email masuk (IMAP)</string>
     <string name="con_imap_hint">Misalnya imap.example.com</string>

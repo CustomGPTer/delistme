@@ -28,6 +28,7 @@ import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -41,8 +42,10 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
@@ -53,6 +56,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -119,7 +123,7 @@ fun ButtonPair(modifier: Modifier = Modifier, content: @Composable () -> Unit) =
 /** A one-line label that gets slightly smaller if it wouldn't fit, rather than losing its end. */
 @Composable
 fun FitLabel(text: String, style: TextStyle, colour: Color) {
-    var size by remember(text, style) { mutableFloatStateOf(1f) }
+    var size by remember(text, style, LocalDensity.current) { mutableFloatStateOf(1f) }
     Text(text, style = style.copy(fontSize = style.fontSize * size), color = colour, maxLines = 1, softWrap = false, onTextLayout = { if (it.hasVisualOverflow && size > 0.62f) size -= 0.04f })
 }
 
@@ -150,11 +154,19 @@ fun SectionLabel(text: String, modifier: Modifier = Modifier) = Text(text, style
 @Composable
 fun IconTile(icon: ImageVector, tint: Color = P.mint, size: Dp = 42.dp) = Box(Modifier.size(size).clip(RoundedCornerShape(size * 0.32f)).background(tint.copy(alpha = 0.15f)), contentAlignment = Alignment.Center) { Icon(icon, null, tint = tint, modifier = Modifier.size(size * 0.52f)) }
 
+/** Words inside a ring, circle or tile of a fixed size stop growing at 1.3 times, or the largest text sizes would push them out of it. */
+@Composable
+fun InShape(content: @Composable () -> Unit) { val d = LocalDensity.current; CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1.3f)), content = content) }
+
+/** Two boxes side by side, or one above the other with the largest text sizes. */
+@Composable
+fun FieldPair(first: Float, a: @Composable (Modifier) -> Unit, b: @Composable (Modifier) -> Unit) = if (LocalDensity.current.fontScale > 1.5f) Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { a(Modifier); b(Modifier) } else Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { a(Modifier.weight(first)); b(Modifier.weight(1f)) }
+
 /** A firm's initials in a soft tile. Real logos are never used, so nothing looks like it comes from the firm. */
 @Composable
 fun Monogram(name: String, tint: Color, size: Dp = 46.dp) = Box(Modifier.size(size).clip(RoundedCornerShape(size * 0.32f)).background(Brush.linearGradient(listOf(tint.copy(alpha = 0.26f), tint.copy(alpha = 0.10f)))), contentAlignment = Alignment.Center) {
-    val s = name.split(' ', '.', '&').filter { it.isNotBlank() }.let { w -> if (w.size > 1 && w[1].first().isUpperCase()) "${w[0].first()}${w[1].first()}" else w[0].take(if (w[0].first().isDigit()) 3 else 1) }.uppercase()
-    Text(s, fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = (size.value * if (s.length > 2) 0.29f else 0.37f).sp, color = tint)
+    val s = name.split(' ', '.', '&').filter { it.isNotBlank() }.let { w -> if (w.isEmpty()) name.trim().take(1) else if (w.size > 1 && w[1].first().isUpperCase()) "${w[0].first()}${w[1].first()}" else w[0].take(if (w[0].first().isDigit()) 3 else 1) }.uppercase()
+    InShape { Text(s, fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = (size.value * if (s.length > 2) 0.29f else 0.37f).sp, color = tint) }
 }
 
 @Composable
@@ -204,9 +216,10 @@ fun SecretField(value: String, onChange: (String) -> Unit, label: String, modifi
 fun Confirm(title: String, text: String, yes: String, onNo: () -> Unit, colour: Color = P.mint, onYes: () -> Unit) = AlertDialog(onNo, { TextButton(onYes) { Text(yes, color = colour, style = MaterialTheme.typography.labelLarge) } }, dismissButton = { TextButton(onNo) { Text(stringResource(R.string.cancel), color = P.text, style = MaterialTheme.typography.labelLarge) } },
     title = { Text(title, style = MaterialTheme.typography.headlineSmall) }, text = { Text(text, style = MaterialTheme.typography.bodyMedium) }, containerColor = P.solid)
 
+/** A switch. [label] is what a screen reader calls it. */
 @Composable
-fun Toggle(on: Boolean, onChange: (Boolean) -> Unit) { val p = P
-    Switch(on, onChange, colors = SwitchDefaults.colors(checkedThumbColor = p.onMint, checkedTrackColor = p.mint, checkedBorderColor = p.mint, uncheckedThumbColor = p.muted, uncheckedTrackColor = Color.Transparent, uncheckedBorderColor = p.faint)) }
+fun Toggle(on: Boolean, label: String, onChange: (Boolean) -> Unit) { val p = P
+    Switch(on, onChange, Modifier.semantics { contentDescription = label }, colors = SwitchDefaults.colors(checkedThumbColor = p.onMint, checkedTrackColor = p.mint, checkedBorderColor = p.mint, uncheckedThumbColor = p.muted, uncheckedTrackColor = Color.Transparent, uncheckedBorderColor = p.faint)) }
 
 /** A scrolling page with an optional back arrow and a button area that stays put at the bottom. */
 @Composable
@@ -217,7 +230,8 @@ fun Page(title: String?, onBack: (() -> Unit)? = null, bottom: (@Composable Colu
             if (title != null) Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 4.dp).semantics { heading() })
         }
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
-            Column(Modifier.widthIn(max = MaxWidth).fillMaxWidth().padding(horizontal = 20.dp)) {
+            // Without a button area below, the page itself has to end above the phone's own buttons.
+            Column(Modifier.widthIn(max = MaxWidth).fillMaxWidth().padding(horizontal = 20.dp).then(if (bottom == null) Modifier.windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom)) else Modifier)) {
                 if (onBack == null && title != null) Text(title, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 20.dp, bottom = 6.dp).semantics { heading() })
                 content(); Spacer(Modifier.height(24.dp))
             }

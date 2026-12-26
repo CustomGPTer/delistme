@@ -24,6 +24,8 @@ d_dob|Fecha de nacimiento
 no_browser|En este teléfono no hay ningún navegador que pueda abrir la página.
 no_mail|No hay ninguna app de correo configurada en este teléfono. Puedes copiar la carta.
 copied_letter|Carta copiada.
+full_title|No se ha podido guardar
+full_body|Puede que el teléfono esté lleno. Libera espacio y luego cambia algo en la app para que se guarde todo. Si cierras la app antes, perderás los últimos cambios.
 tagline|Recupera tu nombre.
 opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
 opening_you|Tú
@@ -529,6 +531,7 @@ con_paste|Paso 2: añádela aquí
 con_address|Correo electrónico
 con_password|Contraseña de aplicación
 con_password_hint|Los espacios no importan
+con_password_bad|Aquí solo valen letras, números y símbolos básicos. Revisa la contraseña.
 con_paste_go|Pegar
 con_imap|Servidor de entrada (IMAP)
 con_imap_hint|Por ejemplo imap.example.com

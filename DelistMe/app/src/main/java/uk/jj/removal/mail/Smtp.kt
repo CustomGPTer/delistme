@@ -37,7 +37,7 @@ internal class Smtp(private val m: Mail) : Closeable {
 
     /** Returns only once the provider has accepted the letter. */
     fun send(name: String, l: Letter) {
-        require(ADDRESS.matches(l.to) && ADDRESS.matches(m.address)) { "Not an email address" }
+        require(ADDRESS.matches(l.to) && ADDRESS.matches(m.address)) { "Not an email address" }; Net.check()
         try { w.send("MAIL FROM:<${m.address}>"); reply(250); w.send("RCPT TO:<${l.to}>"); reply(250); w.send("DATA"); reply(354) } catch (e: MailError) { if (e.why == MailError.Why.REFUSED) runCatching { w.send("RSET"); reply(250) }; throw e }
         w.raw(compose(m.address, name, l).lines().joinToString("\r\n") { if (it.startsWith(".")) ".$it" else it }.toByteArray(Charsets.US_ASCII)); w.raw("\r\n.\r\n".toByteArray()); reply(250)
     }

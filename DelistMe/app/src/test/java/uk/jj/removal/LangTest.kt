@@ -84,12 +84,14 @@ class LangTest(private val tag: String) : Samples() {
         Lang.settle(rule.activity); rule.setContent { RemovalTheme(at % 2 == 0) { if (at >= 0) key(at) { all[at].content() } } }
         all.forEachIndexed { i, look ->
             uk.jj.removal.ui.mail.Post.clear(); Repo.incoming = null; rule.runOnUiThread { Repo.preview(look.state, firms); look.before(); at = i }
-            rule.mainClock.advanceTimeBy(1500); rule.waitForIdle(); problems().forEach { bad += "$tag $size ${look.name}: $it" }
+            rule.mainClock.advanceTimeBy(1500); rule.waitForIdle(); problems().filter { size != "largest" || it.startsWith("cut") }.forEach { bad += "$tag $size ${look.name}: $it" }
             if (size == "phone") { val v = rule.activity.window.decorView; val b = Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888); rule.runOnUiThread { v.draw(Canvas(b)) }; File(out, "${tag}_${"%02d".format(i)}_${look.name}.png").outputStream().use { b.compress(Bitmap.CompressFormat.PNG, 90, it) } }
         }
         Repo.incoming = null; File(out, "problems_${tag}_$size.txt").writeText(bad.joinToString("\n") + "\n"); assertTrue(bad.joinToString("\n", "\n"), bad.isEmpty())
     }
     @Test @Config(qualifiers = "w400dp-h860dp-xhdpi") fun phone() = check("phone")
     @Test @Config(qualifiers = "w360dp-h640dp-xhdpi", fontScale = 1.3f) fun smallPhoneBigText() = check("small")
+    /** At twice the size, long words may have to break, but nothing may be lost. */
+    @Test @Config(qualifiers = "w360dp-h640dp-xhdpi", fontScale = 2f) fun largestText() = check("largest")
     @Test @Config(qualifiers = "w1280dp-h800dp-land-mdpi") fun tablet() = check("tablet")
 }

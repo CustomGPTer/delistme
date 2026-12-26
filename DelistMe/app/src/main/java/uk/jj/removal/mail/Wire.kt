@@ -9,6 +9,7 @@ import java.io.Closeable
 import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream
+import java.net.IDN
 import java.net.InetSocketAddress
 import java.net.Socket
 import javax.net.ssl.SSLSocket
@@ -28,10 +29,14 @@ object Net {
     /** Swapped only by the tests, to trust their own mail server. */
     @Volatile internal var tls: SSLSocketFactory? = null
 
+    /** Asked before each letter and each question to the server, so turning the switch off also stops work that's under way. */
+    fun check() { if (!on()) throw MailError(MailError.Why.SWITCHED_OFF, "The internet switch is off") }
     fun connect(host: String, port: Int): Socket {
-        if (!on()) throw MailError(MailError.Why.SWITCHED_OFF, "The internet switch is off")
+        check()
         return try { Socket().apply { tcpNoDelay = true; soTimeout = 45_000; connect(InetSocketAddress(host, port), 20_000) } } catch (e: IOException) { throw MailError(MailError.Why.OFFLINE, "No connection to $host", e) }
     }
+    /** An address as mail servers write it, where "müller.de" is "xn--mller-kva.de". Null if it can't be written that way. */
+    fun plain(a: String): String? = try { (if ('@' in a) a else IDN.toASCII(a, IDN.ALLOW_UNASSIGNED)).takeIf { x -> x.isNotEmpty() && x.all { it.code in 33..126 } } } catch (_: IllegalArgumentException) { null }
     fun secure(s: Socket, host: String, port: Int): SSLSocket {
         val f = tls ?: SSLSocketFactory.getDefault() as SSLSocketFactory
         try {

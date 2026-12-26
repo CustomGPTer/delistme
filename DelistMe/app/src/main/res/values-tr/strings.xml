@@ -28,6 +28,8 @@
     <string name="no_browser">Bu telefonda sayfayı açabilecek bir tarayıcı yok.</string>
     <string name="no_mail">Bu telefonda kurulu e-posta uygulaması yok. Mektubu kopyalayabilirsiniz.</string>
     <string name="copied_letter">Mektup kopyalandı.</string>
+    <string name="full_title">Kaydedilemedi</string>
+    <string name="full_body">Telefonunuz dolmuş olabilir. Biraz yer açın, sonra her şeyin kaydedilmesi için uygulamada bir şeyi değiştirin. Uygulamayı önce kapatırsanız son değişiklikleriniz kaybolur.</string>
     <string name="tagline">Adınızı geri alın.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Siz</string>
@@ -533,6 +535,7 @@
     <string name="con_address">E-posta adresi</string>
     <string name="con_password">Uygulama şifresi</string>
     <string name="con_password_hint">Boşluklar önemli değil</string>
+    <string name="con_password_bad">Burada yalnızca basit harfler, rakamlar ve simgeler kullanılabilir. Parolayı kontrol edin.</string>
     <string name="con_paste_go">Yapıştır</string>
     <string name="con_imap">Gelen posta sunucusu (IMAP)</string>
     <string name="con_imap_hint">Örneğin imap.example.com</string>

@@ -51,7 +51,7 @@ fun InternetScreen(nav: Nav) {
         GlassCard(Modifier.padding(top = 12.dp), tint = if (st.online) p.peri else p.mint) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) { Text(s(R.string.net_switch), style = MaterialTheme.typography.titleLarge); Text(s(if (!st.online) R.string.net_off else if (m == null) R.string.net_on_empty else R.string.net_on), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp)) }
-                Spacer(Modifier.width(12.dp)); Toggle(st.online) { on -> Repo.update { it.copy(online = on) }; Post.clear() }
+                Spacer(Modifier.width(12.dp)); Toggle(st.online, s(R.string.net_switch)) { on -> Repo.update { it.copy(online = on) }; Post.clear() }
             }
         }
         if (!st.online) { Spacer(Modifier.height(14.dp)); TwoWays(); return@Page }
@@ -64,7 +64,7 @@ fun InternetScreen(nav: Nav) {
         SectionLabel(s(R.string.net_box))
         GlassCard {
             Row(verticalAlignment = Alignment.CenterVertically) { IconTile(Icons.Rounded.MarkEmailRead); Spacer(Modifier.width(14.dp)); Column(Modifier.weight(1f)) { Text(m.address, style = MaterialTheme.typography.titleMedium); Text(lastCheck(), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp)) } }
-            CheckButton(Modifier.padding(top = 14.dp))
+            if (st.requests.values.any { it.open }) CheckButton(Modifier.padding(top = 14.dp))
         }
         SectionLabel(s(R.string.net_does))
         GlassCard(padding = 10.dp) {
@@ -88,6 +88,7 @@ fun CheckButton(modifier: Modifier = Modifier) = Column(modifier) {
 }
 
 /** Walks the user through making an app password, then checks it works before saving anything. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ConnectScreen(x: Provider, nav: Nav) {
     val p = P; val c = LocalContext.current; val st = Repo.state; val name = if (x == Provider.OTHER) s(R.string.net_other) else x.title
@@ -95,13 +96,17 @@ fun ConnectScreen(x: Provider, nav: Nav) {
     var imap by remember { mutableStateOf("") }; var smtp by remember { mutableStateOf("") }; var late by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }; var tried by remember { mutableStateOf(false) }; var error by remember { mutableStateOf<MailError.Why?>(null) }; var note by remember { mutableStateOf<Int?>(null) }
     fun host(h: String) = Regex("[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)+").matches(h.trim())
-    val ready = Profile.looksLikeEmail(address) && password.isNotBlank() && password.all { it.code in 32..126 } && (x != Provider.OTHER || host(imap) && host(smtp)); val ms = Provider.microsoft(address)
+    // Google's page puts no-break spaces between the groups of an app password, and they come along when it's copied.
+    val secret = if (x == Provider.OTHER) password.replace('\u00a0', ' ') else password.filterNot { it.isWhitespace() }; val plain = secret.all { it.code in 32..126 }
+    val here = remember { booleanArrayOf(true) }; DisposableEffect(Unit) { onDispose { here[0] = false } }
+    val ready = Profile.looksLikeEmail(address) && secret.isNotBlank() && plain && (x != Provider.OTHER || host(imap) && host(smtp)); val ms = Provider.microsoft(address)
     Page(name, nav::back, bottom = {
         if (busy) Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), Arrangement.Center, Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(24.dp), color = p.mint, strokeWidth = 2.5.dp); Spacer(Modifier.width(12.dp)); Text(s(R.string.con_testing), style = MaterialTheme.typography.labelLarge, color = p.mint) }
         else PrimaryButton(s(R.string.con_go), icon = Icons.Rounded.Link) {
             tried = true; error = null
-            if (ready && !ms) { busy = true; val m = x.mail(address, password).let { if (x == Provider.OTHER) it.copy(imapHost = imap.trim(), smtpHost = smtp.trim(), smtpPort = if (late) 587 else 465, startTls = late) else it }
-                Post.test(m) { e -> busy = false; error = e; if (e == null) { Repo.connect(m); nav.back(); Post.check(true) } } }
+            if (ready && !ms) { busy = true; val m = x.mail(address, secret).let { if (x == Provider.OTHER) it.copy(imapHost = imap.trim(), smtpHost = smtp.trim(), smtpPort = if (late) 587 else 465, startTls = late) else it }
+                // Nothing is saved, and the switch isn't touched, if the user has gone back or the app has locked in the meantime.
+                Post.test(m) { e -> if (!here[0] || nav.stack.lastOrNull() != "connect:${x.name}") return@test; busy = false; error = e; if (e == null) { Repo.connect(m); nav.back(); Post.check(true) } } }
         }
     }) {
         GlassCard(Modifier.padding(top = 12.dp), tint = p.mint) { Text(s(R.string.con_what), style = MaterialTheme.typography.titleMedium); Text(s(R.string.con_what_body), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 6.dp)) }
@@ -112,12 +117,12 @@ fun ConnectScreen(x: Provider, nav: Nav) {
         SectionLabel(s(R.string.con_paste))
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Field(address, { address = it }, s(R.string.con_address), type = KeyboardType.Email, caps = KeyboardCapitalization.None, error = if (ms) s(R.string.con_ms) else if (tried && !Profile.looksLikeEmail(address)) s(R.string.f_email_bad) else null)
-            Field(password, { password = it }, s(R.string.con_password), type = KeyboardType.Password, caps = KeyboardCapitalization.None, last = x != Provider.OTHER, hint = s(R.string.con_password_hint), error = if (tried && password.isBlank()) s(R.string.needed) else null)
+            Field(password, { password = it }, s(R.string.con_password), type = KeyboardType.Password, caps = KeyboardCapitalization.None, last = x != Provider.OTHER, hint = s(R.string.con_password_hint), error = if (tried && password.isBlank()) s(R.string.needed) else if (tried && !plain) s(R.string.con_password_bad) else null)
             if (password.isBlank()) TextButton({ c.pasted()?.trim()?.take(200)?.let { password = it } }, contentPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp)) { Text(s(R.string.con_paste_go), style = MaterialTheme.typography.labelMedium, color = p.mint) }
             if (x == Provider.OTHER) {
                 Field(imap, { imap = it }, s(R.string.con_imap), type = KeyboardType.Uri, caps = KeyboardCapitalization.None, hint = s(R.string.con_imap_hint), error = if (tried && !host(imap)) s(R.string.con_host_bad) else null)
                 Field(smtp, { smtp = it }, s(R.string.con_smtp), type = KeyboardType.Uri, caps = KeyboardCapitalization.None, hint = s(R.string.con_smtp_hint), last = true, error = if (tried && !host(smtp)) s(R.string.con_host_bad) else null)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { ToggleChip(s(R.string.con_port, 465), !late) { late = false }; ToggleChip(s(R.string.con_port, 587), late) { late = true } }
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { ToggleChip(s(R.string.con_port, 465), !late) { late = false }; ToggleChip(s(R.string.con_port, 587), late) { late = true } }
             }
         }
         error?.let { Spacer(Modifier.height(14.dp)); GlassCard(tint = p.warn) { Text(s(it.text()), style = MaterialTheme.typography.bodyMedium, color = p.text) } }
@@ -132,7 +137,7 @@ private fun Provider.note() = when (this) { Provider.GMAIL -> R.string.note_gmai
 @Composable
 fun Steps(list: Array<String>) = Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
     list.forEachIndexed { i, t -> Row(verticalAlignment = Alignment.Top) {
-        Box(Modifier.size(28.dp).background(P.mint.copy(alpha = 0.16f), CircleShape), contentAlignment = Alignment.Center) { Text("${i + 1}", style = MaterialTheme.typography.labelMedium, color = P.mint) }
+        Box(Modifier.size(28.dp).background(P.mint.copy(alpha = 0.16f), CircleShape), contentAlignment = Alignment.Center) { InShape { Text("${i + 1}", style = MaterialTheme.typography.labelMedium, color = P.mint) } }
         Spacer(Modifier.width(12.dp)); Text(t, style = MaterialTheme.typography.bodyMedium, color = P.text, modifier = Modifier.weight(1f).padding(top = 3.dp))
     } }
 }

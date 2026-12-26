@@ -28,6 +28,8 @@
     <string name="no_browser">Auf diesem Handy gibt es keinen Browser, der die Seite öffnen kann.</string>
     <string name="no_mail">Auf diesem Handy ist keine E-Mail-App eingerichtet. Du kannst den Brief stattdessen kopieren.</string>
     <string name="copied_letter">Brief kopiert.</string>
+    <string name="full_title">Das konnte nicht gespeichert werden</string>
+    <string name="full_body">Vielleicht ist der Speicher voll. Schaffe etwas Platz und ändere dann etwas in der App, damit alles gespeichert wird. Schließt du die App vorher, gehen die letzten Änderungen verloren.</string>
     <string name="tagline">Hol dir deinen Namen zurück.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Du</string>
@@ -533,6 +535,7 @@
     <string name="con_address">E-Mail-Adresse</string>
     <string name="con_password">App-Passwort</string>
     <string name="con_password_hint">Leerzeichen sind egal</string>
+    <string name="con_password_bad">Hier gehen nur einfache Buchstaben, Ziffern und Zeichen. Prüfe das Passwort.</string>
     <string name="con_paste_go">Einfügen</string>
     <string name="con_imap">Posteingangsserver (IMAP)</string>
     <string name="con_imap_hint">Zum Beispiel imap.example.com</string>

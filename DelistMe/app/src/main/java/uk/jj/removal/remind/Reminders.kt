@@ -36,7 +36,7 @@ object Reminders {
     fun schedule(c: Context, now: LocalDateTime = LocalDateTime.now()) {
         val alarms = c.getSystemService(AlarmManager::class.java); val pi = PendingIntent.getBroadcast(c, 0, Intent(c, ReminderReceiver::class.java), FLAGS)
         val day = Repo.currentPlan(now.toLocalDate())?.next(now.toLocalDate(), last(c))
-        if (day == null) { alarms.cancel(pi); if (Repo.load == Repo.Load.READY && Repo.state == AppState()) prefs(c).edit().clear().apply(); return }
+        if (day == null) { alarms.cancel(pi); if (Repo.load == Repo.Load.READY && Repo.state == AppState()) { prefs(c).edit().clear().apply(); manager(c).cancel(ID) }; return }
         val at = day.atTime(HOUR, 0).let { if (it.isAfter(now)) it else now.toLocalDate().plusDays(1).atTime(HOUR, 0) }
         alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at.atZone(ZoneId.systemDefault()).toInstant().toEpochMilli(), pi)
     }

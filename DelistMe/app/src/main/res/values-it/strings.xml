@@ -28,6 +28,8 @@
     <string name="no_browser">Su questo telefono non c’è un browser che possa aprire la pagina.</string>
     <string name="no_mail">Su questo telefono non è configurata nessuna app email. Puoi copiare la lettera.</string>
     <string name="copied_letter">Lettera copiata.</string>
+    <string name="full_title">Impossibile salvare</string>
+    <string name="full_body">Il telefono potrebbe essere pieno. Libera un po’ di spazio, poi modifica qualcosa nell’app per salvare tutto. Se chiudi prima l’app, perderai le ultime modifiche.</string>
     <string name="tagline">Riprenditi il tuo nome.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Tu</string>
@@ -533,6 +535,7 @@
     <string name="con_address">Indirizzo email</string>
     <string name="con_password">Password per app</string>
     <string name="con_password_hint">Gli spazi non contano</string>
+    <string name="con_password_bad">Qui funzionano solo lettere, numeri e simboli semplici. Controlla la password.</string>
     <string name="con_paste_go">Incolla</string>
     <string name="con_imap">Server in entrata (IMAP)</string>
     <string name="con_imap_hint">Per esempio imap.example.com</string>

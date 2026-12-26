@@ -82,14 +82,10 @@ fun YouStep(d: Profile, set: (Profile) -> Unit, onBack: () -> Unit, onNext: () -
 @Composable
 fun BasicFields(d: Profile, set: (Profile) -> Unit, tried: Boolean) = Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
     val need = s(R.string.needed); fun err(bad: Boolean) = if (tried && bad) need else null
-    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Field(d.first, { set(d.copy(first = it)) }, s(R.string.f_first), Modifier.weight(1f), error = err(d.first.isBlank()))
-        Field(d.last, { set(d.copy(last = it)) }, s(R.string.f_last), Modifier.weight(1f), error = err(d.last.isBlank()))
-    }
+    FieldPair(1f, { Field(d.first, { set(d.copy(first = it)) }, s(R.string.f_first), it, error = err(d.first.isBlank())) }) { Field(d.last, { set(d.copy(last = it)) }, s(R.string.f_last), it, error = err(d.last.isBlank())) }
     Field(d.address.lines, { set(d.copy(address = d.address.copy(lines = it))) }, s(R.string.f_address), error = err(d.address.lines.isBlank()))
-    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Field(d.address.town, { set(d.copy(address = d.address.copy(town = it))) }, s(R.string.f_town), Modifier.weight(1.25f))
-        Field(d.address.postcode, { set(d.copy(address = d.address.copy(postcode = it))) }, s(R.string.f_postcode), Modifier.weight(1f), caps = KeyboardCapitalization.Characters, error = err(d.address.postcode.isBlank()))
+    FieldPair(1.25f, { Field(d.address.town, { set(d.copy(address = d.address.copy(town = it))) }, s(R.string.f_town), it) }) {
+        Field(d.address.postcode, { set(d.copy(address = d.address.copy(postcode = it))) }, s(R.string.f_postcode), it, caps = KeyboardCapitalization.Characters, error = err(d.address.postcode.isBlank()))
     }
     Field(d.email, { set(d.copy(email = it)) }, s(R.string.f_email), type = KeyboardType.Email, caps = KeyboardCapitalization.None, hint = s(R.string.f_email_hint), last = true,
         error = if (tried && !Profile.looksLikeEmail(d.email)) s(R.string.f_email_bad) else null)
@@ -121,7 +117,7 @@ fun NarrowFields(d: Profile, set: (Profile) -> Unit) {
     GlassCard {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) { Text(s(R.string.narrow_work_q), style = MaterialTheme.typography.titleMedium); Text(s(R.string.narrow_work_why), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 3.dp)) }
-            Spacer(Modifier.width(12.dp)); Toggle(d.workOnline) { set(d.copy(workOnline = it)) }
+            Spacer(Modifier.width(12.dp)); Toggle(d.workOnline, s(R.string.narrow_work_q)) { set(d.copy(workOnline = it)) }
         }
         if (d.workOnline) Field(d.workEmail, { set(d.copy(workEmail = it)) }, s(R.string.f_work_email), Modifier.padding(top = 12.dp), KeyboardType.Email, KeyboardCapitalization.None, last = true)
     }

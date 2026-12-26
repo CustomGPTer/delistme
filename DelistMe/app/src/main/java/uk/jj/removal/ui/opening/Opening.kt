@@ -25,13 +25,17 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFontFamilyResolver
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.res.ResourcesCompat
@@ -78,12 +82,14 @@ private class Scene(val size: Size, val rowW: Float, val rowH: Float, val gap: F
 /** The drawing on its own, driven by [time] from 0 to [OPENING_MS]. */
 @Composable
 fun OpeningCanvas(time: () -> Float, modifier: Modifier = Modifier) {
-    val p = P; val context = LocalContext.current; val measurer = rememberTextMeasurer(64)
+    // One line each and no room to wrap, so these words stop growing at 1.3 times. The largest text sizes ran them off both sides.
+    val d = LocalDensity.current; val fit = Density(d.density, minOf(d.fontScale, 1.3f)); val fonts = LocalFontFamilyResolver.current; val direction = LocalLayoutDirection.current
+    val p = P; val context = LocalContext.current; val measurer = remember(fit, fonts, direction) { TextMeasurer(fonts, fit, direction, 64) }
     val name = stringResource(R.string.app_name); val tag = stringResource(R.string.tagline); val foot = stringResource(R.string.opening_footer); val you = stringResource(R.string.opening_you)
-    val word = remember(name) { measurer.measure(name, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = 50.sp, letterSpacing = (-1.2).sp)) }
-    val tagText = remember(tag) { measurer.measure(tag, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.SemiBold, fontSize = 16.sp)) }
-    val footText = remember(foot) { measurer.measure(foot, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = 11.sp, letterSpacing = 2.2.sp)) }
-    val rows = remember(you) { NAMES.mapIndexed { i, n -> measurer.measure(if (i == YOU) you else n, TextStyle(fontFamily = Manrope, fontWeight = if (i == YOU) FontWeight.ExtraBold else FontWeight.SemiBold, fontSize = 15.sp)) } }
+    val word = remember(name, measurer) { measurer.measure(name, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = 50.sp, letterSpacing = (-1.2).sp)) }
+    val tagText = remember(tag, measurer) { measurer.measure(tag, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.SemiBold, fontSize = 16.sp)) }
+    val footText = remember(foot, measurer) { measurer.measure(foot, TextStyle(fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = 11.sp, letterSpacing = 2.2.sp)) }
+    val rows = remember(you, measurer) { NAMES.mapIndexed { i, n -> measurer.measure(if (i == YOU) you else n, TextStyle(fontFamily = Manrope, fontWeight = if (i == YOU) FontWeight.ExtraBold else FontWeight.SemiBold, fontSize = 15.sp)) } }
     val face = remember { ResourcesCompat.getFont(context, R.font.manrope_extrabold) }
     val holder = remember { arrayOfNulls<Scene>(1) }
 
@@ -94,7 +100,7 @@ fun OpeningCanvas(time: () -> Float, modifier: Modifier = Modifier) {
             val rw = min(w * 0.80f, 420.dp.toPx()); val rh = 46.dp.toPx(); val gap = 10.dp.toPx(); val top = mid - rh / 2 - YOU * (rh + gap)
             // Sample the letters themselves, so the sparks land exactly on the app's name whatever it is.
             val bmp = Bitmap.createBitmap(word.size.width.coerceAtLeast(1), word.size.height.coerceAtLeast(1), Bitmap.Config.ARGB_8888)
-            android.graphics.Canvas(bmp).drawText(name, 0f, word.firstBaseline, Paint(Paint.ANTI_ALIAS_FLAG).apply { typeface = face; textSize = 50.sp.toPx(); letterSpacing = -1.2f / 50f; color = android.graphics.Color.WHITE })
+            android.graphics.Canvas(bmp).drawText(name, 0f, word.firstBaseline, Paint(Paint.ANTI_ALIAS_FLAG).apply { typeface = face; textSize = with(fit) { 50.sp.toPx() }; letterSpacing = -1.2f / 50f; color = android.graphics.Color.WHITE })
             val rnd = Random(11); val pts = ArrayList<Offset>(); val step = (2.6f * density).toInt().coerceAtLeast(3)
             for (y in 0 until bmp.height step step) for (x in 0 until bmp.width step step) if (bmp.getPixel(x, y) ushr 24 > 120) pts += Offset(x.toFloat(), y.toFloat())
             bmp.recycle()

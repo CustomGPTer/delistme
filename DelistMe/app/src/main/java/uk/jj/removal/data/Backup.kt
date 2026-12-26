@@ -22,6 +22,6 @@ object Backup {
         val json = try { PasswordBox.open(b.copyOfRange(MAGIC.size, b.size), password, PURPOSE) } catch (e: PasswordBox.Wrong) { throw e } catch (e: PasswordBox.NoMemory) { throw e } catch (_: Exception) { throw NotABackup() }
         return try { portable(Codec.read(json.decodeToString())) } catch (_: Exception) { throw NotABackup() }
     }
-    /** Without anything tied to this phone or its mailbox. */
-    private fun portable(s: AppState) = s.copy(online = false, mail = null, found = emptyList(), handled = emptySet(), lastCheck = 0, phoneLock = false)
+    /** Without the mailbox's password, the app lock or replies the user hasn't read. The numbers of the emails already dealt with do go in, or they'd all come back as new. */
+    private fun portable(s: AppState) = s.copy(online = false, mail = null, found = emptyList(), lastCheck = 0, phoneLock = false)
 }

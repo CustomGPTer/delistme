@@ -27,6 +27,8 @@
     <string name="no_browser">There\'s no web browser on this phone that can open the page.</string>
     <string name="no_mail">There\'s no email app set up on this phone. You can copy the letter instead.</string>
     <string name="copied_letter">Letter copied.</string>
+    <string name="full_title">That couldn\'t be saved</string>
+    <string name="full_body">Your phone may be full. Free up some space, then change something in the app to save everything. If you close the app first, your last changes will be lost.</string>
 
     <!-- Opening and set-up -->
     <string name="tagline">Take your name back.</string>
@@ -572,6 +574,7 @@
     <string name="con_address">Email address</string>
     <string name="con_password">App password</string>
     <string name="con_password_hint">Spaces don\'t matter</string>
+    <string name="con_password_bad">Only plain letters, numbers and symbols work here. Check the password.</string>
     <string name="con_paste_go">Paste it</string>
     <string name="con_imap">Incoming mail server (IMAP)</string>
     <string name="con_imap_hint">For example imap.example.com</string>

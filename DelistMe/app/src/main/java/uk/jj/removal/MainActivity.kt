@@ -7,6 +7,7 @@ package uk.jj.removal
 import android.app.Application
 import android.content.Intent
 import android.os.Bundle
+import android.view.WindowManager
 import android.view.inputmethod.EditorInfo
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -25,6 +26,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import uk.jj.removal.ui.Lang
 import uk.jj.removal.ui.LanguageScreen
+import uk.jj.removal.ui.Now
 import uk.jj.removal.ui.opening.mark
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
@@ -43,6 +45,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
@@ -86,9 +89,13 @@ import uk.jj.removal.ui.settings.SettingsTab
 import uk.jj.removal.ui.settings.UnreadableScreen
 import uk.jj.removal.ui.setup.Setup
 import uk.jj.removal.ui.components.FitLabel
+import uk.jj.removal.ui.components.InShape
 import uk.jj.removal.ui.theme.Backdrop
 import uk.jj.removal.ui.theme.P
 import uk.jj.removal.ui.theme.RemovalTheme
+import kotlinx.coroutines.delay
+import java.time.Duration
+import java.time.LocalDateTime
 import kotlin.concurrent.thread
 
 class RemovalApp : Application() {
@@ -117,7 +124,11 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onStop() { super.onStop(); if (!isChangingConfigurations) Lock.left() }
-    override fun onStart() { super.onStart(); Lock.back(); if (!Repo.locked && Repo.load == Repo.Load.READY) Post.check(false) }
+    override fun onStart() { super.onStart(); Now.refresh(); Lock.back(); if (!Repo.locked && Repo.load == Repo.Load.READY) Post.check(false) }
+
+    // Before Android 13 there is no way to hide just the app switcher's picture, so with a lock on, the window is marked private whenever the user turns away from it.
+    override fun onPause() { super.onPause(); if (android.os.Build.VERSION.SDK_INT < 33 && Repo.hasLock) window.addFlags(WindowManager.LayoutParams.FLAG_SECURE) }
+    override fun onResume() { super.onResume(); window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE) }
 
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); receive(intent) }
 
@@ -138,7 +149,7 @@ private fun QuietKeyboard(content: @Composable () -> Unit) = InterceptPlatformTe
 }, content)
 
 @Composable
-private fun Root(fresh: Boolean) {
+internal fun Root(fresh: Boolean) {
     var opening by rememberSaveable { mutableStateOf(fresh) }
     val ready = Repo.load != Repo.Load.LOADING; val place = rememberPlace()
     val screen = when {
@@ -149,8 +160,13 @@ private fun Root(fresh: Boolean) {
         !Repo.state.setUp -> "setup"
         else -> "app"
     }
+    // Keeps half-finished pages while the app is locked, such as "Did you send it?" and the reference that went out with the letter.
+    val kept = rememberSaveableStateHolder()
     // After erasing, a new set-up starts at the home page. When locking, the old page goes at once rather than fading.
-    LaunchedEffect(screen) { if (screen == "setup") { place.stack.clear(); place.tab.value = Tab.HOME } }
+    LaunchedEffect(screen) { if (screen == "setup") { place.stack.clear(); place.tab.value = Tab.HOME; kept.removeState("app") } }
+    // An open app moves on to the new day at midnight.
+    LaunchedEffect(Now.day) { delay(Duration.between(LocalDateTime.now(), Now.day.plusDays(1).atStartOfDay()).toMillis().coerceAtLeast(1_000)); Now.refresh() }
+    if (Repo.unsaved) AlertDialog({ Repo.unsaved = false }, { TextButton({ Repo.unsaved = false }) { Text(stringResource(R.string.done), color = P.mint, style = MaterialTheme.typography.labelLarge) } }, title = { Text(stringResource(R.string.full_title), style = MaterialTheme.typography.headlineSmall) }, text = { Text(stringResource(R.string.full_body), style = MaterialTheme.typography.bodyMedium) }, containerColor = P.solid)
     AnimatedContent(screen, transitionSpec = { if (targetState == "locked" && initialState == "app") EnterTransition.None togetherWith ExitTransition.None else fadeIn(tween(420)) togetherWith fadeOut(tween(240)) }, label = "root") { s ->
         when (s) {
             "opening" -> OpeningScreen(ready) { opening = false }
@@ -158,7 +174,7 @@ private fun Root(fresh: Boolean) {
             "locked" -> Backdrop { LockScreen() }
             "unreadable" -> Backdrop { UnreadableScreen() }
             "setup" -> Backdrop { Setup() }
-            else -> Shell(place)
+            else -> kept.SaveableStateProvider("app") { Shell(place) }
         }
     }
 }
@@ -198,6 +214,9 @@ fun Shell(place: Place) {
     val nav = remember { Nav(stack) { tab = it } }
     // On a wide screen the list stays in view, so choosing something else there replaces the page beside it.
     val side = remember { Nav(stack, true) { tab = it } }
+    // A page keeps its place and choices while another is open on top of it, and forgets them once it's closed.
+    val pages = rememberSaveableStateHolder(); val open = remember { mutableSetOf<String>() }; val now = stack.toSet()
+    SideEffect { (open - now).forEach(pages::removeState); open.clear(); open += now }
     BackHandler(stack.isNotEmpty()) { nav.back() }
     BackHandler(stack.isEmpty() && tab != Tab.HOME) { tab = Tab.HOME }
     LaunchedEffect(Repo.arrived) { if (Repo.arrived) { Repo.arrived = false; stack.clear(); stack.add("reply:") } }
@@ -210,7 +229,7 @@ fun Shell(place: Place) {
                 if (pair) { Box(Modifier.weight(0.46f).consumeWindowInsets(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) { TabContent(tab, side) }; VerticalDivider(color = P.border) }
                 Box(Modifier.weight(0.54f).then(if (rail) Modifier.consumeWindowInsets(WindowInsets.safeDrawing.only(WindowInsetsSides.Start)) else Modifier)) {
                     AnimatedContent(stack.lastOrNull(), transitionSpec = { (fadeIn(tween(240)) + slideInHorizontally(tween(260)) { if (targetState != null) it / 12 else -it / 14 }) togetherWith fadeOut(tween(150)) }, label = "nav") { route ->
-                        when { route != null -> Screen(route, nav); !rail -> Tabs(tab, { tab = it }, nav); !pair -> TabContent(tab, nav); tab == Tab.HOME -> if (Repo.state.requests.isEmpty()) FirmsTab(side) else RequestsTab(side); else -> Nothing() }
+                        pages.SaveableStateProvider(route ?: "") { when { route != null -> Screen(route, nav); !rail -> Tabs(tab, { tab = it }, nav); !pair -> TabContent(tab, nav); tab == Tab.HOME -> if (Repo.state.requests.isEmpty()) FirmsTab(side) else RequestsTab(side); else -> Nothing() } }
                     }
                 }
             }
@@ -229,13 +248,13 @@ private fun Nothing() = Column(Modifier.fillMaxSize(), Arrangement.Center, Align
 private fun Screen(route: String, nav: Nav) {
     val arg = route.substringAfter(':', "")
     when (route.substringBefore(':')) {
-        "firm" -> Repo.firms.firstOrNull { it.id == arg }?.let { FirmScreen(it, nav) } ?: Gone(nav)
-        "req" -> Repo.state.requests[arg]?.let { RequestScreen(it, true, nav) } ?: Gone(nav)
-        "past" -> Repo.state.past.getOrNull(arg.toInt())?.let { RequestScreen(it, false, nav) } ?: Gone(nav)
+        "firm" -> Repo.firms.firstOrNull { it.id == arg }?.let { FirmScreen(it, nav) } ?: Gone(route, nav)
+        "req" -> Repo.state.requests[arg]?.let { RequestScreen(it, true, nav) } ?: Gone(route, nav)
+        "past" -> Repo.state.past.getOrNull(arg.toInt())?.let { RequestScreen(it, false, nav) } ?: Gone(route, nav)
         "reply" -> ReplyScreen(arg, nav)
-        "follow" -> Repo.state.requests[arg.substringAfter(':')]?.let { FollowScreen(Follow.valueOf(arg.substringBefore(':')), it, nav) } ?: Gone(nav)
+        "follow" -> Repo.state.requests[arg.substringAfter(':')]?.let { FollowScreen(Follow.valueOf(arg.substringBefore(':')), it, nav) } ?: Gone(route, nav)
         "add" -> AddFirmScreen(arg, nav)
-        "mail" -> { val x = remember(arg) { Repo.state.found.firstOrNull { it.id == arg } }; if (x == null) Gone(nav) else ReplyScreen(x.firm, nav, x) }
+        "mail" -> { val x = remember(arg) { Repo.state.found.firstOrNull { it.id == arg } }; if (x == null) Gone(route, nav) else ReplyScreen(x.firm, nav, x) }
         "all" -> SendAllScreen(arg.split(','), nav)
         "internet" -> InternetScreen(nav)
         "connect" -> ConnectScreen(Provider.valueOf(arg), nav)
@@ -254,9 +273,9 @@ private fun Screen(route: String, nav: Nav) {
     }
 }
 
-/** For a page whose subject no longer exists. It steps back rather than showing an empty page. */
+/** For a page whose subject no longer exists. It steps back rather than showing an empty page, unless it's already on its way out. */
 @Composable
-private fun Gone(nav: Nav) = LaunchedEffect(Unit) { nav.back() }
+private fun Gone(route: String, nav: Nav) = LaunchedEffect(Unit) { if (nav.stack.lastOrNull() == route) nav.back() }
 
 @Composable
 private fun Tabs(tab: Tab, onTab: (Tab) -> Unit, nav: Nav) {
@@ -265,12 +284,12 @@ private fun Tabs(tab: Tab, onTab: (Tab) -> Unit, nav: Nav) {
         // Docked to the bottom edge, full width.
         NavigationBar(containerColor = p.bar, tonalElevation = androidx.compose.ui.unit.Dp(0f)) {
             Tab.entries.forEach { t ->
-                NavigationBarItem(tab == t, { onTab(t) }, { Icon(t.icon, null) }, label = { FitLabel(stringResource(t.label), MaterialTheme.typography.labelMedium, if (tab == t) p.text else p.muted) },
+                NavigationBarItem(tab == t, { onTab(t) }, { Icon(t.icon, null) }, label = { InShape { FitLabel(stringResource(t.label), MaterialTheme.typography.labelMedium, if (tab == t) p.text else p.muted) } },
                     colors = NavigationBarItemDefaults.colors(selectedIconColor = p.mint, unselectedIconColor = p.muted, indicatorColor = p.mint.copy(alpha = 0.18f)))
             }
         }
     }) { pad ->
-        Box(Modifier.fillMaxSize().padding(pad)) { TabContent(tab, nav) }
+        Box(Modifier.fillMaxSize().padding(pad).consumeWindowInsets(pad)) { TabContent(tab, nav) }
     }
 }
 
@@ -285,7 +304,7 @@ private fun Rail(tab: Tab, onTab: (Tab) -> Unit) { val p = P
     NavigationRail(containerColor = p.bar, windowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Vertical + WindowInsetsSides.Start)) {
         Column(Modifier.fillMaxHeight().verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp, Alignment.CenterVertically)) {
             Tab.entries.forEach { t ->
-                NavigationRailItem(tab == t, { onTab(t) }, { Icon(t.icon, null) }, label = { FitLabel(stringResource(t.label), MaterialTheme.typography.labelMedium, if (tab == t) p.text else p.muted) },
+                NavigationRailItem(tab == t, { onTab(t) }, { Icon(t.icon, null) }, label = { InShape { FitLabel(stringResource(t.label), MaterialTheme.typography.labelMedium, if (tab == t) p.text else p.muted) } },
                     colors = NavigationRailItemDefaults.colors(selectedIconColor = p.mint, unselectedIconColor = p.muted, indicatorColor = p.mint.copy(alpha = 0.18f)))
             }
         }

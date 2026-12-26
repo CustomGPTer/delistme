@@ -56,14 +56,15 @@ object Mailbox {
     /** The part of a web or email address that belongs to the firm, such as "experian.com" for "uk.experian.com". */
     internal fun site(host: String): String { val p = host.lowercase().removePrefix("www.").split('.'); return p.takeLast(if (p.size > 2 && p.last().length == 2 && p[p.size - 2] in setOf("co", "org", "com", "gov", "ac", "net", "ltd", "plc")) 3 else 2).joinToString(".") }
     private val SHARED = setOf("gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "yahoo.com", "icloud.com", "aol.com")
-    internal fun sender(f: Firm): String? { val m = f.email?.lowercase(); if (m != null) return site(m.substringAfter('@')).let { if (it in SHARED) m else it }; return f.form?.removePrefix("https://")?.substringBefore('/')?.let(::site) }
+    internal fun sender(f: Firm): String? { val m = f.email?.lowercase(); return (if (m != null) site(m.substringAfter('@')).let { if (it in SHARED) m else it } else f.form?.removePrefix("https://")?.substringBefore('/')?.let(::site))?.let(Net::plain) }
     /** Whether an address really belongs to the firm. */
     fun belongs(from: String, f: Firm): Boolean = sender(f)?.let { d -> if ('@' in d) from == d else from.substringAfter('@').let { it == d || it.endsWith(".$d") } } == true
 
     /** Looks in the inbox and spam folder for replies to open requests. Nothing else is downloaded. */
     fun find(m: Mail, s: AppState, firms: List<Firm>): List<Found> {
         val open = s.requests.values.filter { it.open }; if (open.isEmpty()) return emptyList()
-        val known = s.handled + s.found.map { it.id }; val out = LinkedHashMap<String, Found>()
+        // The date in an email is only the sender's word for it, so it's kept between the letter and today.
+        val known = s.handled + s.found.map { it.id }; val out = LinkedHashMap<String, Found>(); val today = LocalDate.now()
         Imap(m).use { box ->
             val folders = listOfNotNull("INBOX" to false, runCatching { box.spam() }.getOrNull()?.let { it to true })
             for ((name, spam) in folders) {
@@ -73,10 +74,12 @@ object Mailbox {
                     for (uid in box.search(r.sent, r.ref, sender(f)).take(20)) {
                         val id = "${if (spam) "s" else "i"}$version-$uid"; if (id in known || id in out) continue
                         val msg = Mime.read(box.fetch(uid) ?: continue); if (msg.from == m.address.lowercase()) continue
-                        val sure = r.ref in msg.subject || r.ref in msg.text; val own = ReplyReader.read(msg.text, r, f, firms, s.profile)
+                        fun quotes(x: Request) = x.ref in msg.subject || x.ref in msg.text
+                        // Firms in the same group share an address, so a message that quotes another request belongs to that one.
+                        val sure = quotes(r); if (!sure && s.requests.values.any { it.firm != r.firm && quotes(it) }) continue; val own = ReplyReader.read(msg.text, r, f, firms, s.profile)
                         // Without the reference, only a message that reads like an answer counts, so a firm's adverts are left alone.
                         if (!sure && !(belongs(msg.from, f) && own.guess != null && ReplyReader.aboutData(msg.subject + "\n" + msg.text))) continue
-                        out[id] = Found(id, r.firm, msg.from, msg.day ?: LocalDate.now(), msg.subject, msg.text, spam, sure, msg.attachments)
+                        out[id] = Found(id, r.firm, msg.from, (msg.day ?: today).coerceIn(r.sent, maxOf(r.sent, today)), msg.subject, msg.text, spam, sure, msg.attachments)
                     }
                 }
             }

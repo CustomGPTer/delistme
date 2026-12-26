@@ -55,7 +55,7 @@ object Lang {
     fun wrap(c: Context): Context {
         if (Build.VERSION.SDK_INT >= 33) return c
         val tag = chosen(c); if (tag.isEmpty()) { Locale.setDefault(Resources.getSystem().configuration.locales[0]); return c }
-        val l = Locale.forLanguageTag(tag); Locale.setDefault(l); return c.createConfigurationContext(Configuration(c.resources.configuration).apply { setLocales(LocaleList(l)) })
+        val l = Locale.forLanguageTag(tag); Locale.setDefault(l); return c.createConfigurationContext(Configuration().apply { setLocales(LocaleList(l)) }) // Only the language is set, so dark mode, text size and turning the phone still get through.
     }
 }
 

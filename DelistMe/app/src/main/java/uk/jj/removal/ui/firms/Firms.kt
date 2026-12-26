@@ -96,7 +96,7 @@ fun FirmScreen(f: Firm, nav: Nav) {
                 Text(s(R.string.look_body, f.name), style = MaterialTheme.typography.bodyMedium)
                 SecondaryButton(s(R.string.look_go, f.name), Modifier.padding(top = 14.dp), Icons.AutoMirrored.Rounded.OpenInNew) { if (!c.openPage(f.lookup)) note = R.string.no_browser }
                 Text(s(R.string.look_q), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 18.dp, bottom = 10.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     ToggleChip(s(R.string.look_yes), look == Lookup.LISTED) { Repo.looked(f.id, if (look == Lookup.LISTED) null else Lookup.LISTED) }
                     ToggleChip(s(R.string.look_no), look == Lookup.NOT_LISTED) { Repo.looked(f.id, if (look == Lookup.NOT_LISTED) null else Lookup.NOT_LISTED) }
                 }

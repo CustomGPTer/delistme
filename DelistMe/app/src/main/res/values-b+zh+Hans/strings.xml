@@ -28,6 +28,8 @@
     <string name="no_browser">这部手机上没有可以打开该网页的浏览器。</string>
     <string name="no_mail">这部手机上没有设置邮件应用。您可以改为复制信件。</string>
     <string name="copied_letter">信件已复制。</string>
+    <string name="full_title">无法保存</string>
+    <string name="full_body">手机存储空间可能已满。请先腾出一些空间，然后在应用中做任意改动，以保存全部内容。如果先关闭应用，最近的改动会丢失。</string>
     <string name="tagline">拿回您的名字。</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">您</string>
@@ -533,6 +535,7 @@
     <string name="con_address">邮箱地址</string>
     <string name="con_password">应用专用密码</string>
     <string name="con_password_hint">空格不影响</string>
+    <string name="con_password_bad">这里只能使用普通的英文字母、数字和符号。请检查密码。</string>
     <string name="con_paste_go">粘贴</string>
     <string name="con_imap">收件服务器（IMAP）</string>
     <string name="con_imap_hint">例如 imap.example.com</string>

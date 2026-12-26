@@ -28,6 +28,8 @@
     <string name="no_browser">Não há navegador neste celular que consiga abrir a página.</string>
     <string name="no_mail">Não há app de e-mail configurado neste celular. Você pode copiar a carta.</string>
     <string name="copied_letter">Carta copiada.</string>
+    <string name="full_title">Não foi possível salvar</string>
+    <string name="full_body">O celular pode estar cheio. Libere espaço e depois altere algo no app para salvar tudo. Se você fechar o app antes, as últimas alterações serão perdidas.</string>
     <string name="tagline">Recupere o seu nome.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Você</string>
@@ -533,6 +535,7 @@
     <string name="con_address">Endereço de e-mail</string>
     <string name="con_password">Senha de app</string>
     <string name="con_password_hint">Os espaços não importam</string>
+    <string name="con_password_bad">Aqui só valem letras, números e símbolos simples. Confira a senha.</string>
     <string name="con_paste_go">Colar</string>
     <string name="con_imap">Servidor de entrada (IMAP)</string>
     <string name="con_imap_hint">Por exemplo, imap.example.com</string>

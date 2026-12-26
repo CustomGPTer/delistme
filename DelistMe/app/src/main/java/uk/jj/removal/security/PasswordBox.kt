@@ -57,12 +57,14 @@ object PasswordBox {
 class WrongTries(private val file: File, private val elapsed: () -> Long, private val boot: () -> Long) {
     private data class State(val count: Int, val wait: Long, val start: Long, val boot: Long)
     private fun worst() = State(9, waitFor(9), elapsed(), boot())
-    private fun read(): State = runCatching { file.readText().split(',').map { it.toLong() }.let { State(it[0].toInt(), it[1], it[2], it[3]) } }.getOrElse { worst().also(::write) }
-    private fun write(s: State) = atomicWrite(file, "${s.count},${s.wait},${s.start},${s.boot}".toByteArray())
+    /** Used only while the phone is too full to write the record, so the waits still count. */
+    private var held: State? = null
+    private fun read(): State = held ?: runCatching { file.readText().split(',').map { it.toLong() }.let { State(it[0].toInt(), it[1], it[2], it[3]) } }.getOrElse { worst().also(::write) }
+    private fun write(s: State) { held = try { atomicWrite(file, "${s.count},${s.wait},${s.start},${s.boot}".toByteArray()); null } catch (_: Exception) { s } }
 
     /** Called when a password is set, and after every correct one. */
     @Synchronized fun clear() = write(State(0, 0, 0, -1))
-    @Synchronized fun delete() { file.delete() }
+    @Synchronized fun delete() { held = null; file.delete() }
     /** Milliseconds still to wait, or 0. */
     @Synchronized fun left(): Long {
         val s = read(); if (s.wait <= 0) return 0; val now = elapsed(); val b = boot()

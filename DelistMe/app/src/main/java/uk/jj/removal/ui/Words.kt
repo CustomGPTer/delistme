@@ -13,6 +13,10 @@ import android.content.Intent
 import android.net.Uri
 import android.os.PersistableBundle
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import uk.jj.removal.R
@@ -22,6 +26,13 @@ import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.util.Locale
+
+/** Today's date and how often the app has been opened to, both kept fresh, so a page left open overnight or over a trip to the phone's settings is never out of date. */
+object Now {
+    var day: LocalDate by mutableStateOf(LocalDate.now()); private set
+    var visits by mutableIntStateOf(0); private set
+    fun refresh(today: LocalDate = LocalDate.now()) { day = today; visits++ }
+}
 
 fun Detail.label() = when (this) {
     Detail.NAME -> R.string.d_name; Detail.PAST_NAMES -> R.string.d_past_names; Detail.ADDRESS -> R.string.d_address; Detail.PAST_ADDRESSES -> R.string.d_past_addresses
@@ -57,9 +68,9 @@ fun Act.label() = when (this) {
 @Composable fun statusText(r: Request): String = when {
     r.outcome == Outcome.REMOVED -> s(R.string.st_removed, r.closed!!.pretty()); r.outcome == Outcome.NOTHING_HELD -> s(R.string.st_nothing, r.closed!!.pretty()); r.outcome == Outcome.STOPPED -> s(R.string.st_stopped, r.closed!!.pretty())
     r.outcome == Outcome.CLOSED -> s(R.string.st_closed, r.closed!!.pretty()); r.stage >= 3 -> s(R.string.st_regulator); r.outcome == Outcome.REFUSED -> s(R.string.st_refused)
-    r.overdue(LocalDate.now()) -> s(R.string.st_late, r.due.pretty()); else -> s(R.string.st_waiting, r.due.pretty())
+    r.overdue(Now.day) -> s(R.string.st_late, r.due.pretty()); else -> s(R.string.st_waiting, r.due.pretty())
 }
-@Composable fun statusColour(r: Request) = when { r.outcome == Outcome.CLOSED -> P.muted; r.stage >= 3 && r.open -> P.peri; r.outcome == Outcome.REFUSED -> P.warn; !r.open -> P.mint; r.overdue(LocalDate.now()) -> P.warn; else -> P.peri }
+@Composable fun statusColour(r: Request) = when { r.outcome == Outcome.CLOSED -> P.muted; r.stage >= 3 && r.open -> P.peri; r.outcome == Outcome.REFUSED -> P.warn; !r.open -> P.mint; r.overdue(Now.day) -> P.warn; else -> P.peri }
 
 /** Copies text and marks it private, so Android hides it in the clipboard preview. */
 fun Context.copyPrivately(text: String) {

@@ -28,6 +28,7 @@ import uk.jj.removal.data.Repo
 import uk.jj.removal.ui.components.*
 import uk.jj.removal.remind.Reminders
 import uk.jj.removal.ui.Lang
+import uk.jj.removal.ui.Now
 import uk.jj.removal.ui.openNotificationSettings
 import uk.jj.removal.ui.openPage
 import uk.jj.removal.ui.s
@@ -52,11 +53,12 @@ fun SettingsTab(nav: Nav) {
         }
         SectionLabel(s(R.string.set_remind))
         GlassCard {
-            val ask = askNotify(); val blocked = st.notify != Notify.OFF && !Reminders.allowed(c)
+            var refused by remember(Now.visits, st.notify) { mutableStateOf(false) }; val ask = askNotify { refused = true }; val blocked = remember(Now.visits, st.notify) { st.notify != Notify.OFF && !Reminders.allowed(c) }
             Text(s(R.string.set_remind_q), style = MaterialTheme.typography.titleMedium)
             FlowRow(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { listOf(Notify.OFF to R.string.rem_off, Notify.DISCREET to R.string.rem_discreet, Notify.FULL to R.string.rem_full).forEach { (k, t) -> ToggleChip(s(t), st.notify == k) { ask(k) } } }
             Text(s(when (st.notify) { Notify.OFF -> R.string.rem_off_sub; Notify.DISCREET -> R.string.rem_discreet_sub; Notify.FULL -> R.string.rem_full_sub }), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 10.dp))
-            if (blocked) SecondaryButton(s(R.string.rem_unblock), Modifier.padding(top = 12.dp), tint = P.warn) { c.openNotificationSettings() }
+            if (refused) Text(s(R.string.rem_blocked), style = MaterialTheme.typography.bodySmall, color = P.warn, modifier = Modifier.padding(top = 10.dp))
+            if (blocked || refused) SecondaryButton(s(R.string.rem_unblock), Modifier.padding(top = 12.dp), tint = P.warn) { c.openNotificationSettings() }
             Text(s(R.string.set_round_q), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 20.dp))
             FlowRow(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { listOf(3, 6, 0).forEach { m -> ToggleChip(if (m == 0) s(R.string.round_never) else s(R.string.round_months, m), st.roundMonths == m) { Repo.update { it.copy(roundMonths = m) } } } }
             Text(s(R.string.set_round_sub), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 10.dp))
@@ -65,7 +67,7 @@ fun SettingsTab(nav: Nav) {
         GlassCard(Modifier.padding(bottom = 14.dp), padding = 10.dp) { RowItem(Icons.Rounded.Translate, s(R.string.set_lang), Lang.chosen(c).let { t -> Lang.ALL.firstOrNull { it.first == t }?.second ?: s(R.string.theme_system) }, onClick = { nav.go("language") }) }
         GlassCard {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { listOf("system" to R.string.theme_system, "light" to R.string.theme_light, "dark" to R.string.theme_dark).forEach { (k, t) -> ToggleChip(s(t), st.theme == k) { Repo.update { it.copy(theme = k) } } } }
-            Row(Modifier.padding(top = 14.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) { Text(s(R.string.set_opening), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f)); Toggle(st.opening) { on -> Repo.update { it.copy(opening = on) } } }
+            Row(Modifier.padding(top = 14.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) { Text(s(R.string.set_opening), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f)); Toggle(st.opening, s(R.string.set_opening)) { on -> Repo.update { it.copy(opening = on) } } }
         }
         SectionLabel(s(R.string.set_more))
         GlassCard(padding = 10.dp) {
@@ -78,11 +80,11 @@ fun SettingsTab(nav: Nav) {
     if (ask) EraseDialog { ask = false }
 }
 
-/** Asks Android for permission the first time reminders are switched on, then saves the choice. */
+/** Asks Android for permission the first time reminders are switched on, then saves the choice. [onNo] runs if Android refuses, which it does without asking once the user has said no twice. */
 @Composable
-fun askNotify(): (Notify) -> Unit {
+fun askNotify(onNo: () -> Unit = {}): (Notify) -> Unit {
     val c = LocalContext.current; var want by remember { mutableStateOf(Notify.OFF) }
-    val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) Repo.update { it.copy(notify = want) } }
+    val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) Repo.update { it.copy(notify = want) } else onNo() }
     return { n -> if (n == Notify.OFF || Build.VERSION.SDK_INT < 33 || c.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) Repo.update { it.copy(notify = n) } else { want = n; launcher.launch(Manifest.permission.POST_NOTIFICATIONS) } }
 }
 
@@ -101,7 +103,8 @@ fun UnreadableScreen() { var ask by remember { mutableStateOf(false) }
 /** Everything the app holds about the user, all on one page. */
 @Composable
 fun DetailsScreen(nav: Nav) {
-    var d by remember { mutableStateOf(Repo.state.profile) }; var tried by remember { mutableStateOf(false) }
+    // The names are kept as typed while they're being edited. Tidying them on every key moved the cursor and scrambled the next letters.
+    var d by remember { mutableStateOf(Repo.state.profile) }; var names by remember { mutableStateOf(d.pastNames.joinToString(", ")) }; var tried by remember { mutableStateOf(false) }
     Page(s(R.string.set_details), nav::back, bottom = { PrimaryButton(s(R.string.save), enabled = d != Repo.state.profile) { if (d.ready) { Repo.update { it.copy(profile = d.tidy()) }; nav.back() } else tried = true } }) {
         Text(s(R.string.det_body), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 10.dp, bottom = 16.dp))
         BasicFields(d, { d = it }, tried)
@@ -109,11 +112,11 @@ fun DetailsScreen(nav: Nav) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Field(d.phone, { d = d.copy(phone = it) }, s(R.string.d_phone), type = KeyboardType.Phone)
             Field(d.dob, { d = d.copy(dob = it) }, s(R.string.d_dob), hint = s(R.string.det_dob_hint))
-            Field(d.pastNames.joinToString(", "), { v -> d = d.copy(pastNames = if (v.isBlank()) emptyList() else v.split(',').map { it.trimStart() }) }, s(R.string.d_past_names), hint = s(R.string.det_names_hint))
+            Field(names, { v -> names = v; d = d.copy(pastNames = v.split(',').map { it.trim() }.filter { it.isNotEmpty() }) }, s(R.string.d_past_names), hint = s(R.string.det_names_hint))
             d.pastAddresses.forEachIndexed { i, a -> fun set(n: Address) { d = d.copy(pastAddresses = d.pastAddresses.toMutableList().also { it[i] = n }) }
                 GlassCard { Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Field(a.lines, { set(a.copy(lines = it)) }, s(R.string.det_old_address, i + 1))
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Field(a.town, { set(a.copy(town = it)) }, s(R.string.f_town), Modifier.weight(1.25f)); Field(a.postcode, { set(a.copy(postcode = it)) }, s(R.string.f_postcode), Modifier.weight(1f), caps = KeyboardCapitalization.Characters) }
+                    FieldPair(1.25f, { Field(a.town, { set(a.copy(town = it)) }, s(R.string.f_town), it) }) { Field(a.postcode, { set(a.copy(postcode = it)) }, s(R.string.f_postcode), it, caps = KeyboardCapitalization.Characters) }
                     TextButton({ d = d.copy(pastAddresses = d.pastAddresses.filterIndexed { j, _ -> j != i }) }) { Text(s(R.string.remove), color = P.danger, style = MaterialTheme.typography.labelMedium) }
                 } } }
             if (d.pastAddresses.size < 5) SecondaryButton(s(R.string.det_add_address), icon = Icons.Rounded.Add) { d = d.copy(pastAddresses = d.pastAddresses + Address()) }

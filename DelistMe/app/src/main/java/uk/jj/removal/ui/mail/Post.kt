@@ -36,9 +36,9 @@ object Post {
     /** [accepted] records a letter as sent, on the main thread, once the provider has taken it. */
     fun send(letters: List<Pair<String, Letter>>, accepted: (String) -> Unit, finished: () -> Unit = {}) {
         val m = Repo.state.mail ?: return; if (sending || letters.isEmpty()) return
-        sending = true; Lock.busy = { sending }; marks.clear(); problems.clear(); letters.forEach { marks[it.first] = Mark.WAITING }; val name = Repo.state.profile.fullName
+        sending = true; Lock.busy = { sending }; marks.clear(); problems.clear(); letters.forEach { marks[it.first] = Mark.WAITING }; val name = Repo.state.profile.fullName; val era = Repo.era
         thread(name = "post") {
-            try { Mailbox.send(m, name, letters, { id -> main.post { accepted(id); marks[id] = Mark.SENT } }, { id, e -> main.post { marks[id] = Mark.FAILED; problems[id] = e.why } }) }
+            try { Mailbox.send(m, name, letters, { id -> main.post { if (Repo.era == era) accepted(id); marks[id] = Mark.SENT } }, { id, e -> main.post { marks[id] = Mark.FAILED; problems[id] = e.why } }) }
             catch (_: Exception) { main.post { letters.forEach { if (marks[it.first] == Mark.WAITING) { marks[it.first] = Mark.FAILED; problems[it.first] = MailError.Why.OTHER } } } }
             finally { main.post { sending = false; finished() } }
         }
@@ -51,10 +51,12 @@ object Post {
         checking = true; trouble = null; val firms = Repo.firms
         thread(name = "check") {
             val r = try { Result.success(Mailbox.find(m, s, firms)) } catch (e: Exception) { Result.failure(e) }
-            main.post { checking = false; r.onSuccess { if (Repo.state.mail == m) Repo.checked(it, now) }.onFailure { trouble = (it as? MailError)?.why ?: MailError.Why.OTHER } }
+            main.post { checking = false; r.onSuccess { if (Repo.state.mail == m) Repo.checked(it, now) }.onFailure { val why = (it as? MailError)?.why ?: MailError.Why.OTHER; if (Repo.state.mail == m && (why != MailError.Why.SWITCHED_OFF || !Repo.state.online)) trouble = why } } // The app locking part way through also stops a check, and that's not worth a message.
         }
     }
 
-    fun test(m: Mail, done: (MailError.Why?) -> Unit) = thread(name = "test") { val e = try { Mailbox.test(m); null } catch (e: MailError) { e.why } catch (_: Exception) { MailError.Why.OTHER }; main.post { done(e) } }
+    /** Swapped only by the tests. */
+    internal var trial: (Mail) -> Unit = Mailbox::test
+    fun test(m: Mail, done: (MailError.Why?) -> Unit) = thread(name = "test") { val e = try { trial(m); null } catch (e: MailError) { e.why } catch (_: Exception) { MailError.Why.OTHER }; main.post { done(e) } }
     fun clear() { if (!sending) { marks.clear(); problems.clear() }; trouble = null }
 }

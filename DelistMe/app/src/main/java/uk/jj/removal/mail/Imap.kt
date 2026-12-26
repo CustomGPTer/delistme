@@ -29,7 +29,7 @@ internal class Imap(m: Mail) : Closeable {
 
     /** Runs one command and returns the server's untagged lines, with any attached blocks of data. */
     private fun run(command: String): List<Line> {
-        val tag = "A${++n}"; w.send("$tag $command"); val out = mutableListOf<Line>(); var total = 0L
+        Net.check(); val tag = "A${++n}"; w.send("$tag $command"); val out = mutableListOf<Line>(); var total = 0L
         while (true) {
             val text = StringBuilder(); val data = mutableListOf<ByteArray>()
             while (true) {
@@ -51,13 +51,13 @@ internal class Imap(m: Mail) : Closeable {
     /** Opens a folder read-only. Returns its version number, which makes message numbers unique over time. */
     fun open(folder: String): Long = run("EXAMINE ${quote(folder)}").firstNotNullOfOrNull { Regex("UIDVALIDITY (\\d+)", RegexOption.IGNORE_CASE).find(it.text)?.groupValues?.get(1)?.toLong() } ?: 0L
 
-    /** Messages since a day that come from the firm or quote the user's reference. Newest first. Two plain searches, as some providers can't handle one with several parts. */
+    /** Messages since a day that quote the user's reference, then any others from the firm, newest first in each. That way a firm's adverts can't crowd out its answer. Two plain searches, as some providers can't handle one with several parts. */
     fun search(since: LocalDate, ref: String, from: String?): List<Long> {
         fun look(what: String) = run("UID SEARCH SINCE ${DAY.format(since)} $what").filter { it.text.startsWith("* SEARCH", true) }.flatMap { l -> l.text.drop(8).trim().split(' ').mapNotNull { it.toLongOrNull() } }
         val theirs = if (from != null) look("FROM ${quote(from)}") else emptyList()
         // A provider that won't search inside messages still finds everything the firm sent from its own address.
         val quoted = try { look("OR SUBJECT ${quote(ref)} BODY ${quote(ref)}") } catch (e: MailError) { if (e.why == MailError.Why.REFUSED && from != null) emptyList() else throw e }
-        return (theirs + quoted).distinct().sortedDescending()
+        return (quoted.sortedDescending() + theirs.sortedDescending()).distinct()
     }
 
     /** One message, without marking it as read. Long ones are cut, which only ever loses the end of an attachment. */

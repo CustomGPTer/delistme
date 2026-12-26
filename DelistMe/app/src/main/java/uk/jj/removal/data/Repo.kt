@@ -34,6 +34,10 @@ object Repo {
     var arrived by mutableStateOf(false)
     /** Called after every change, so reminders stay right. */
     var onChange: () -> Unit = {}
+    /** Set when a change couldn't be written, usually because the phone is full. The user is told, and the change stays on screen until the app closes. */
+    var unsaved by mutableStateOf(false)
+    /** Goes up each time everything is deleted, so work started before that can tell. */
+    var era = 0; private set
     private lateinit var file: SecureFile
     lateinit var tries: WrongTries; private set
     /** The theme and opening choice, kept separately so the lock screen looks right before anything is unlocked. */
@@ -51,17 +55,18 @@ object Repo {
         file = SecureFile(File(c.noBackupFilesDir, "secure"), seal)
         tries = WrongTries(File(c.noBackupFilesDir, "tries"), { SystemClock.elapsedRealtime() }) { runCatching { Settings.Global.getInt(c.contentResolver, Settings.Global.BOOT_COUNT, -1).toLong() }.getOrDefault(-1L) }
         guarded = runCatching { file.guarded }.getOrDefault(false); if (guarded) { load = Load.LOCKED; return }
-        open(); phoneLocked = state.phoneLock
+        open(first = true)
     }
-    private fun open() { load = try { file.read()?.let { state = Codec.read(it.decodeToString()) }; Load.READY } catch (_: Exception) { Load.UNREADABLE } }
+    /** The phone's lock is put in place before anything counts as ready, so nothing can show for a moment first. */
+    private fun open(first: Boolean = false) { load = try { file.read()?.let { state = Codec.read(it.decodeToString()) }; if (first) phoneLocked = state.phoneLock; Load.READY } catch (_: Exception) { Load.UNREADABLE } }
 
     /** A firm that's gone (while the app is locking, say) gives an empty stand-in rather than an error. */
     fun firm(id: String) = firms.firstOrNull { it.id == id } ?: Firm.custom(id, "–", null, null)
 
-    fun update(change: (AppState) -> AppState) {
+    @Synchronized fun update(change: (AppState) -> AppState) {
         if (load == Load.LOCKED) return
         check(load == Load.READY)
-        val s = change(state); file.write(Codec.write(s).encodeToByteArray()); if (s.theme != state.theme || s.opening != state.opening || !look.exists()) runCatching { look.writeText("${s.theme},${s.opening}") }
+        val s = change(state); unsaved = try { file.write(Codec.write(s).encodeToByteArray()); false } catch (_: Exception) { true }; if (s.theme != state.theme || s.opening != state.opening || !look.exists()) runCatching { look.writeText("${s.theme},${s.opening}") }
         state = s; plan(); onChange()
     }
 
@@ -71,13 +76,13 @@ object Repo {
     fun unlockWith(key: ByteArray): Boolean = try { file.unlockWith(key); tries.clear(); open(); true } catch (_: Exception) { false }
     fun phoneUnlock() { phoneLocked = false }
     /** Wipes the key and everything read with it, or hides the app if the phone's own check is used. */
-    fun lock() { if (load != Load.READY) return; if (guarded) { file.lock(); load = Load.LOCKED; state = AppState(theme = state.theme, opening = state.opening) } else if (state.phoneLock) phoneLocked = true }
+    @Synchronized fun lock() { if (load != Load.READY) return; if (guarded) { file.lock(); load = Load.LOCKED; state = AppState(theme = state.theme, opening = state.opening) } else if (state.phoneLock) phoneLocked = true }
     /** Sets or changes the password, or removes it with null. Also slow on purpose. */
     fun setPassword(password: CharArray?) { check(load == Load.READY); if (state.setUp) update { it.copy(phoneLock = false) }; file.setPassword(password); if (password == null) tries.delete() else tries.clear(); guarded = password != null; plan() }
     /** Checks the password while the app is open. Wrong ones count, exactly as they do on the lock screen. */
     fun check(password: CharArray) { try { file.matches(password); tries.clear() } catch (e: PasswordBox.Wrong) { tries.failed(); throw e } }
     fun copyKey() = file.copyKey()
-    private fun plan() = file.savePlan(if (guarded && state.setUp && state.notify != Notify.OFF) Rules.plan(firms, state, LocalDate.now()).let { p -> "${p.notify},${p.waiting},${p.days.joinToString(";")}".toByteArray() } else null)
+    private fun plan() { runCatching { file.savePlan(if (guarded && state.setUp && state.notify != Notify.OFF) Rules.plan(firms, state, LocalDate.now()).let { p -> "${p.notify},${p.waiting},${p.days.joinToString(";")}".toByteArray() } else null) } }
     /** What reminders need, whether or not the app is locked. */
     fun currentPlan(today: LocalDate): Plan? = when (load) {
         Load.READY -> if (state.setUp && state.notify != Notify.OFF) Rules.plan(firms, state, today) else null
@@ -92,7 +97,7 @@ object Repo {
     fun checked(found: List<Found>, at: Long) = update { s -> s.copy(found = (s.found + found).distinctBy { it.id }.filter { it.id !in s.handled && it.firm in s.requests }, lastCheck = at) }
     fun handled(id: String) = update { it.copy(found = it.found.filter { f -> f.id != id }, handled = (it.handled + id).toList().takeLast(500).toSet()) }
 
-    /** Swaps in a backup. The app's look and lock stay as they are. */
+    /** Swaps in a backup. The app's look and lock stay as they are. Emails dealt with since the backup was made count as new again, because the restored record doesn't have them. */
     fun restore(b: AppState) = update { s -> b.copy(theme = s.theme, opening = s.opening, online = s.online, mail = s.mail, phoneLock = s.phoneLock, lockMinutes = s.lockMinutes) }
 
     private fun change(id: String, f: (Request) -> Request) = update { s -> val r = s.requests[id] ?: return@update s; s.copy(requests = s.requests + (id to f(r))) }
@@ -101,9 +106,9 @@ object Repo {
     fun sent(id: String, ref: String, shared: Set<Detail>, text: String = "", today: LocalDate = LocalDate.now()) = update { it.copy(requests = it.requests + (id to Request(id, today, Rules.dueDate(today), ref, shared, events = listOf(Event(today, Act.SENT, text))))) }
     fun forgetRequest(id: String) = update { it.copy(requests = it.requests - id, found = it.found.filter { f -> f.firm != id }) }
 
-    /** Records a follow-up letter and starts its clock. */
-    fun followed(id: String, act: Act, text: String, today: LocalDate = LocalDate.now()) = change(id) { r ->
-        val n = r.plus(today, act, text).copy(outcome = Outcome.WAITING, closed = null)
+    /** Records a follow-up letter and starts its clock. [extra] is anything about the user it gave that the first letter didn't. */
+    fun followed(id: String, act: Act, text: String, today: LocalDate = LocalDate.now(), extra: Set<Detail> = emptySet()) = change(id) { r ->
+        val n = r.plus(today, act, text).copy(outcome = Outcome.WAITING, closed = null, shared = r.shared + extra)
         when (act) {
             Act.CHASED -> n.copy(stage = maxOf(r.stage, 1), due = Rules.chaseDate(today)); Act.COMPLAINED -> n.copy(stage = maxOf(r.stage, 2), due = Rules.complaintDate(today)); Act.REGULATOR -> n.copy(stage = 3)
             Act.PUSHED -> n.copy(stage = maxOf(r.stage, 1), due = Rules.chaseDate(today))
@@ -127,13 +132,13 @@ object Repo {
     fun name(id: String, by: String) = update { it.copy(named = it.named + (id to by)) }
 
     /** Starts another round: finished requests move to the history, and sites that listed the user are checked afresh. */
-    fun newRound(today: LocalDate = LocalDate.now()) = update { s -> val old = Rules.again(s, today); val ids = old.map { it.firm }.toSet(); s.copy(requests = s.requests - ids, past = s.past + old, lookups = s.lookups - ids) }
+    fun newRound(today: LocalDate = LocalDate.now()) = update { s -> val old = Rules.again(s, today); val ids = old.map { it.firm }.toSet(); s.copy(requests = s.requests - ids, past = s.past + old, lookups = s.lookups - ids, found = s.found.filter { it.firm !in ids }) }
 
     /** Deletes everything and starts again. */
-    fun erase() { file.erase(); tries.delete(); look.delete(); guarded = false; phoneLocked = false; incoming = null; arrived = false; state = AppState(); load = Load.READY; onChange() }
+    @Synchronized fun erase() { era++; unsaved = false; file.erase(); tries.delete(); look.delete(); guarded = false; phoneLocked = false; incoming = null; arrived = false; state = AppState(); load = Load.READY; onChange() }
 
     /** For tests only. */
-    internal fun reset() { state = AppState(); load = Load.LOADING; guarded = false; phoneLocked = false }
+    internal fun reset() { state = AppState(); load = Load.LOADING; guarded = false; phoneLocked = false; unsaved = false }
     internal fun preview(s: AppState, f: List<Firm>) { state = s; builtIn = f; load = Load.READY; phoneLocked = false; guarded = false }
     internal fun previewLock(password: Boolean) { if (password) { guarded = true; load = Load.LOCKED } else phoneLocked = true }
 }

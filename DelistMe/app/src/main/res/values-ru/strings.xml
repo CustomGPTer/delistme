@@ -28,6 +28,8 @@
     <string name="no_browser">На телефоне нет браузера, который может открыть страницу.</string>
     <string name="no_mail">На телефоне не настроено почтовое приложение. Письмо можно скопировать.</string>
     <string name="copied_letter">Письмо скопировано.</string>
+    <string name="full_title">Не удалось сохранить</string>
+    <string name="full_body">Возможно, на телефоне закончилось место. Освободите его и измените что-нибудь в приложении, чтобы всё сохранилось. Если закрыть приложение раньше, последние изменения пропадут.</string>
     <string name="tagline">Верните своё имя.</string>
     <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
     <string name="opening_you">Вы</string>
@@ -533,6 +535,7 @@
     <string name="con_address">Адрес эл. почты</string>
     <string name="con_password">Пароль приложения</string>
     <string name="con_password_hint">Пробелы не важны</string>
+    <string name="con_password_bad">Здесь подходят только латинские буквы, цифры и простые символы. Проверьте пароль.</string>
     <string name="con_paste_go">Вставить</string>
     <string name="con_imap">Сервер входящей почты (IMAP)</string>
     <string name="con_imap_hint">Например, imap.example.com</string>

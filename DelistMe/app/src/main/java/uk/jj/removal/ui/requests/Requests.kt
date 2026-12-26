@@ -43,12 +43,11 @@ import uk.jj.removal.ui.components.*
 import uk.jj.removal.ui.follow.button
 import uk.jj.removal.ui.mail.CheckButton
 import uk.jj.removal.ui.theme.P
-import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 
 @Composable
 fun RequestsTab(nav: Nav) {
-    val today = LocalDate.now(); val st = Repo.state
+    val today = Now.day; val st = Repo.state
     fun rank(r: Request) = when { Rules.needsUser(Rules.step(Repo.firm(r.firm), r, st.profile, today)) -> 0; r.open -> 1; else -> 2 }
     val list = st.requests.values.sortedWith(compareBy({ rank(it) }, { it.due }))
     Page(s(R.string.tab_requests)) {
@@ -84,7 +83,7 @@ fun RequestsTab(nav: Nav) {
 /** One request: where it stands, what to do next, and everything that has happened. [live] is false for an earlier round. */
 @Composable
 fun RequestScreen(r: Request, live: Boolean, nav: Nav) {
-    val p = P; val c = LocalContext.current; val f = Repo.firm(r.firm); val me = Repo.state.profile; val uk = f.uk(me); val step = if (live) Rules.step(f, r, me, LocalDate.now()) else Rules.Step.DONE
+    val p = P; val c = LocalContext.current; val f = Repo.firm(r.firm); val me = Repo.state.profile; val uk = f.uk(me); val step = if (live) Rules.step(f, r, me, Now.day) else Rules.Step.DONE
     var ask by remember { mutableStateOf<Ask?>(null) }; var note by remember { mutableStateOf<Int?>(null) }; val save = saveRecord(f, r) { note = it }
     Page(f.name, nav::back, bottom = {
         val k = step.follow()
@@ -129,7 +128,7 @@ private fun Track(stage: Int, uk: Boolean, c: Color) {
     val said = s(R.string.tr_said, at + 1, steps.size, s(steps[at])); val names = steps.map { s(it) }; val style = MaterialTheme.typography.bodySmall.copy(textAlign = TextAlign.Center); val measure = rememberTextMeasurer(); val density = LocalDensity.current
     BoxWithConstraints(Modifier.fillMaxWidth().padding(top = 18.dp).semantics(mergeDescendants = true) { contentDescription = said }) {
         // With large text or a longer language the names may not fit side by side, so only the current one is shown.
-        val fits = remember(names, maxWidth, style) { names.all { with(density) { measure.measure(it, style).size.width.toDp() } <= maxWidth / steps.size - 2.dp } }
+        val fits = remember(names, maxWidth, style, density) { names.all { with(density) { measure.measure(it, style).size.width.toDp() } <= maxWidth / steps.size - 2.dp } }
         Column {
             Row {
                 names.forEachIndexed { i, t -> val on = i <= at
@@ -173,5 +172,5 @@ fun saveRecord(f: Firm, r: Request, onDone: (Int) -> Unit): () -> Unit {
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri: Uri? -> Lock.release()
         if (uri != null) scope.launch { onDone(withContext(Dispatchers.IO) { try { c.contentResolver.openOutputStream(uri, "wt")!!.use { Record(c, f, r, me).write(it) }; R.string.pdf_saved } catch (_: Exception) { R.string.pdf_failed } }) }
     }
-    return { Lock.hold(); try { launcher.launch(Record.fileName(f)) } catch (_: android.content.ActivityNotFoundException) { onDone(R.string.pdf_failed) } }
+    return { Lock.hold(); try { launcher.launch(Record.fileName(f)) } catch (_: android.content.ActivityNotFoundException) { Lock.release(); onDone(R.string.pdf_failed) } }
 }

@@ -69,6 +69,9 @@ object ReplyReader {
     private val NOT_YET = re("\\b(?:not|cannot|can't|unable|won't|will|shall|would|going to|to be|to have|please|whether|if|once|until|before|unless|should|may|might|could|request(?:s|ed|ing)?|asked|asking|wish|want|right to|how to|nicht|wird|werden|falls|sobald|wenn|bevor|pas|sera|seront|serons|vont être|lorsque|dès que|demandez|souhaitez|non|sarà|saranno|verranno|verrà|quando|una volta|chiede\\w*|será|serán|van a ser|cuando|una vez|solicit\\w*)\\b")
     private val PROMISE_OK = re("\\b(?:has|have|had|'ve|we|was|were|is now|are now) (?:now |already |therefore |also |since |successfully )?(?:been )?(?:now |already |permanently |fully |successfully |completely )?(?:$GONE)\\b")
     private val UNSURE = re("\\b(?:not|cannot|can't|unable|if|once|whether|before|until|when|asked|should|to have|sobald|falls|wenn|nicht)\\b")
+    /** "Nothing has been deleted" and "your data was never deleted" are the opposite of good news, wherever the "no" sits before the verb. */
+    private val NEVER = re("\\b(?:not|never|nothing|none|neither|nor|no (?:\\w+ ){0,3}?(?:data|information|records?|details|deletion|erasure|removal)|keine[rnms]?|nichts|niemals|nie|aucune?|rien|jamais|nessun[oa]?|niente|mai|ningún|ninguna?|nada|nunca|no (?:han?|hemos|se|fue|fueron|está|están))\\b")
+    private fun said(r: Regex, x: String) = r.find(x)?.let { !NEVER.containsMatchIn(x.substring(0, it.range.last + 1)) } == true
     private val ASKED = re("\\b(?:if|to be|request\\w*|wish|want|not|cannot|can't|unable|once)\\b")
     /** Closing lines such as "if you need more information, contact us" say nothing about the request. */
     private val POLITE = re("^\\W*(?:please note that )?(?:if|should|when|falls|wenn|sollten|si|se|qualora|en cas)\\b[^.]{0,30}\\b(?:you|sie|vous|desidera|lei|usted|desea|tiene)\\b")
@@ -103,7 +106,7 @@ object ReplyReader {
                 val ask = x.substringAfter(',', ""); for ((g, r) in RULES) if (g == Guess.ID || g == Guess.INFO) if (r.any { it.containsMatchIn(ask) }) hits.putIfAbsent(g, x)
                 continue
             }
-            val done = FULLY.containsMatchIn(x) || PROMISE_OK.find(x)?.let { !UNSURE.containsMatchIn(x.substring(0, it.range.last + 1)) } == true || DONE.containsMatchIn(x) && !NOT_YET.containsMatchIn(x)
+            val done = said(FULLY, x) || said(PROMISE_OK, x) && PROMISE_OK.find(x)?.let { !UNSURE.containsMatchIn(x.substring(0, it.range.last + 1)) } == true || said(DONE, x) && !NOT_YET.containsMatchIn(x)
             if (STOPPED.containsMatchIn(x) && !ASKED.containsMatchIn(x)) hits.putIfAbsent(Guess.STOPPED, x) else if (done) hits.putIfAbsent(Guess.REMOVED, x)
             for ((g, r) in RULES) if (r.any { it.containsMatchIn(x) } && !(g in setOf(Guess.ID, Guess.FORM, Guess.INFO) && NO_NEED.containsMatchIn(x)) && !(done && g != Guess.REFUSED)) hits.putIfAbsent(g, x)
         }

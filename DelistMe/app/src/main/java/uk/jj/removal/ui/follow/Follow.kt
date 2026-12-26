@@ -46,7 +46,7 @@ fun FollowScreen(k: Follow, r: Request, nav: Nav) {
     val email = f.email != null && k != Follow.REGULATOR; val more = Letters.available(me).filter { it !in r.shared }; val ready = k != Follow.INFO || share.isNotEmpty()
     fun copy() { c.copyPrivately((if (letter.to.isEmpty()) "" else "${letter.to}\n") + "${letter.subject}\n\n${letter.body}"); note = R.string.copied_letter }
     LaunchedEffect(Unit) { Post.clear() }
-    fun sent() { Repo.followed(f.id, k.act, "${letter.subject}\n\n${letter.body}"); if (nav.stack.lastOrNull() != "follow:${k.name}:${f.id}") return; nav.back(); if (nav.stack.lastOrNull() != "req:${f.id}") nav.request(f.id) }
+    fun sent() { Repo.followed(f.id, k.act, "${letter.subject}\n\n${letter.body}", extra = if (k == Follow.INFO) share else emptySet()); if (nav.stack.lastOrNull() != "follow:${k.name}:${f.id}") return; nav.back(); if (nav.stack.lastOrNull() != "req:${f.id}") nav.request(f.id) }
     Page(s(k.title()), nav::back, bottom = {
         if (k == Follow.REGULATOR) PrimaryButton(s(R.string.reg_sent), icon = Icons.Rounded.Check) { sent() }
         else if (opened) {

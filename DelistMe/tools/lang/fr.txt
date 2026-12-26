@@ -24,6 +24,8 @@ d_dob|Date de naissance
 no_browser|Aucun navigateur sur ce téléphone ne peut ouvrir la page.
 no_mail|Aucune application e-mail n’est configurée sur ce téléphone. Vous pouvez copier la lettre.
 copied_letter|Lettre copiée.
+full_title|Impossible d’enregistrer
+full_body|Votre téléphone est peut-être plein. Libérez de la place, puis modifiez quelque chose dans l’app pour tout enregistrer. Si vous fermez l’app avant, vos dernières modifications seront perdues.
 tagline|Reprenez votre nom.
 opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
 opening_you|Vous
@@ -529,6 +531,7 @@ con_paste|Étape 2 : l’ajouter ici
 con_address|Adresse e-mail
 con_password|Mot de passe d’application
 con_password_hint|Les espaces ne comptent pas
+con_password_bad|Seuls les lettres, chiffres et symboles simples fonctionnent ici. Vérifiez le mot de passe.
 con_paste_go|Coller
 con_imap|Serveur entrant (IMAP)
 con_imap_hint|Par exemple imap.example.com

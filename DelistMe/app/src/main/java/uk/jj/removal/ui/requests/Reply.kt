@@ -11,6 +11,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -44,11 +45,11 @@ private fun Guess.follow() = when (this) { Guess.ID -> Follow.ID; Guess.FORM -> 
 /** Takes in what a firm said, suggests what it means, and lets the user decide. */
 @Composable
 fun ReplyScreen(id: String, nav: Nav, mail: Found? = null) {
-    val p = P; val c = LocalContext.current; val st = Repo.state; val text = mail?.text?.ifBlank { mail.subject } ?: Repo.incoming.orEmpty(); var byHand by remember { mutableStateOf(false) }; var empty by remember { mutableStateOf(false) }
+    val p = P; val c = LocalContext.current; val st = Repo.state; val text = mail?.text?.ifBlank { mail.subject } ?: Repo.incoming.orEmpty(); var byHand by rememberSaveable { mutableStateOf(false) }; var empty by remember { mutableStateOf(false) }
     val open = st.requests.values.filter { it.open }
     val firmId = id.ifEmpty { remember(text) { ReplyReader.match(text, st, Repo.firms) } ?: open.singleOrNull()?.firm.orEmpty() }; val r = st.requests[firmId]; val f = r?.let { Repo.firm(it.firm) }
     val reading = remember(text, firmId) { if (text.isBlank()) null else ReplyReader.read(text, r, f, Repo.firms, st.profile) }
-    var picked by remember(reading) { mutableStateOf(reading?.guess) }; var all by remember(reading) { mutableStateOf(reading?.guess == null) }; var whole by remember { mutableStateOf(false) }; var cut by remember(text) { mutableStateOf(false) }
+    var picked by rememberSaveable(reading) { mutableStateOf(reading?.guess) }; var all by rememberSaveable(reading) { mutableStateOf(reading?.guess == null) }; var whole by remember { mutableStateOf(false) }; var cut by remember(text) { mutableStateOf(false) }
     fun leave() { Repo.incoming = null; nav.back() }
     androidx.activity.compose.BackHandler { leave() }
     val choosing = f != null && (text.isNotBlank() || byHand)

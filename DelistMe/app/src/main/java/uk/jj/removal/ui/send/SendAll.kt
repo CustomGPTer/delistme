@@ -17,6 +17,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import uk.jj.removal.Nav
 import uk.jj.removal.R
@@ -45,7 +47,7 @@ fun SendAllScreen(ids: List<String>, nav: Nav) {
     val finished = started && !Post.sending; val good = mail.count(::gone); val bad = finished && chosen.any { Post.marks[it.id] == Post.Mark.FAILED }
     Page(s(if (!finished) R.string.all_title else if (bad) R.string.all_part else R.string.all_done), nav::back, bottom = {
         when {
-            Post.sending -> Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), Arrangement.Center, Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(24.dp), color = p.mint, strokeWidth = 2.5.dp); Spacer(Modifier.width(12.dp)); Text(s(R.string.all_sending, good, Post.marks.size), style = MaterialTheme.typography.labelLarge, color = p.mint) }
+            Post.sending -> Row(Modifier.fillMaxWidth().heightIn(min = 56.dp), Arrangement.Center, Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(24.dp), color = p.mint, strokeWidth = 2.5.dp); Spacer(Modifier.width(12.dp)); Text(s(R.string.all_sending, Post.marks.values.count { it == Post.Mark.SENT }, Post.marks.size), style = MaterialTheme.typography.labelLarge, color = p.mint) }
             bad -> { PrimaryButton(s(R.string.all_retry), icon = Icons.Rounded.Refresh) { Post.clear(); started = false }; SecondaryButton(s(R.string.fin_go)) { nav.tab(uk.jj.removal.Tab.REQUESTS) } }
             finished && forms.any { it.id !in Repo.state.requests } -> PrimaryButton(pluralStringResource(R.plurals.all_forms_go, forms.size, forms.size)) { nav.swap("send:" + forms.joinToString(",") { it.id }) }
             finished -> PrimaryButton(s(R.string.fin_go)) { nav.tab(uk.jj.removal.Tab.REQUESTS) }
@@ -64,7 +66,7 @@ fun SendAllScreen(ids: List<String>, nav: Nav) {
                     Spacer(Modifier.width(8.dp))
                     when (mark) {
                         Post.Mark.SENT -> Icon(Icons.Rounded.CheckCircle, s(R.string.all_sent), tint = p.mint); Post.Mark.FAILED -> Icon(Icons.Rounded.ErrorOutline, s(R.string.all_failed), tint = p.warn); Post.Mark.WAITING -> CircularProgressIndicator(Modifier.size(20.dp), color = p.peri, strokeWidth = 2.dp)
-                        null -> if (!started) Checkbox(on, { off = (if (on) left + f.id else left - f.id).filter { it.isNotEmpty() }.joinToString(",") }, colors = CheckboxDefaults.colors(checkedColor = p.mint, checkmarkColor = p.onMint, uncheckedColor = p.faint))
+                        null -> if (!started) Checkbox(on, { off = (if (on) left + f.id else left - f.id).filter { it.isNotEmpty() }.joinToString(",") }, Modifier.semantics { contentDescription = f.name }, colors = CheckboxDefaults.colors(checkedColor = p.mint, checkmarkColor = p.onMint, uncheckedColor = p.faint))
                     }
                 }
                 if (open == f.id && !started && !gone(f)) {

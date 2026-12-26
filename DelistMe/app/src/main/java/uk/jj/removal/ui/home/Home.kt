@@ -49,7 +49,7 @@ import java.time.LocalDate
 
 @Composable
 fun HomeTab(nav: Nav) {
-    val p = P; val st = Repo.state; val today = LocalDate.now(); val firms = Repo.firms
+    val p = P; val st = Repo.state; val today = Now.day; val firms = Repo.firms
     val next = Rules.next(firms, st, today)
     Page(null) {
         Row(Modifier.padding(top = 16.dp, bottom = 16.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -119,6 +119,7 @@ private fun NextCard(next: Rules.Next, nav: Nav) {
 }
 
 /** Real counts only. There is no invented "privacy score". */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ProgressCard(st: AppState, firms: List<Firm>, today: LocalDate) {
     val p = P; val rs = st.requests.values
@@ -128,7 +129,8 @@ private fun ProgressCard(st: AppState, firms: List<Firm>, today: LocalDate) {
     LaunchedEffect(Unit) { grow.animateTo(1f, tween(900, easing = FastOutSlowInEasing)) }
     val said = s(R.string.ring_said, rs.size, total, closed, waiting, late)
     GlassCard {
-        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.semantics(mergeDescendants = true) { contentDescription = said }) {
+        // With the largest text sizes the counts go under the ring, where there's room for them.
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp), modifier = Modifier.semantics(mergeDescendants = true) { contentDescription = said }) {
             Box(Modifier.size(128.dp), contentAlignment = Alignment.Center) {
                 Canvas(Modifier.fillMaxSize().padding(8.dp)) {
                     val st0 = Stroke(12.dp.toPx(), cap = StrokeCap.Round); drawArc(p.muted.copy(alpha = 0.16f), 0f, 360f, false, style = st0)
@@ -138,13 +140,12 @@ private fun ProgressCard(st: AppState, firms: List<Firm>, today: LocalDate) {
                         drawArc(Brush.linearGradient(c, Offset.Zero, Offset(size.width, size.height)), a + inset, (sweep - inset * 2).coerceAtLeast(0.5f), false, Offset.Zero, Size(size.width, size.height), style = st0); a += sweep
                     }
                 }
-                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                InShape { Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text("${rs.size}", fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = 36.sp, lineHeight = 38.sp, color = p.text)
                     Text(s(R.string.ring_of, total), style = MaterialTheme.typography.bodySmall.copy(lineHeight = 16.sp), textAlign = TextAlign.Center, modifier = Modifier.widthIn(max = 84.dp))
-                }
+                } }
             }
-            Spacer(Modifier.width(20.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+            Column(Modifier.align(Alignment.CenterVertically), verticalArrangement = Arrangement.spacedBy(9.dp)) {
                 Text(s(R.string.ring_title), style = MaterialTheme.typography.titleMedium)
                 Count(p.mint, closed, s(R.string.ring_closed)); Count(p.peri, waiting, s(R.string.ring_waiting)); Count(p.warn, late, s(R.string.ring_late))
             }

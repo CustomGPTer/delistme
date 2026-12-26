@@ -33,11 +33,12 @@ import uk.jj.removal.security.PhoneCheck
 import uk.jj.removal.security.Strength
 import uk.jj.removal.ui.components.*
 import uk.jj.removal.ui.opening.mark
+import uk.jj.removal.ui.Now
 import uk.jj.removal.ui.s
 import uk.jj.removal.ui.theme.P
 
 @Composable
-private fun wait(ms: Long): String { val sec = (ms + 999) / 1000; return if (sec < 60) s(R.string.lk_wait_s, sec) else s(R.string.lk_wait_m, (sec + 59) / 60) }
+private fun wait(ms: Long): String { val sec = maxOf((ms + 999) / 1000, 2); return if (sec < 120) s(R.string.lk_wait_s, sec) else s(R.string.lk_wait_m, (sec + 59) / 60) }
 
 /** Counts down any wait after wrong passwords. */
 @Composable
@@ -80,20 +81,21 @@ fun LockSettings(nav: Nav) {
     var note by remember { mutableStateOf<Int?>(null) }; var need by remember { mutableStateOf<(() -> Unit)?>(null) }; var finger by remember { mutableStateOf(a != null && PhoneCheck.enrolled(a)) }
     // Any change to a lock that's on needs the lock opened first.
     fun first(then: () -> Unit) { note = null; when (now) { 0 -> then(); 1 -> if (a != null && PhoneCheck.secure(a)) PhoneCheck.ask(a) { if (it) then() } else then(); else -> need = then } }
+    fun passwordOff(then: () -> Unit = {}) = try { Repo.setPassword(null); a?.let(PhoneCheck::forget); finger = false; then() } catch (_: Exception) { Repo.unsaved = true }
     fun phoneOn() { if (a == null || !PhoneCheck.secure(a)) note = R.string.lk_no_screen_lock else if (now == 2) nav.back() else PhoneCheck.ask(a) { ok -> if (ok) Repo.update { it.copy(phoneLock = true) } } }
     need?.let { then -> AskPassword({ need = null }) { need = null; then() }; return }
     Page(s(R.string.set_lock), nav::back) {
         Text(s(R.string.lk_body), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 12.dp, bottom = 16.dp))
         GlassCard(padding = 8.dp) {
-            Choice(s(R.string.lk_off), s(R.string.lk_off_sub), now == 0) { if (now != 0) first { if (now == 2) { Repo.setPassword(null); a?.let(PhoneCheck::forget); finger = false } else Repo.update { it.copy(phoneLock = false) } } }
-            Choice(s(R.string.lk_phone), s(R.string.lk_phone_sub), now == 1) { when (now) { 0 -> phoneOn(); 2 -> if (a == null || !PhoneCheck.secure(a)) note = R.string.lk_no_screen_lock else first { Repo.setPassword(null); PhoneCheck.forget(a); finger = false; Repo.update { it.copy(phoneLock = true) } } } }
+            Choice(s(R.string.lk_off), s(R.string.lk_off_sub), now == 0) { if (now != 0) first { if (now == 2) passwordOff() else Repo.update { it.copy(phoneLock = false) } } }
+            Choice(s(R.string.lk_phone), s(R.string.lk_phone_sub), now == 1) { when (now) { 0 -> phoneOn(); 2 -> if (a == null || !PhoneCheck.secure(a)) note = R.string.lk_no_screen_lock else first { passwordOff { Repo.update { it.copy(phoneLock = true) } } } } }
             Choice(s(R.string.lk_own), s(R.string.lk_own_sub), now == 2) { if (now != 2) first { nav.go("password") } }
         }
         note?.let { Text(s(it), style = MaterialTheme.typography.bodyMedium, color = p.warn, modifier = Modifier.padding(top = 12.dp, start = 4.dp)) }
         if (now == 2) {
             Spacer(Modifier.height(14.dp))
             GlassCard(padding = 10.dp) {
-                if (a != null && PhoneCheck.fingerprint(a)) RowItem(Icons.Rounded.Fingerprint, s(R.string.lk_finger_on), s(R.string.lk_finger_on_sub), trailing = { Toggle(finger) { on -> if (on) PhoneCheck.enrol(a, Repo.copyKey()) { finger = it; if (!it) note = R.string.lk_finger_failed } else { PhoneCheck.forget(a); finger = false } } })
+                if (a != null && remember(Now.visits) { PhoneCheck.fingerprint(a) }) RowItem(Icons.Rounded.Fingerprint, s(R.string.lk_finger_on), s(R.string.lk_finger_on_sub), trailing = { Toggle(finger, s(R.string.lk_finger_on)) { on -> if (on) PhoneCheck.enrol(a, Repo.copyKey()) { finger = it; if (!it) note = R.string.lk_finger_failed } else { PhoneCheck.forget(a); finger = false } } })
                 RowItem(Icons.Rounded.Password, s(R.string.lk_change), onClick = { first { nav.go("password") } })
             }
         }

@@ -115,10 +115,12 @@ data class AppState(
 /** What reminders need to know. It holds dates only, so they still work while the app is locked. */
 data class Plan(val notify: Notify, val waiting: Boolean, val days: List<LocalDate>) {
     private fun due(today: LocalDate) = waiting || days.any { !it.isAfter(today) }
+    /** A last reminder dated in the future means the phone's clock was wrong, so it doesn't count. */
+    private fun LocalDate?.real(today: LocalDate) = this?.takeIf { !it.isAfter(today) }
     /** Whether to remind today: something new is ready, or a week has passed since the last nudge. */
-    fun remindToday(today: LocalDate, last: LocalDate?) = due(today) && (last == null || !today.isBefore(last.plusDays(7)) || days.any { it.isAfter(last) && !it.isAfter(today) })
+    fun remindToday(today: LocalDate, before: LocalDate?): Boolean { val last = before.real(today); return due(today) && (last == null || !today.isBefore(last.plusDays(7)) || days.any { it.isAfter(last) && !it.isAfter(today) }) }
     /** The next day worth looking again. */
-    fun next(today: LocalDate, last: LocalDate?): LocalDate? = (days.filter { it.isAfter(today) } + listOfNotNull(if (due(today)) maxOf(last?.plusDays(7) ?: today, today) else null)).minOrNull()
+    fun next(today: LocalDate, last: LocalDate?): LocalDate? = (days.filter { it.isAfter(today) } + listOfNotNull(if (due(today)) maxOf(last.real(today)?.plusDays(7) ?: today, today) else null)).minOrNull()
 }
 
 /** Where a firm sits for this user. The order is the order shown. */

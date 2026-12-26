@@ -24,6 +24,8 @@ d_dob|Doğum tarihi
 no_browser|Bu telefonda sayfayı açabilecek bir tarayıcı yok.
 no_mail|Bu telefonda kurulu e-posta uygulaması yok. Mektubu kopyalayabilirsiniz.
 copied_letter|Mektup kopyalandı.
+full_title|Kaydedilemedi
+full_body|Telefonunuz dolmuş olabilir. Biraz yer açın, sonra her şeyin kaydedilmesi için uygulamada bir şeyi değiştirin. Uygulamayı önce kapatırsanız son değişiklikleriniz kaybolur.
 tagline|Adınızı geri alın.
 opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
 opening_you|Siz
@@ -529,6 +531,7 @@ con_paste|2. adım: buraya ekleyin
 con_address|E-posta adresi
 con_password|Uygulama şifresi
 con_password_hint|Boşluklar önemli değil
+con_password_bad|Burada yalnızca basit harfler, rakamlar ve simgeler kullanılabilir. Parolayı kontrol edin.
 con_paste_go|Yapıştır
 con_imap|Gelen posta sunucusu (IMAP)
 con_imap_hint|Örneğin imap.example.com
