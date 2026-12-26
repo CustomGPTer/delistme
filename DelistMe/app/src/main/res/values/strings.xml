@@ -255,6 +255,7 @@
     <string name="pr_5b">Nobody is told that you use this app, including us.</string>
     <string name="about_dev">Developed by Jonathan Jackson</string>
     <string name="about_body">Part of Torus Apps: free apps that are private by design.</string>
+    <string name="about_src">Source code</string>
     <string name="about_legal">Good to know</string>
     <string name="about_legal_body">The letters use your rights under UK and EU data protection law. They aren\'t legal advice. Firms can sometimes refuse, for example where the law makes them keep a record, but they must stop using your details for marketing if you ask.</string>
     <string name="about_lic">Licences</string>

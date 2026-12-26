@@ -226,6 +226,7 @@ pr_5|Niente account, pubblicità o tracciamento
 pr_5b|Nessuno sa che usi questa app, nemmeno noi.
 about_dev|Sviluppata da Jonathan Jackson
 about_body|Fa parte di Torus Apps: app gratuite, private fin dalla progettazione.
+about_src|Codice sorgente
 about_legal|Buono a sapersi
 about_legal_body|Le lettere usano i tuoi diritti secondo le leggi sulla protezione dei dati del Regno Unito e dell’UE. Non sono consulenza legale. A volte le aziende possono rifiutare, per esempio se la legge impone di conservare un dato, ma devono smettere di usarli per il marketing se lo chiedi.
 about_lic|Licenze

@@ -230,6 +230,7 @@
     <string name="pr_5b">没有人知道您在使用这个应用，包括我们。</string>
     <string name="about_dev">开发者：Jonathan Jackson</string>
     <string name="about_body">属于 Torus Apps：免费且注重隐私的应用。</string>
+    <string name="about_src">源代码</string>
     <string name="about_legal">须知</string>
     <string name="about_legal_body">这些信件依据英国和欧盟数据保护法赋予您的权利，并非法律意见。公司有时可以拒绝，例如法律要求他们保留记录，但如果您提出要求，他们必须停止将您的资料用于营销。</string>
     <string name="about_lic">许可</string>

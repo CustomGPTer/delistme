@@ -35,8 +35,8 @@ android {
         applicationId = appId
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
         resValue("string", "app_name", appName)
         resourceConfigurations += listOf("en", "de", "es", "fr", "in", "it", "pt-rBR", "ru", "tr", "hi", "b+zh+Hans")
     }
@@ -93,7 +93,8 @@ android {
                 it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2")
                 it.systemProperty("robolectric.dependency.repo.id", "gcs")
                 it.systemProperty("shots.dir", rootProject.file("build/shots").absolutePath)
-                it.maxHeapSize = "3g"; it.jvmArgs("--add-opens=java.base/java.net=ALL-UNNAMED")
+                it.maxHeapSize = "3g"; it.setForkEvery(1) // a fresh start for each test class, so one can't upset the next
+                it.jvmArgs("--add-opens=java.base/java.net=ALL-UNNAMED")
                 if (!it.name.contains("Debug")) it.exclude("**/ShotsTest*")
             }
         }

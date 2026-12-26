@@ -226,6 +226,7 @@ pr_5|Kein Konto, keine Werbung, kein Tracking
 pr_5b|Niemand erfährt, dass du diese App nutzt, auch wir nicht.
 about_dev|Entwickelt von Jonathan Jackson
 about_body|Teil von Torus Apps: kostenlose Apps, die von Grund auf privat sind.
+about_src|Quellcode
 about_legal|Gut zu wissen
 about_legal_body|Die Briefe nutzen deine Rechte nach dem Datenschutzrecht der EU und des Vereinigten Königreichs. Sie sind keine Rechtsberatung. Firmen dürfen manchmal ablehnen, etwa wenn sie etwas gesetzlich aufbewahren müssen. Werbung müssen sie auf deinen Wunsch aber immer beenden.
 about_lic|Lizenzen

@@ -226,6 +226,7 @@ pr_5|Hesap, reklam veya izleme yok
 pr_5b|Bu uygulamayı kullandığınızı kimse bilmez, biz de dahil.
 about_dev|Geliştiren: Jonathan Jackson
 about_body|Torus Apps’in parçası: baştan gizlilik için tasarlanmış ücretsiz uygulamalar.
+about_src|Kaynak kodu
 about_legal|Bilmenizde yarar var
 about_legal_body|Mektuplar, Birleşik Krallık ve AB veri koruma yasalarındaki haklarınızı kullanır. Hukuki tavsiye değildir. Şirketler bazen reddedebilir, örneğin yasa bir kaydı tutmalarını gerektiriyorsa; ama isterseniz bilgilerinizi pazarlamada kullanmayı bırakmak zorundadırlar.
 about_lic|Lisanslar

@@ -230,6 +230,7 @@
     <string name="pr_5b">Никто не узнает, что вы пользуетесь приложением, даже мы.</string>
     <string name="about_dev">Разработчик: Jonathan Jackson</string>
     <string name="about_body">Часть Torus Apps: бесплатные приложения, в которых приватность заложена изначально.</string>
+    <string name="about_src">Исходный код</string>
     <string name="about_legal">Полезно знать</string>
     <string name="about_legal_body">Письма опираются на ваши права по законам о защите данных Великобритании и ЕС. Это не юридическая консультация. Иногда фирма может отказать, например если закон обязывает хранить запись, но прекратить рекламу по вашей просьбе она обязана.</string>
     <string name="about_lic">Лицензии</string>

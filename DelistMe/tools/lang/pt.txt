@@ -226,6 +226,7 @@ pr_5|Sem conta, anúncios ou rastreamento
 pr_5b|Ninguém fica sabendo que você usa este app, nem nós.
 about_dev|Desenvolvido por Jonathan Jackson
 about_body|Parte da Torus Apps: apps gratuitos e privados desde a concepção.
+about_src|Código-fonte
 about_legal|Bom saber
 about_legal_body|As cartas usam seus direitos nas leis de proteção de dados do Reino Unido e da UE. Não são consultoria jurídica. Às vezes a empresa pode recusar, por exemplo se a lei a obriga a guardar um registro, mas precisa parar de usar seus dados para marketing se você pedir.
 about_lic|Licenças

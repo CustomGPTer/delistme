@@ -230,6 +230,7 @@
     <string name="pr_5b">Nessuno sa che usi questa app, nemmeno noi.</string>
     <string name="about_dev">Sviluppata da Jonathan Jackson</string>
     <string name="about_body">Fa parte di Torus Apps: app gratuite, private fin dalla progettazione.</string>
+    <string name="about_src">Codice sorgente</string>
     <string name="about_legal">Buono a sapersi</string>
     <string name="about_legal_body">Le lettere usano i tuoi diritti secondo le leggi sulla protezione dei dati del Regno Unito e dell’UE. Non sono consulenza legale. A volte le aziende possono rifiutare, per esempio se la legge impone di conservare un dato, ma devono smettere di usarli per il marketing se lo chiedi.</string>
     <string name="about_lic">Licenze</string>

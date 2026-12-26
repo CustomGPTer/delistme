@@ -88,4 +88,9 @@ class JourneyTest {
         Repo.update { AppState(ALEX, true) }; open(listOf("optouts")); tap("Text it for free"); val i = shadowOf(app).nextStartedActivity; assertEquals("smsto:85095", i.data.toString()); assertEquals("TPS alex@example.com", i.getStringExtra("sms_body"))
         tap("I've done this"); assertEquals(java.time.LocalDate.now(), Repo.state.optOuts["MPS"]); see("Done on"); tap("Mark as not done"); assertTrue(Repo.state.optOuts.isEmpty())
     }
+    /** About opens the source code page, and only when it's tapped. */
+    @Test fun aboutOpensTheSourceCode() {
+        Repo.update { AppState(ALEX, true) }; open(listOf("about")); assertNull(shadowOf(app).nextStartedActivity); tap("Source code")
+        val i = shadowOf(app).nextStartedActivity; assertEquals(android.content.Intent.ACTION_VIEW, i.action); assertEquals("https://github.com/CustomGPTer/delistme", i.data.toString())
+    }
 }

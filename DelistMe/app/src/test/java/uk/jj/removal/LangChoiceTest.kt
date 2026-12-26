@@ -50,7 +50,7 @@ class LangChoiceTest : Samples() {
     /** The real opening of the app sets the language again, whatever was in use before. */
     @Test @Config(qualifiers = "en-rGB") fun openingTheAppResetsTheDates() {
         Lang.settle(app.createConfigurationContext(android.content.res.Configuration(app.resources.configuration).apply { setLocale(Locale.forLanguageTag("zh-Hans-CN")) })); assertTrue("月" in day.pretty())
-        Robolectric.buildActivity(MainActivity::class.java).create(); assertEquals("5 Jan 2027", day.pretty())
+        val a = Robolectric.buildActivity(MainActivity::class.java).create(); assertEquals("5 Jan 2027", day.pretty()); a.destroy() // left open, it keeps the test clock busy for every test after it
     }
     @Test @Config(qualifiers = "ru") fun russianDatesDoNotDoubleTheFullStop() { Lang.settle(app); val t = app.getString(R.string.next_wait_body, day.pretty()); assertTrue(t, t.endsWith("2027.")) }
     @Test fun everyListedLanguageHasItsOwnWords() {

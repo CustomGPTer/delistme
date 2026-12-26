@@ -230,6 +230,7 @@
     <string name="pr_5b">Bu uygulamayı kullandığınızı kimse bilmez, biz de dahil.</string>
     <string name="about_dev">Geliştiren: Jonathan Jackson</string>
     <string name="about_body">Torus Apps’in parçası: baştan gizlilik için tasarlanmış ücretsiz uygulamalar.</string>
+    <string name="about_src">Kaynak kodu</string>
     <string name="about_legal">Bilmenizde yarar var</string>
     <string name="about_legal_body">Mektuplar, Birleşik Krallık ve AB veri koruma yasalarındaki haklarınızı kullanır. Hukuki tavsiye değildir. Şirketler bazen reddedebilir, örneğin yasa bir kaydı tutmalarını gerektiriyorsa; ama isterseniz bilgilerinizi pazarlamada kullanmayı bırakmak zorundadırlar.</string>
     <string name="about_lic">Lisanslar</string>

@@ -136,7 +136,10 @@ fun AboutScreen(nav: Nav) { val c = LocalContext.current; val name = s(R.string.
     Page(s(R.string.set_about, name), nav::back) {
         Text(name, style = MaterialTheme.typography.displaySmall, modifier = Modifier.padding(top = 18.dp)); Text(s(R.string.version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodyMedium)
         Text(s(R.string.about_dev), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 18.dp)); Text(s(R.string.about_body), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 8.dp, bottom = 16.dp))
-        GlassCard(padding = 10.dp) { RowItem(Icons.Rounded.Apps, s(R.string.set_apps), "torusapps.com", onClick = { c.openPage("https://torusapps.com/") }) }
+        GlassCard(padding = 10.dp) {
+            RowItem(Icons.Rounded.Apps, s(R.string.set_apps), "torusapps.com", onClick = { c.openPage("https://torusapps.com/") })
+            RowItem(Icons.Rounded.Code, s(R.string.about_src), "github.com/CustomGPTer/delistme", onClick = { c.openPage("https://github.com/CustomGPTer/delistme") })
+        }
         SectionLabel(s(R.string.about_legal)); Text(s(R.string.about_legal_body), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 4.dp))
         SectionLabel(s(R.string.about_lic)); Text(s(R.string.about_lic_body), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(horizontal = 4.dp))
     }

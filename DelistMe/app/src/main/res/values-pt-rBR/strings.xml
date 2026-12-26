@@ -230,6 +230,7 @@
     <string name="pr_5b">Ninguém fica sabendo que você usa este app, nem nós.</string>
     <string name="about_dev">Desenvolvido por Jonathan Jackson</string>
     <string name="about_body">Parte da Torus Apps: apps gratuitos e privados desde a concepção.</string>
+    <string name="about_src">Código-fonte</string>
     <string name="about_legal">Bom saber</string>
     <string name="about_legal_body">As cartas usam seus direitos nas leis de proteção de dados do Reino Unido e da UE. Não são consultoria jurídica. Às vezes a empresa pode recusar, por exemplo se a lei a obriga a guardar um registro, mas precisa parar de usar seus dados para marketing se você pedir.</string>
     <string name="about_lic">Licenças</string>

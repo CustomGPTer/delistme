@@ -226,6 +226,7 @@ pr_5|Tanpa akun, iklan, atau pelacakan
 pr_5b|Tidak ada yang tahu Anda memakai aplikasi ini, termasuk kami.
 about_dev|Dikembangkan oleh Jonathan Jackson
 about_body|Bagian dari Torus Apps: aplikasi gratis yang dirancang menjaga privasi.
+about_src|Kode sumber
 about_legal|Perlu diketahui
 about_legal_body|Surat ini memakai hak Anda menurut hukum perlindungan data Britania Raya dan Uni Eropa. Ini bukan nasihat hukum. Kadang perusahaan boleh menolak, misalnya jika hukum mewajibkan mereka menyimpan catatan, tetapi mereka harus berhenti memakai data Anda untuk pemasaran jika Anda meminta.
 about_lic|Lisensi
