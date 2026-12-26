@@ -1,0 +1,227 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Jonathan Jackson – torusapps.com
+// Forks must keep the torusapps.com credit. See NOTICE.
+
+package uk.jj.removal.ui.components
+
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsFocusedAsState
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Visibility
+import androidx.compose.material.icons.rounded.VisibilityOff
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import uk.jj.removal.R
+import uk.jj.removal.ui.theme.Manrope
+import uk.jj.removal.ui.theme.P
+
+val CardShape = RoundedCornerShape(24.dp)
+val ButtonShape = RoundedCornerShape(18.dp)
+private val FieldShape = RoundedCornerShape(16.dp)
+
+/** Text columns never stretch wider than this, so tablets and open folds stay easy to read. */
+val MaxWidth = 620.dp
+
+@Composable
+fun GlassCard(modifier: Modifier = Modifier, padding: Dp = 18.dp, tint: Color? = null, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    val p = P
+    val fill = if (tint != null) Brush.linearGradient(listOf(tint.copy(alpha = if (p.dark) 0.20f else 0.13f), if (p.dark) p.surface else p.solid)) else Brush.linearGradient(listOf(p.surface, p.surface))
+    Column(
+        modifier.fillMaxWidth().clip(CardShape).background(if (p.dark) Color.Transparent else p.solid).background(fill).border(1.dp, tint?.copy(alpha = 0.38f) ?: p.border, CardShape)
+            .then(if (onClick != null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier).padding(padding), content = content,
+    )
+}
+
+@Composable
+fun PrimaryButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, icon: ImageVector? = null, onClick: () -> Unit) {
+    val p = P; val source = remember { MutableInteractionSource() }; val pressed by source.collectIsPressedAsState()
+    val scale by animateFloatAsState(if (pressed) 0.975f else 1f, tween(110), label = "press")
+    val a by animateFloatAsState(if (enabled) 1f else 0.38f, tween(180), label = "on")
+    Box(
+        modifier.scale(scale).fillMaxWidth().heightIn(min = 56.dp).clip(ButtonShape).background(Brush.linearGradient(listOf(p.mint.copy(alpha = a), p.mintDeep.copy(alpha = a))))
+            .clickable(source, null, enabled, role = Role.Button, onClick = onClick).padding(horizontal = 20.dp, vertical = 14.dp), contentAlignment = Alignment.Center,
+    ) { ButtonLabel(text, icon, p.onMint) }
+}
+
+@Composable
+fun SecondaryButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? = null, tint: Color? = null, onClick: () -> Unit) {
+    val p = P; val c = tint ?: p.mint
+    Box(
+        modifier.fillMaxWidth().heightIn(min = 54.dp).clip(ButtonShape).background(if (p.dark) p.surface else p.solid).border(1.dp, c.copy(alpha = 0.36f), ButtonShape)
+            .clickable(role = Role.Button, onClick = onClick).padding(horizontal = 18.dp, vertical = 13.dp), contentAlignment = Alignment.Center,
+    ) { ButtonLabel(text, icon, c) }
+}
+
+@Composable
+private fun ButtonLabel(text: String, icon: ImageVector?, c: Color) = Row(verticalAlignment = Alignment.CenterVertically) {
+    if (icon != null) { Icon(icon, null, tint = c, modifier = Modifier.size(20.dp)); Spacer(Modifier.width(10.dp)) }
+    Text(text, style = MaterialTheme.typography.labelLarge, color = c, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+}
+
+/** Two buttons next to each other, or one above the other when a word wouldn't fit in half the width. */
+@Composable
+fun ButtonPair(modifier: Modifier = Modifier, content: @Composable () -> Unit) = Layout(content, modifier) { two, c ->
+    val gap = 10.dp.roundToPx(); val half = (c.maxWidth - gap) / 2
+    if (two.all { it.minIntrinsicWidth(c.maxHeight) <= half }) {
+        val tall = two.maxOf { it.minIntrinsicHeight(half) }; val put = two.map { it.measure(Constraints(half, half, tall, Constraints.Infinity)) }
+        layout(c.maxWidth, put.maxOf { it.height }) { put.forEachIndexed { i, x -> x.placeRelative(i * (half + gap), 0) } }
+    } else {
+        val put = two.map { it.measure(Constraints(c.maxWidth, c.maxWidth)) }
+        layout(c.maxWidth, put.sumOf { it.height } + gap * (put.size - 1)) { var y = 0; put.forEach { it.placeRelative(0, y); y += it.height + gap } }
+    }
+}
+
+/** A one-line label that gets slightly smaller if it wouldn't fit, rather than losing its end. */
+@Composable
+fun FitLabel(text: String, style: TextStyle, colour: Color) {
+    var size by remember(text, style) { mutableFloatStateOf(1f) }
+    Text(text, style = style.copy(fontSize = style.fontSize * size), color = colour, maxLines = 1, softWrap = false, onTextLayout = { if (it.hasVisualOverflow && size > 0.62f) size -= 0.04f })
+}
+
+@Composable
+fun Pill(text: String, colour: Color = P.mint, icon: ImageVector? = null, modifier: Modifier = Modifier) = Row(
+    modifier.clip(CircleShape).background(colour.copy(alpha = 0.13f)).border(1.dp, colour.copy(alpha = 0.26f), CircleShape).padding(horizontal = 11.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically,
+) {
+    if (icon != null) { Icon(icon, null, tint = colour, modifier = Modifier.size(14.dp)); Spacer(Modifier.width(6.dp)) }
+    Text(text, fontFamily = Manrope, fontWeight = FontWeight.Bold, fontSize = 12.sp, lineHeight = 16.sp, color = colour)
+}
+
+/** A detail the user can switch on or off for one letter. */
+@Composable
+fun ToggleChip(text: String, on: Boolean, enabled: Boolean = true, onClick: () -> Unit) {
+    val p = P; val c = if (on) p.mint else p.faint
+    Row(
+        Modifier.clip(CircleShape).background(if (on) p.mint.copy(alpha = 0.15f) else Color.Transparent).border(1.dp, c.copy(alpha = if (on) 0.45f else 0.3f), CircleShape)
+            .toggleable(on, enabled = enabled, role = Role.Checkbox) { onClick() }.heightIn(min = 40.dp).padding(horizontal = 14.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically,
+    ) {
+        if (on) { Icon(Icons.Rounded.Check, null, tint = c, modifier = Modifier.size(16.dp)); Spacer(Modifier.width(6.dp)) }
+        Text(text, style = MaterialTheme.typography.labelMedium, color = if (on) p.text else p.muted)
+    }
+}
+
+@Composable
+fun SectionLabel(text: String, modifier: Modifier = Modifier) = Text(text, style = MaterialTheme.typography.titleSmall, color = P.muted, modifier = modifier.padding(start = 4.dp, top = 24.dp, bottom = 10.dp).semantics { heading() })
+
+@Composable
+fun IconTile(icon: ImageVector, tint: Color = P.mint, size: Dp = 42.dp) = Box(Modifier.size(size).clip(RoundedCornerShape(size * 0.32f)).background(tint.copy(alpha = 0.15f)), contentAlignment = Alignment.Center) { Icon(icon, null, tint = tint, modifier = Modifier.size(size * 0.52f)) }
+
+/** A firm's initials in a soft tile. Real logos are never used, so nothing looks like it comes from the firm. */
+@Composable
+fun Monogram(name: String, tint: Color, size: Dp = 46.dp) = Box(Modifier.size(size).clip(RoundedCornerShape(size * 0.32f)).background(Brush.linearGradient(listOf(tint.copy(alpha = 0.26f), tint.copy(alpha = 0.10f)))), contentAlignment = Alignment.Center) {
+    val s = name.split(' ', '.', '&').filter { it.isNotBlank() }.let { w -> if (w.size > 1 && w[1].first().isUpperCase()) "${w[0].first()}${w[1].first()}" else w[0].take(if (w[0].first().isDigit()) 3 else 1) }.uppercase()
+    Text(s, fontFamily = Manrope, fontWeight = FontWeight.ExtraBold, fontSize = (size.value * if (s.length > 2) 0.29f else 0.37f).sp, color = tint)
+}
+
+@Composable
+fun RowItem(icon: ImageVector, title: String, sub: String? = null, tint: Color = P.mint, onClick: (() -> Unit)? = null, trailing: (@Composable () -> Unit)? = null) {
+    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).then(if (onClick != null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier).padding(horizontal = 6.dp, vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
+        IconTile(icon, tint, 40.dp); Spacer(Modifier.width(14.dp))
+        Column(Modifier.weight(1f)) { Text(title, style = MaterialTheme.typography.titleMedium, color = if (tint == P.danger) tint else P.text); if (sub != null) Text(sub, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp)) }
+        if (trailing != null) { Spacer(Modifier.width(10.dp)); trailing() } else if (onClick != null) Chevron()
+    }
+}
+@Composable fun Chevron() = Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = P.faint)
+
+@Composable
+fun Field(value: String, onChange: (String) -> Unit, label: String, modifier: Modifier = Modifier, type: KeyboardType = KeyboardType.Text, caps: KeyboardCapitalization = KeyboardCapitalization.Words, hint: String? = null, error: String? = null, lines: Int = 1, last: Boolean = false) {
+    val p = P
+    val source = remember { MutableInteractionSource() }; val focused by source.collectIsFocusedAsState()
+    val edge = if (error != null) p.danger else if (focused) p.mint else p.border
+    Column(modifier.fillMaxWidth()) {
+        TextField(
+            value, { onChange(it.take(200)) }, Modifier.fillMaxWidth().border(if (focused) 1.5.dp else 1.dp, edge, FieldShape), label = { Text(label, fontFamily = Manrope) }, singleLine = lines == 1, minLines = lines, maxLines = maxOf(lines, 1), isError = error != null,
+            textStyle = MaterialTheme.typography.bodyLarge, shape = FieldShape, interactionSource = source,
+            keyboardOptions = KeyboardOptions(capitalization = caps, autoCorrectEnabled = false, keyboardType = type, imeAction = if (lines > 1) ImeAction.Default else if (last) ImeAction.Done else ImeAction.Next),
+            colors = TextFieldDefaults.colors(focusedContainerColor = p.surface, unfocusedContainerColor = p.surface, errorContainerColor = p.surface, focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent, errorIndicatorColor = Color.Transparent,
+                focusedLabelColor = p.mint, unfocusedLabelColor = p.muted, errorLabelColor = p.danger, cursorColor = p.mint, errorCursorColor = p.danger, focusedTextColor = p.text, unfocusedTextColor = p.text, errorTextColor = p.text),
+        )
+        (error ?: hint)?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = if (error != null) p.danger else p.muted, modifier = Modifier.padding(start = 16.dp, top = 5.dp)) }
+    }
+}
+
+/** A password box, hidden until the user asks to see it. The keyboard is told not to learn from it. */
+@Composable
+fun SecretField(value: String, onChange: (String) -> Unit, label: String, modifier: Modifier = Modifier, hint: String? = null, error: String? = null, onDone: () -> Unit = {}) {
+    val p = P; val source = remember { MutableInteractionSource() }; val focused by source.collectIsFocusedAsState(); var show by remember { mutableStateOf(false) }; val edge = if (error != null) p.danger else if (focused) p.mint else p.border
+    Column(modifier.fillMaxWidth()) {
+        TextField(
+            value, { onChange(it.take(200)) }, Modifier.fillMaxWidth().border(if (focused) 1.5.dp else 1.dp, edge, FieldShape), label = { Text(label, fontFamily = Manrope) }, singleLine = true, isError = error != null, textStyle = MaterialTheme.typography.bodyLarge, shape = FieldShape, interactionSource = source,
+            visualTransformation = if (show) VisualTransformation.None else PasswordVisualTransformation(), trailingIcon = { IconButton({ show = !show }) { Icon(if (show) Icons.Rounded.VisibilityOff else Icons.Rounded.Visibility, stringResource(if (show) R.string.lk_hide else R.string.lk_show), tint = p.muted) } },
+            keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None, autoCorrectEnabled = false, keyboardType = KeyboardType.Password, imeAction = ImeAction.Done), keyboardActions = KeyboardActions(onDone = { onDone() }),
+            colors = TextFieldDefaults.colors(focusedContainerColor = p.surface, unfocusedContainerColor = p.surface, errorContainerColor = p.surface, focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent, errorIndicatorColor = Color.Transparent,
+                focusedLabelColor = p.mint, unfocusedLabelColor = p.muted, errorLabelColor = p.danger, cursorColor = p.mint, errorCursorColor = p.danger, focusedTextColor = p.text, unfocusedTextColor = p.text, errorTextColor = p.text),
+        )
+        (error ?: hint)?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = if (error != null) p.danger else p.muted, modifier = Modifier.padding(start = 16.dp, top = 5.dp)) }
+    }
+}
+
+@Composable
+fun Confirm(title: String, text: String, yes: String, onNo: () -> Unit, colour: Color = P.mint, onYes: () -> Unit) = AlertDialog(onNo, { TextButton(onYes) { Text(yes, color = colour, style = MaterialTheme.typography.labelLarge) } }, dismissButton = { TextButton(onNo) { Text(stringResource(R.string.cancel), color = P.text, style = MaterialTheme.typography.labelLarge) } },
+    title = { Text(title, style = MaterialTheme.typography.headlineSmall) }, text = { Text(text, style = MaterialTheme.typography.bodyMedium) }, containerColor = P.solid)
+
+@Composable
+fun Toggle(on: Boolean, onChange: (Boolean) -> Unit) { val p = P
+    Switch(on, onChange, colors = SwitchDefaults.colors(checkedThumbColor = p.onMint, checkedTrackColor = p.mint, checkedBorderColor = p.mint, uncheckedThumbColor = p.muted, uncheckedTrackColor = Color.Transparent, uncheckedBorderColor = p.faint)) }
+
+/** A scrolling page with an optional back arrow and a button area that stays put at the bottom. */
+@Composable
+fun Page(title: String?, onBack: (() -> Unit)? = null, bottom: (@Composable ColumnScope.() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)), horizontalAlignment = Alignment.CenterHorizontally) {
+        if (onBack != null) Row(Modifier.widthIn(max = MaxWidth).fillMaxWidth().padding(start = 8.dp, end = 20.dp, top = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+            IconButton(onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.back), tint = P.text) }
+            if (title != null) Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(start = 4.dp).semantics { heading() })
+        }
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
+            Column(Modifier.widthIn(max = MaxWidth).fillMaxWidth().padding(horizontal = 20.dp)) {
+                if (onBack == null && title != null) Text(title, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 20.dp, bottom = 6.dp).semantics { heading() })
+                content(); Spacer(Modifier.height(24.dp))
+            }
+        }
+        if (bottom != null) Column(Modifier.widthIn(max = MaxWidth).fillMaxWidth().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Bottom)).padding(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = bottom)
+    }
+}

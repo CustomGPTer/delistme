@@ -1,0 +1,764 @@
+locale_tag|id
+back|Kembali
+next|Lanjut
+done|Selesai
+save|Simpan
+cancel|Batal
+copy|Salin
+copied|Tersalin
+remove|Hapus
+skip|Lewati yang ini
+needed|Wajib diisi
+tab_home|Beranda
+tab_firms|Perusahaan
+tab_requests|Permintaan
+tab_settings|Setelan
+d_name|Nama
+d_past_names|Nama sebelumnya
+d_address|Alamat
+d_past_addresses|Alamat sebelumnya
+d_email|Email
+d_phone|Telepon
+d_work_email|Email kerja
+d_dob|Tanggal lahir
+no_browser|Tidak ada browser di ponsel ini yang bisa membuka halaman tersebut.
+no_mail|Tidak ada aplikasi email di ponsel ini. Anda bisa menyalin suratnya.
+copied_letter|Surat disalin.
+tagline|Ambil kembali nama Anda.
+opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
+opening_you|Anda
+opening_description|%1$s. Ambil kembali nama Anda.
+welcome_title|Hapus nama Anda dari daftar
+welcome_body|Perusahaan mengumpulkan dan menjual nama, alamat, dan nomor telepon Anda. Menurut hukum, Anda bisa menghentikannya. Aplikasi ini mengerjakan bagian sulitnya.
+welcome_1|Cari tahu siapa yang punya
+welcome_1b|Periksa situs yang mendaftar orang, dan lihat perusahaan mana yang mungkin menyimpan data Anda.
+welcome_2|Kirim surat yang tepat
+welcome_2b|Setiap permintaan ditulis untuk Anda. Anda melihat setiap kata sebelum dikirim.
+welcome_3|Tetap rahasia
+welcome_3b|Data Anda dienkripsi di ponsel ini. Tanpa akun, iklan, atau pelacakan.
+welcome_start|Mulai
+step_of|Langkah %1$d dari %2$d
+you_title|Data Anda
+you_body|Dicantumkan di surat agar perusahaan menemukan catatan Anda. Tetap terenkripsi di ponsel ini sampai Anda mengirim surat.
+f_first|Nama depan
+f_last|Nama belakang
+f_address|Jalan dan nomor rumah
+f_town|Kota
+f_postcode|Kode pos
+f_email|Email
+f_email_hint|Perusahaan akan membalas ke alamat ini
+f_email_bad|Periksa alamat email ini
+f_work_email|Email kerja
+narrow_title|Persempit daftar
+narrow_body|Daftar jadi singkat, dan data Anda hanya dikirim ke perusahaan yang punya alasan menyimpannya.
+narrow_countries|Di mana Anda pernah tinggal?
+narrow_work|Pekerjaan Anda
+narrow_work_q|Apakah data kerja Anda ada di internet?
+narrow_work_why|Misalnya di LinkedIn atau situs perusahaan. Beberapa perusahaan mengumpulkan dan menjualnya.
+hello|Halo, %1$s
+ring_title|Permintaan Anda
+ring_of|dari %1$d terkirim
+ring_closed|selesai
+ring_waiting|menunggu
+ring_late|perlu Anda
+ring_said|%1$d dari %2$d permintaan terkirim. %3$d selesai, %4$d menunggu, %5$d perlu Anda.
+next_label|Lakukan ini berikutnya
+next_register|Keluar dari daftar terbuka
+next_register_body|Situs pencari orang membeli alamat Anda dari sana. Keluar berarti memutus sumbernya.
+next_register_go|Tunjukkan caranya
+next_lookup|Periksa %1$s
+next_lookup_body|Lihat apakah Anda terdaftar sebelum memberi mereka apa pun.
+next_lookup_go|Periksa sekarang
+next_write_body|Surat sudah siap. Periksa, lalu kirim dari aplikasi email Anda.
+next_write_go|Mulai mengirim
+next_late|%1$s terlambat
+next_wait|Semua sudah beres
+next_wait_body|Balasan berikutnya ditunggu paling lambat %1$s.
+next_wait_none|Saat ini tidak ada yang perlu dilakukan.
+next_wait_go|Lihat permintaan Anda
+wins|Yang paling berguna dulu
+win_register|Daftar terbuka
+win_register_sub|Hentikan penjualan alamat Anda
+win_register_done|Keluar pada %1$s
+win_check|Periksa apakah Anda terdaftar
+win_listed|Anda terdaftar. Minta penghapusan
+win_not_listed|Anda tidak terdaftar
+win_sent|Permintaan dikirim %1$s
+home_private|Data Anda dienkripsi dan tetap di ponsel ini sampai Anda mengirimnya.
+reg_title|Daftar terbuka
+reg_what|Di Britania Raya ada dua daftar pemilih. Yang lengkap untuk pemilu dan pemeriksaan kredit. Yang terbuka bisa dibeli siapa saja, termasuk situs pencari orang.
+reg_vote|Anda tetap bisa memilih
+reg_how|Dua cara untuk keluar
+reg_1|Lewat internet
+reg_1b|Gunakan layanan GOV.UK. Tetap berfungsi meski Anda sudah terdaftar.
+reg_1go|Buka GOV.UK
+reg_2|Tulis ke pemerintah setempat
+reg_2b|Salin surat yang sudah jadi, lalu cari kantor setempat di GOV.UK.
+reg_copy|Salin surat
+reg_find|Cari kantor
+reg_note|Salinan baru tidak akan dijual lagi. Situs yang sudah membeli salinan lama tetap perlu permintaan penghapusan. Di Irlandia Utara namanya “edited register”.
+reg_done|Saya sudah keluar
+reg_undo|Tandai belum selesai
+firms_body|Hanya perusahaan yang punya alasan menyimpan data Anda yang disarankan.
+g_confirmed|Terkonfirmasi
+g_check|Periksa sendiri
+g_check_one|Periksa dulu
+g_likely|Mungkin
+g_unlikely|Kecil kemungkinan
+g_clear|Tidak terdaftar
+k_public|Mendaftar orang
+k_marketing|Data pemasaran
+k_work|Kontak kerja
+unlikely_warn|Perusahaan ini mungkin tidak mengenal Anda. Menulis ke mereka justru memberi data Anda, jadi mereka tidak disertakan kecuali Anda memilihnya.
+unlikely_show|Tetap tampilkan
+unlikely_hide|Sembunyikan
+st_waiting|Balasan ditunggu %1$s
+st_late|Terlambat. Batasnya %1$s
+st_removed|Dihapus, dikonfirmasi %1$s
+st_nothing|Tidak menyimpan data Anda, dikonfirmasi %1$s
+sent_on|Dikirim %1$s. Referensi %2$s
+firm_go|Tulis permintaan saya
+firm_go_form|Bantu isi formulirnya
+look_title|Apakah Anda terdaftar?
+look_body|Cari nama dan kota Anda di %1$s. Halaman terbuka di browser Anda dan tidak ada yang diisi otomatis.
+look_go|Buka %1$s
+look_q|Apakah Anda menemukan diri Anda?
+look_yes|Ya, saya terdaftar
+look_no|Tidak, saya tidak ada
+why_title|Alasan ada di sini
+why_confirmed|Anda menemukan diri Anda di situs ini, jadi sudah pasti.
+why_check|Siapa pun bisa mencari di situs ini, jadi periksa dulu. Jika Anda tidak ada, tidak perlu menulis.
+why_clear|Anda sudah memeriksa dan tidak terdaftar. Ada baiknya memeriksa lagi beberapa bulan lagi.
+why_likely|Perusahaan ini menangani data orang di tempat Anda pernah tinggal. Hanya mereka yang tahu pasti, jadi suratnya bertanya.
+why_work|Anda bilang data kerja Anda ada di internet. Perusahaan ini mengumpulkannya untuk dijual ke tim penjualan.
+why_unlikely|Dari yang Anda sampaikan, tidak ada tanda perusahaan ini mengenal Anda.
+why_unlikely_work|Anda bilang data kerja Anda tidak ada di internet, jadi perusahaan ini mungkin tidak punya data Anda.
+contact_title|Cara menghubungi mereka
+contact_email|Permintaan dikirim ke alamat ini
+contact_form|Formulir web mereka sendiri
+contact_form_sub|Begini cara mereka meminta permintaan dikirim
+chk_page|Diperiksa di halaman mereka, %1$s
+chk_search|Dikonfirmasi sumber yang diterbitkan, %1$s
+chk_dir|Dari direktori bersama, belum kami periksa
+chk_open|Buka sumbernya
+what_192|Situs pencari orang yang menampilkan nama, alamat, dan nomor telepon kepada siapa saja.
+what_ukphonebook|Direktori telepon dan alamat yang bisa dicari siapa saja.
+what_experian|Dikenal karena skor kredit. Juga menjual data pemasaran tentang rumah tangga di Britania.
+what_transunion|Lembaga kredit yang juga membuat produk pemasaran dari daftar terbuka.
+what_equifax|Lembaga kredit yang juga menangani data pemasaran.
+what_caci|Membuat profil rumah tangga di Britania, seperti Acorn, yang dipakai merek untuk memilih sasaran.
+what_acxiom|Perusahaan data pemasaran global. Membuat profil yang dipakai pengiklan.
+what_sagacity|Membersihkan dan memasok data pelanggan untuk perusahaan lain.
+what_epsilon|Mengelola basis data pemasaran dan iklan online untuk merek besar.
+what_liveramp|Menghubungkan data tentang Anda dari berbagai tempat agar iklan bisa ditujukan kepada Anda.
+what_gbg|Memeriksa identitas untuk perusahaan lain.
+what_directory|Direktori umum berisi nama, alamat, dan nomor telepon.
+what_work|Mengumpulkan email kerja, jabatan, dan nomor telepon, lalu menjualnya ke tim penjualan.
+what_marketing|Memasok nama dan alamat untuk pemasaran.
+send_n|Permintaan %1$d dari %2$d
+they_get|Yang mereka terima
+they_get_note|Ketuk untuk menambah atau menghapus data. Mereka juga melihat alamat email pengirim Anda.
+the_letter|Suratnya
+show_english|Tampilkan dalam bahasa Inggris
+show_theirs|Tampilkan yang dikirim
+their_language|Ditulis dalam bahasa perusahaan agar lebih mudah diproses.
+copy_letter|Salin surat
+send_open|Buka di aplikasi email saya
+ask_sent|Sudah Anda kirim?
+ask_yes|Ya, sudah
+ask_no|Belum
+ask_form|Sudah Anda kirim formulirnya?
+form_only|Menerima permintaan lewat formulir web
+form_body|%1$s punya formulir sendiri. Salin setiap data di bawah, lalu tempel di sana.
+form_details|Data Anda, siap ditempel
+form_open|Buka formulirnya
+form_confirm|%1$s akan mengirim tautan lewat email. Tidak ada yang dihapus sampai Anda mengetuknya, jadi periksa kotak masuk dan folder spam.
+fin_title|Semua terkirim
+fin_none|Belum ada yang dikirim
+fin_none_body|Yang Anda lewati masih ada di daftar.
+fin_go|Lihat permintaan saya
+fin_home|Kembali ke beranda
+req_body|Perusahaan punya satu bulan untuk membalas. Beri tahu aplikasi saat ada kabar.
+req_none|Belum ada permintaan
+req_none_body|Setelah Anda mengirim surat, batas waktunya muncul di sini.
+req_none_go|Ke langkah berikutnya
+req_undo|Saya tidak mengirim ini
+set_you|Anda
+set_details|Data saya
+set_details_sub|Semua yang aplikasi ketahui tentang Anda
+set_protect|Cara data Anda dilindungi
+set_protect_sub|Dengan bahasa sederhana
+set_look|Tampilan
+theme_system|Ikuti ponsel
+theme_light|Terang
+theme_dark|Gelap
+set_lang|Bahasa
+set_lang_note|Surat dan catatan PDF tetap ditulis dalam bahasa setiap perusahaan, apa pun pilihan Anda di sini.
+pane_empty|Pilih sesuatu untuk melihatnya di sini
+set_opening|Animasi pembuka
+set_more|Lainnya
+set_about|Tentang %1$s
+version|Versi %1$s
+set_apps|Aplikasi lain
+erase|Hapus semuanya
+erase_sub|Data, permintaan, dan setelan Anda
+erase_ask|Data Anda dan semua riwayat permintaan akan dihapus dari ponsel ini. Tidak bisa dibatalkan. Surat yang sudah dikirim tidak terpengaruh.
+erase_yes|Hapus
+bad_title|Data Anda tidak bisa dibuka
+bad_body|Kunci pelindungnya hilang atau rusak. Tidak ada yang diubah. Anda bisa mulai lagi dengan aplikasi kosong.
+bad_reset|Hapus dan mulai lagi
+det_body|Inilah semua yang aplikasi simpan tentang Anda. Setiap surat hanya memuat yang diperlukan perusahaan itu.
+det_optional|Opsional
+det_optional_body|Hanya dipakai jika Anda menambahkannya ke surat. Bisa membantu menemukan catatan lama.
+det_dob_hint|Tidak pernah disertakan kecuali Anda mengaktifkannya di surat
+det_names_hint|Pisahkan nama dengan koma
+det_old_address|Alamat sebelumnya %1$d
+det_add_address|Tambah alamat sebelumnya
+pr_1|Terkunci di ponsel ini
+pr_1b|Data Anda dienkripsi dengan kunci di perangkat keras aman ponsel. File yang disalin tidak berguna di tempat lain.
+pr_2|Internet dimatikan
+pr_2b|Surat dikirim lewat aplikasi email Anda. Halaman web terbuka di browser Anda.
+pr_3|Anda melihatnya dulu
+pr_3b|Setiap surat menunjukkan dengan tepat data apa yang akan diterima perusahaan.
+pr_4|Mengetik dan menyalin secara pribadi
+pr_4b|Keyboard diminta tidak mempelajari ketikan Anda, dan data yang disalin disembunyikan dari pratinjau papan klip.
+pr_5|Tanpa akun, iklan, atau pelacakan
+pr_5b|Tidak ada yang tahu Anda memakai aplikasi ini, termasuk kami.
+about_dev|Dikembangkan oleh Jonathan Jackson
+about_body|Bagian dari Torus Apps: aplikasi gratis yang dirancang menjaga privasi.
+about_legal|Perlu diketahui
+about_legal_body|Surat ini memakai hak Anda menurut hukum perlindungan data Britania Raya dan Uni Eropa. Ini bukan nasihat hukum. Kadang perusahaan boleh menolak, misalnya jika hukum mewajibkan mereka menyimpan catatan, tetapi mereka harus berhenti memakai data Anda untuk pemasaran jika Anda meminta.
+about_lic|Lisensi
+about_lic_body|Perangkat lunak bebas dengan GPL-3.0. Sebagian kontak perusahaan berasal dari basis data Datenanfragen.de (domain publik, CC0). Font Manrope: SIL Open Font License 1.1. AndroidX, Jetpack Compose, dan Kotlin: Apache License 2.0.
+next_refused|%1$s menolak
+next_still|%1$s masih belum menjawab
+next_chase_body|Mereka seharusnya membalas paling lambat %1$s. Pengingat singkat siap dikirim.
+next_push_body|Mereka tetap harus berhenti memakai data Anda untuk pemasaran. Surat berikutnya sudah siap.
+next_complain_body|Saatnya mengajukan keluhan resmi. Suratnya siap dikirim.
+next_regulator_body|Anda sudah melakukan bagian Anda. Kini Anda bisa membawanya ke regulator.
+next_replied|Mereka sudah membalas
+next_again|Saatnya memeriksa lagi
+next_again_body|Sudah %1$d bulan. Perusahaan bisa menambahkan Anda lagi, jadi ada baiknya meminta ulang.
+next_again_go|Mulai putaran baru
+g_added|Ditambahkan oleh Anda
+k_custom|Ditambahkan oleh Anda
+what_custom|Perusahaan yang Anda tambahkan sendiri.
+why_added|Anda menambahkan perusahaan ini.
+why_named|%1$s memberi tahu bahwa perusahaan ini terkait dengan data Anda.
+add_section|Tahu yang lain?
+add_title|Tambah perusahaan
+add_sub|Perusahaan mana pun yang menurut Anda menyimpan data Anda
+add_body|Cari kontak privasi atau perlindungan data di situs perusahaan. Biasanya ada di bagian bawah halaman.
+add_body_by|%1$s menyebut perusahaan ini. Cari kontak privasinya di situsnya, biasanya di bagian bawah halaman.
+add_name|Nama perusahaan
+add_email|Alamat email privasi
+add_email_hint|Sering diawali privacy@ atau dpo@
+add_form|Alamat formulir web
+add_form_hint|Hanya jika tidak ada alamat email
+add_form_bad|Periksa alamat web ini
+add_one|Tambahkan alamat email atau formulir web
+add_go|Tambahkan ke daftar saya
+add_remove|Hapus perusahaan ini
+req_reply|Saya dapat balasan
+req_undo_sub|Mengeluarkannya dari daftar agar Anda bisa mulai lagi
+undo_q|Permintaan ke %1$s akan dihapus dari daftar Anda.
+past_title|Putaran sebelumnya
+st_stopped|Pemasaran dihentikan, sebagian catatan disimpan. %1$s
+st_closed|Anda tutup pada %1$s
+st_refused|Mereka menolak. Anda bisa menyanggah
+st_regulator|Di tangan regulator
+more_title|Lainnya
+tl_title|Yang sudah terjadi
+tl_letter|Tampilkan surat
+tl_reply|Tampilkan balasan
+tl_hide|Sembunyikan
+tl_form|Dikirim lewat formulir web perusahaan.
+tl_regulator|Dikirim lewat situs regulator.
+tl_no_copy|Tidak ada salinan di aplikasi.
+tr_asked|Diminta
+tr_chased|Diingatkan
+tr_complained|Keluhan
+tr_regulator|Regulator
+tr_said|Langkah %1$d dari %2$d: %3$s
+ex_wait|Mereka punya satu bulan untuk menjawab. Jika tidak, aplikasi menyiapkan pengingat untuk Anda.
+ex_wait_chased|Mereka sudah diingatkan. Jika tetap tidak menjawab, Anda bisa mengajukan keluhan resmi.
+ex_wait_chased_eu|Mereka sudah diingatkan. Jika tetap tidak menjawab, Anda bisa ke regulator.
+ex_wait_complained|Mereka harus mengonfirmasi keluhan Anda dalam 30 hari, lalu menanganinya tanpa menunda.
+ex_chase|Waktunya habis. Kirim pengingat dan beri mereka 14 hari.
+ex_push|Mereka boleh menyimpan sebagian catatan menurut hukum, tetapi bukan untuk pemasaran. Surat berikutnya menyatakannya.
+ex_complain|Pengingat tidak berhasil. Menurut hukum, kini mereka harus menangani keluhan resmi.
+ex_regulator|Anda sudah memberi setiap kesempatan. Kini regulator bisa turun tangan.
+ex_with|Keluhan Anda ada di regulator. Kembali ke sini saat ada kabar dari mereka atau perusahaan.
+seen_check|Cari diri Anda di %1$s
+seen_check_sub|Lihat apakah Anda masih terdaftar
+seen_q|Apakah Anda masih terdaftar?
+seen_q_body|Jika Anda tidak lagi ada di %1$s, aplikasi bisa menandainya sebagai dihapus.
+seen_yes|Saya sudah tidak ada
+seen_no|Masih ada
+close_it|Tutup permintaan ini
+close_it_sub|Jika Anda ingin berhenti di sini
+close_q|Anda tidak akan mendapat pengingat lagi tentang %1$s. Bisa dibuka lagi nanti.
+close_yes|Tutup
+reopen|Buka lagi
+reopen_sub|Jika data Anda muncul lagi atau perusahaan keliru
+a_sent|Anda mengirim permintaan
+a_chased|Anda mengirim pengingat
+a_complained|Anda mengajukan keluhan resmi
+a_regulator|Anda mengadu ke regulator
+a_id|Anda mempertanyakan permintaan identitas
+a_form|Anda menyatakan formulir tidak diperlukan
+a_info|Anda mengirim data tambahan
+a_pushed|Anda menyanggah penolakan mereka
+a_reply|Mereka membalas
+a_more_time|Mereka bilang perlu waktu lebih
+a_removed|Mereka mengonfirmasi data Anda dihapus
+a_seen_gone|Anda memeriksa dan sudah tidak terdaftar
+a_nothing|Mereka mengonfirmasi tidak menyimpan apa pun
+a_refused|Mereka menolak
+a_stopped|Pemasaran dihentikan, tetapi sebagian catatan disimpan
+a_closed|Anda menutup permintaan
+a_reopened|Anda membukanya lagi
+rp_title|Balasan perusahaan
+rp_none|Anda belum mengirim permintaan, jadi balasan ini tidak cocok dengan apa pun.
+rp_what|Apa kata mereka?
+rp_body|Salin email perusahaan dan tempel di sini. Aplikasi membacanya di ponsel ini dan menyarankan langkah berikutnya.
+rp_paste|Tempel balasan mereka
+rp_hand|Pilih sendiri
+rp_empty|Belum ada yang bisa ditempel. Salin email perusahaan dulu.
+rp_share|Atau langsung dari aplikasi email Anda
+rp_share_1|Pilih teks email mereka
+rp_share_1b|Lalu pilih %1$s atau Bagikan dari menu yang muncul.
+rp_share_2|Hanya dibaca di ponsel ini
+rp_share_2b|Tidak ada yang dikirim, dan tidak ada yang disimpan kecuali Anda menyimpannya.
+rp_theirs|Balasan mereka
+rp_all|Tampilkan semua
+rp_who|Dari perusahaan mana ini?
+rp_looks|Sepertinya ini
+rp_choose|Apa kata mereka?
+rp_check|Ini hanya saran. Cocokkan dengan kata-kata mereka.
+rp_wrong|Itu tidak benar
+rp_unsure|Aplikasi tidak bisa memahami maksudnya. Pilih yang paling mendekati.
+rp_save|Simpan
+rp_save_next|Simpan dan lihat jawaban saya
+q_removed|Mereka sudah menghapus data saya
+q_stopped|Pemasaran dihentikan, tetapi sebagian catatan disimpan
+q_nothing|Mereka tidak menyimpan apa pun tentang saya
+q_id|Mereka minta bukti identitas saya
+q_link|Mereka mengirim tautan konfirmasi
+q_form|Mereka minta saya memakai formulir
+q_info|Mereka perlu data tambahan
+q_refused|Mereka menolak
+q_more_time|Mereka perlu waktu lebih
+q_received|Hanya bilang sudah diterima
+h_removed|Hasil bagus. Permintaan akan ditandai selesai.
+h_stopped|Umum pada lembaga kredit, yang wajib menyimpan sebagian catatan menurut hukum.
+h_nothing|Permintaan akan ditandai selesai.
+h_id|Mereka hanya boleh meminta jika benar-benar meragukan identitas Anda. Surat berikutnya menyatakannya.
+h_link|Buka lagi email mereka dan ketuk tautannya, tetapi hanya jika Anda yakin itu dari mereka.
+h_form|Hukum tidak mewajibkan Anda memakainya. Surat berikutnya menyatakannya.
+h_info|Di layar berikutnya Anda memilih persis apa yang dibagikan.
+h_refused|Anda bisa menyanggah. Surat berikutnya akan disiapkan.
+h_more_time|Mereka boleh menambah hingga dua bulan jika memberi alasan. Batas waktunya akan bergeser.
+h_received|Itu belum jawaban, jadi batas waktunya tetap sama.
+src_title|Dari mana mereka mendapat data Anda
+src_none|Jika mereka menyebut perusahaan lain, tambahkan di sini dan aplikasi membantu Anda menulis ke sana juga.
+src_body|Balasan mereka menyebut ini. Menghentikan sumbernya mencegah data Anda muncul lagi.
+src_add|Tambahkan ke daftar saya
+src_added|Ada di daftar Anda
+src_asked|Anda sudah menulis ke mereka
+src_register|Daftar pemilih
+src_register_go|Hentikan penjualannya
+src_register_done|Anda sudah keluar dari yang terbuka
+src_other|Pihak lain
+src_other_sub|Tambahkan perusahaan yang mereka sebut
+go_chase|Kirim pengingat
+go_push|Sanggah penolakan
+go_complain|Ajukan keluhan resmi
+go_regulator|Ke regulator
+f_chase|Kirim pengingat
+f_id|Mereka minta identitas
+f_form|Mereka minta formulir
+f_info|Kirim data tambahan
+f_refused|Sanggah penolakan
+f_complaint|Keluhan resmi
+f_regulator|Ke regulator
+y_chase|Pengingat singkat dan tegas untuk %1$s. Memberi 14 hari lagi dan menyertakan surat pertama Anda.
+y_id|%1$s hanya boleh meminta identitas jika benar-benar meragukan Anda. Surat ini meminta mereka memakai data yang sudah ada, atau menjelaskan mengapa itu tidak cukup.
+y_form|Anda tidak harus memakai formulir. Surat ini memberi tahu %1$s bahwa email Anda sah dan waktunya sudah berjalan.
+y_info|Pilih hanya yang diminta %1$s. Surat ini meminta mereka menghapusnya setelah itu.
+y_refused|%1$s mungkin harus menyimpan sebagian catatan, tetapi harus berhenti memakainya untuk pemasaran setelah Anda keberatan. Tanpa pengecualian.
+y_complaint|Ini membuatnya resmi. %1$s harus mengonfirmasi penerimaan dalam 30 hari dan menanganinya tanpa menunda.
+y_regulator|Regulator bisa memeriksa cara %1$s menangani permintaan Anda. Gratis, dan Anda tidak perlu pengacara.
+id_tip|Jika alasannya kuat, kirim sesedikit mungkin
+no_address|%1$s tidak memberi alamat email. Surat disalin untuk Anda, lalu formulirnya terbuka agar bisa ditempel.
+copy_and_open|Salin dan buka formulirnya
+info_pick|Yang dikirim
+info_none|Mereka sudah punya semua yang ada di aplikasi.
+info_add|Tambah data ke aplikasi
+the_wording|Teksnya
+reg_sent|Saya sudah mengirim keluhan
+rg_1|Simpan catatan Anda sebagai PDF
+rg_1b|Semua surat dan balasan, siap dilampirkan
+rg_2|Salin teksnya
+rg_2b|Tempel di bagian yang menanyakan apa yang terjadi
+rg_3|Buka situs mereka
+rg_3b|Isi formulirnya dan lampirkan PDF
+rg_3_de|Setiap negara bagian Jerman punya regulator sendiri. Pilih negara bagian tempat perusahaan berada
+rg_wait|ICO sedang sibuk, jadi jawabannya bisa memakan waktu beberapa bulan.
+pdf_save|Simpan catatan PDF
+pdf_save_sub|Semua surat dan balasan dalam satu file
+pdf_saved|PDF disimpan.
+pdf_failed|PDF tidak bisa disimpan di sana. Coba tempat lain.
+pdf_title|Permintaan perlindungan data saya
+pdf_sub|Dibuat pada %1$s
+pdf_firm|Organisasi
+pdf_contact|Kontak yang dipakai
+pdf_me|Nama saya
+pdf_ref|Referensi saya
+pdf_sent|Permintaan pertama
+pdf_shared|Data yang saya berikan
+pdf_now|Status saat ini
+pdf_now_open|Belum selesai
+pdf_letters|Surat dan balasan
+pdf_letters_sub|Surat ditampilkan seperti ditulis di aplikasi. Balasan ditampilkan seperti ditempel.
+pdf_page|Halaman %1$d dari %2$d
+set_remind|Pengingat
+set_remind_q|Beri tahu saat saya perlu bertindak
+set_round_q|Tanya perusahaan lagi
+set_round_sub|Hanya perusahaan yang benar-benar menyimpan data Anda.
+round_never|Tidak pernah
+round_months|Setiap %1$d bulan
+rem_off|Mati
+rem_discreet|Samar
+rem_full|Lengkap
+rem_off_sub|Anda melihat yang perlu dilakukan saat membuka aplikasi.
+rem_discreet_sub|Pengingat sederhana yang tidak pernah menyebut isinya.
+rem_full_sub|Menyebut nama perusahaan saat ponsel tidak terkunci.
+rem_title|Ingin diingatkan jika balasan terlambat?
+rem_on|Pengingat aktif
+rem_body|Isinya tidak akan disebut. Anda bisa mengubahnya di Setelan.
+rem_go|Aktifkan pengingat
+rem_blocked|Notifikasi aplikasi ini diblokir di setelan ponsel.
+rem_unblock|Izinkan notifikasi
+rem_channel|Pengingat
+rem_quiet|Pengingat singkat
+rem_quiet_text|Ada yang siap Anda lihat.
+rem_ready|Langkah berikutnya sudah siap.
+p_sent|Saya mengirim permintaan
+p_chased|Saya mengirim pengingat
+p_complained|Saya mengajukan keluhan resmi
+p_regulator|Saya mengadu ke regulator
+p_id|Saya mempertanyakan permintaan identitas
+p_form|Saya menyatakan formulir tidak diperlukan
+p_info|Saya mengirim data yang mereka minta
+p_pushed|Saya menyanggah penolakan mereka
+p_removed|Mereka mengonfirmasi data saya dihapus
+p_seen_gone|Saya memeriksa dan sudah tidak terdaftar
+p_closed|Saya menutup permintaan
+p_reopened|Saya membukanya lagi
+pdf_copy|Salinan permintaan pertama saya ada di sini.
+next_read|%1$s sudah membalas
+next_read_body|Baca kata mereka, lalu pilih langkah berikutnya.
+next_read_go|Baca
+welcome_restore|Saya punya cadangan
+sending|Mengirim…
+send_now|Kirim sekarang
+send_open_instead|Buka di aplikasi email saja
+all_title|Periksa dan kirim
+all_body|Ketuk perusahaan untuk membaca suratnya dan memilih isinya. Hapus centang yang tidak ingin Anda surati.
+all_done|Selesai
+all_part|Sebagian tidak terkirim
+all_retry|Coba lagi yang itu
+all_wait|Biarkan aplikasi terbuka sampai selesai.
+all_sending|Mengirim %1$d dari %2$d…
+all_sent|Terkirim
+all_failed|Tidak terkirim
+me_offline|Tidak ada koneksi internet. Tidak ada yang berubah.
+me_dropped|Koneksi terputus sebelum selesai. Periksa folder Terkirim sebelum mencoba lagi, siapa tahu sudah terkirim.
+me_off|Sakelar internet mati, jadi aplikasi tidak bisa tersambung.
+me_sign_in|Penyedia email tidak menerima alamat atau sandi aplikasi. Periksa keduanya, atau buat sandi aplikasi baru.
+me_refused|Penyedia email tidak mau menerimanya. Mungkin ada batas email per hari, jadi coba lagi nanti.
+me_not_safe|Aplikasi tidak bisa membuat koneksi aman, jadi berhenti. Coba jaringan lain.
+me_other|Ada masalah di penyedia email Anda. Coba lagi beberapa menit lagi.
+net_title|Internet dan kotak surat
+net_switch|Sakelar internet
+net_off|Mati. Aplikasi sepenuhnya offline.
+net_on|Hidup. Hanya untuk kotak surat Anda.
+net_on_empty|Hidup, tetapi belum ada yang tersambung. Pilih penyedia email di bawah.
+net_q|Tetap offline, atau sambungkan kotak surat?
+net_a|Tetap offline
+net_a_sub|Surat terbuka di aplikasi email Anda dan Anda yang mengirim. Begini aplikasi dimulai.
+net_b|Sambungkan kotak surat
+net_b_sub|Aplikasi mengirim semua surat sekaligus dan menemukan balasannya untuk Anda.
+net_safe|Apakah aman disambungkan?
+net_safe_body|Ya. Langsung dari ponsel Anda ke penyedia email lewat koneksi aman. Tidak ada yang melewati kami.
+net_why|Awalnya mati karena aplikasi Torus dirancang menjaga privasi. Terhubung ke internet harus selalu jadi pilihan Anda.
+net_stay|Tetap offline
+net_connect|Sambungkan kotak surat saya
+net_change|Anda bisa mengubahnya kapan saja di Setelan.
+net_pick|Siapa penyedia email Anda?
+net_other|Penyedia lain
+net_yours|Sepertinya ini milik Anda
+net_ms|Outlook, Hotmail, atau Live?
+net_ms_body|Microsoft tidak lagi mengizinkan aplikasi tersambung dengan cara ini. Tetap offline dan kirim dari aplikasi Outlook. Yang lain berfungsi sama.
+net_box|Kotak surat Anda
+net_checked|Terakhir diperiksa %1$s
+net_checking|Mencari balasan…
+net_never|Belum diperiksa
+net_check|Cari balasan
+net_does|Yang dilakukan aplikasi
+net_d1|Mengirim surat Anda
+net_d1b|Hanya setelah Anda membacanya dan menekan kirim.
+net_d2|Mencari balasan
+net_d2b|Hanya dari perusahaan yang Anda surati. Saat aplikasi dibuka, paling sering sejam sekali, dan saat Anda minta.
+net_d3|Tidak pernah mengubah kotak surat
+net_d3b|Tidak menghapus, memindahkan, atau menandai apa pun sebagai dibaca.
+net_d4|Yang bisa dibuka sandi aplikasi
+net_d4b|Sandi ini membuka seluruh kotak surat, jadi disimpan terenkripsi di ponsel ini. Anda bisa membatalkannya di penyedia kapan saja.
+net_forget|Putuskan kotak surat saya
+net_forget_sub|Menghapus sandi aplikasi dari ponsel ini
+net_forget_ask|Sandi aplikasi dihapus dari ponsel ini dan sakelar internet dimatikan. Setelah itu %1$s terbuka agar Anda bisa membatalkan sandinya di sana juga.
+net_forget_ask_other|Sandi aplikasi dihapus dari ponsel ini dan sakelar internet dimatikan. Batalkan juga di penyedia Anda.
+net_forget_yes|Putuskan
+con_what|Apa itu sandi aplikasi?
+con_what_body|Sandi terpisah yang dibuat penyedia email untuk satu aplikasi. Sandi utama Anda tetap rahasia, dan yang ini bisa dibatalkan kapan saja.
+con_make|Langkah 1: buat sandi aplikasi
+con_open|Buka halaman %1$s
+con_paste|Langkah 2: tambahkan di sini
+con_address|Alamat email
+con_password|Sandi aplikasi
+con_password_hint|Spasi tidak masalah
+con_paste_go|Tempel
+con_imap|Server email masuk (IMAP)
+con_imap_hint|Misalnya imap.example.com
+con_smtp|Server email keluar (SMTP)
+con_smtp_hint|Misalnya smtp.example.com
+con_port|Port %1$d
+con_host_bad|Periksa nama server
+con_ms|Alamat Microsoft tidak bisa disambungkan dengan cara ini. Gunakan aplikasi Outlook.
+con_testing|Memeriksa…
+con_go|Sambungkan
+con_kept|Disimpan terenkripsi di ponsel ini. Tidak pernah masuk cadangan.
+note_gmail|Akun kantor, sekolah, dan akun dengan Perlindungan Lanjutan mungkin tidak menyediakan sandi aplikasi.
+note_yahoo|Sebagian akun tidak punya sandi aplikasi. Jika pilihannya tidak ada, tetap offline dan kirim dari aplikasi email Anda.
+note_icloud|Jika Anda mengganti sandi utama Apple, semua sandi aplikasi dibatalkan. Anda perlu membuat yang baru.
+note_fastmail|Paket Basic tidak menyertakan sandi aplikasi.
+fd_spam|Ditemukan di folder spam, %1$s
+fd_from|Dari %1$s, %2$s
+fd_other|Alamat ini tidak dikenal aplikasi sebagai milik %1$s. Hati-hati dengan tautannya.
+fd_in_spam|Ini ada di folder spam Anda.
+fd_files|Ada lampiran. Buka email di aplikasi Anda sendiri untuk melihatnya.
+fd_not|Ini bukan balasan untuk permintaan saya
+form_how|Cara mengisinya
+form_message|Pesan untuk mereka
+form_message_sub|Jika formulir punya kolomnya
+id_tip_b|Lihat cara menutupi data yang tidak mereka perlukan.
+id_title|Mengirim identitas dengan aman
+id_body|Perusahaan hanya boleh meminta identitas jika benar-benar meragukan Anda. Jika mengirimnya, tunjukkan sesedikit mungkin.
+id_first|Tanyakan apa lagi yang mereka terima
+id_first_b|Banyak perusahaan cukup dengan alamat email atau alamat lama Anda. Coba itu dulu.
+id_cover|Yang perlu ditutupi
+id_c1|Tutupi ini
+id_c1b|Foto, tanda tangan, dan semua nomor paspor, SIM, atau rekening.
+id_c2|Biarkan terlihat
+id_c2b|Nama Anda, serta alamat atau tanggal yang perlu dicocokkan. Tidak lebih.
+id_how|Cara menutupinya dengan Torus Gallery
+id_blur|Gunakan hitam pekat, bukan blur atau pena tembus pandang. Data yang diburamkan kadang bisa terbaca.
+id_open|Buka Torus Gallery
+id_get|Dapatkan Torus Gallery
+lk_prompt|Buka kunci Delist Me
+lk_prompt_sub|Gunakan sidik jari atau PIN ponsel
+lk_use_password|Pakai sandi
+lk_title|%1$s terkunci
+lk_open|Buka kunci
+lk_password|Sandi
+lk_show|Tampilkan sandi
+lk_hide|Sembunyikan sandi
+lk_finger|Pakai sidik jari
+lk_finger_on|Sidik jari
+lk_finger_on_sub|Buka dengan sidik jari selain sandi
+lk_finger_gone|Pembuka sidik jari dimatikan karena sidik jari di ponsel ini berubah. Gunakan sandi Anda.
+lk_finger_failed|Sidik jari tidak bisa diaktifkan. Coba lagi.
+lk_wrong|Sandi itu salah.
+lk_memory|Memori ponsel kurang. Tutup aplikasi lain lalu coba lagi.
+lk_broken|Aplikasi tidak bisa membuka datanya. Mulai ulang ponsel lalu coba lagi.
+lk_too_many|Terlalu banyak salah. Coba lagi dalam %1$s.
+lk_wait_s|%1$d detik
+lk_wait_m|%1$d menit
+lk_forgot|Lupa sandi?
+lk_forgot_body|Sandi tidak bisa disetel ulang karena hanya Anda yang tahu. Anda bisa mengosongkan aplikasi, mulai lagi, lalu memulihkan cadangan jika ada.
+lk_erase|Kosongkan dan mulai lagi
+lk_waiting|Buka kunci untuk membaca balasan yang Anda bagikan.
+lk_body|Tambahkan kunci jika orang lain memakai ponsel Anda. Mati sampai Anda mengaktifkannya.
+lk_off|Mati
+lk_off_sub|Data Anda tetap terenkripsi
+lk_phone|Sidik jari atau PIN ponsel
+lk_phone_sub|Sama dengan kunci ponsel Anda
+lk_own|Sandi sendiri
+lk_own_sub|Paling kuat. Tetap aman meski seseorang tahu PIN ponsel Anda
+lk_no_screen_lock|Ponsel Anda tidak punya kunci layar. Atur dulu di setelan ponsel, atau pakai sandi terpisah.
+lk_change|Ganti sandi
+lk_when|Kunci setelah keluar dari aplikasi
+lk_when_sub|Selalu terkunci saat aplikasi ditutup sepenuhnya.
+lk_now|Langsung
+lk_mins|%1$d mnt
+lk_current|Pertama, sandi Anda saat ini
+lk_own_body|Diperlukan setiap kali membuka aplikasi. Tiga atau empat kata yang tidak berkaitan mudah diingat dan sulit ditebak.
+lk_new|Sandi baru
+lk_new_hint|Minimal 8 karakter
+lk_again|Ketik lagi
+lk_differ|Kedua sandi tidak sama
+lk_sure|Saya paham sandi tidak bisa dipulihkan jika lupa
+lk_backup|Buat cadangan juga, untuk berjaga-jaga
+str_0|Terlalu mudah ditebak. Coba yang lebih panjang.
+str_1|Bisa lebih kuat. Tambah satu kata lagi.
+str_2|Bagus
+str_3|Sangat kuat
+set_safe|Privasi dan keamanan
+set_net_off|Mati. Sepenuhnya offline
+set_net_on|Hidup, kotak surat belum tersambung
+set_lock|Kunci aplikasi
+set_backup|Cadangan
+set_backup_sub|File bersandi yang Anda simpan
+bk_body|Simpan semuanya dalam satu file terkunci, untuk ponsel baru atau jika yang ini hilang.
+bk_go|Pilih tempat menyimpan
+bk_saved|Cadangan disimpan
+bk_failed|Cadangan tidak bisa disimpan di sana. Coba tempat lain.
+bk_in|Isinya
+bk_in_sub|Data, perusahaan, permintaan, dan balasan Anda
+bk_out|Yang tidak termasuk
+bk_out_sub|Sandi kotak surat, kunci aplikasi, dan balasan yang belum dibaca
+bk_warn|Jaga sandinya baik-baik
+bk_warn_sub|Tanpa itu tidak ada yang bisa membuka filenya, termasuk kami
+bk_back|Sudah punya?
+bk_restore|Pulihkan cadangan
+bk_restore_sub|Kembalikan semuanya dari file
+bk_restore_body|Pilih file cadangan, lalu ketik sandi yang Anda berikan.
+bk_replaces|Ini mengganti semua yang ada di aplikasi sekarang. Buat cadangan dulu jika ingin menyimpannya.
+bk_choose|Pilih file
+bk_replace|Ganti dan pulihkan
+bk_got|File dipilih
+bk_got_sub|Sekarang ketik sandinya
+bk_password|Sandi cadangan
+bk_wrong|Sandi itu tidak membuka cadangan ini.
+bk_not|Ini bukan cadangan Delist Me, atau filenya rusak. Pilih file lain.
+bk_unread|File itu tidak bisa dibaca. Coba yang lain.
+oo_title|Surat iklan dan telepon
+oo_home|Daftar resmi gratis yang menghentikan telepon dan surat penjualan
+oo_body|Daftar resmi gratis ini memberi tahu perusahaan agar tidak menyurati atau menelepon Anda. Gunakan bersama permintaan Anda.
+oo_open|Buka situsnya
+oo_more|Baca selengkapnya
+oo_did|Sudah saya lakukan
+oo_undo|Tandai belum selesai
+oo_done|Selesai pada %1$s
+oo_done_until|Selesai pada %1$s. Berakhir %2$s, jadi ulangi saat itu.
+oo_text|Kirim SMS gratis
+oo_no_text|Ponsel ini tidak bisa mengirim SMS. Gunakan situsnya.
+oo_rm_mail|Minta formulir lewat email
+oo_mps|Surat atas nama Anda
+oo_mps_b|Mailing Preference Service menghentikan sebagian besar surat iklan atas nama Anda. Perlu hingga 3 bulan agar berlaku penuh.
+oo_tps|Telepon penjualan
+oo_tps_b|Telephone Preference Service mencakup telepon rumah dan ponsel. Perlu hingga 28 hari. Untuk menambah ponsel, kirim SMS yang ditulis aplikasi.
+oo_rm|Selebaran dari tukang pos
+oo_rm_b|Royal Mail mengirim formulir untuk ditandatangani dan dikirim balik. Perlu hingga 6 minggu, berlaku 2 tahun, dan mencakup semua orang di alamat Anda.
+oo_yc|Selebaran lain
+oo_yc_b|“Your Choice” mencakup selebaran dari perusahaan anggota. Perlu sekitar 12 minggu dan berlaku 2 tahun.
+oo_fps|Badan amal
+oo_fps_b|Fundraising Preference Service menghentikan kontak dari badan amal yang Anda sebut. Mencakup yang terdaftar di Inggris, Wales, dan Irlandia Utara, dan perlu hingga 28 hari.
+oo_de1|Surat iklan
+oo_de1_b|“Ich habe die Wahl” menghentikan surat iklan atas nama Anda. Gratis dan berlaku 5 tahun.
+oo_de2|Telepon, SMS, dan email
+oo_de2_b|Robinsonliste mencakup telepon, SMS, email, dan surat iklan dari perusahaan anggota.
+oo_at|Surat iklan
+oo_at_b|Robinsonliste menghentikan surat iklan atas nama Anda.
+oo_fr|Telepon penjualan
+oo_fr_b|Sejak 11 Agustus 2026, perusahaan di Prancis tidak boleh menelepon Anda untuk berjualan tanpa persetujuan. Tidak ada lagi daftar yang perlu diikuti.
+oo_it|Telepon dan surat
+oo_it_b|Registro delle Opposizioni mencakup telepon dan surat penjualan. Gratis.
+oo_es|Telepon, surat, SMS, dan email
+oo_es_b|Lista Robinson gratis. Perlu 2 sampai 3 bulan agar berlaku penuh.
+oo_nl|Surat iklan
+oo_nl_b|Postfilter menghentikan surat iklan atas nama Anda. Anda memilih berapa lama.
+oo_be|Telepon penjualan
+oo_be_b|Daftar “Do not call me” mencakup telepon rumah dan ponsel.
+oo_se|Telepon penjualan
+oo_se_b|NIX-Telefon menghentikan telepon penjualan ke nomor Anda.
+oo_texts|SMS spam
+oo_texts_b|Teruskan SMS spam apa pun ke 7726. Gratis, dan membantu operator memblokir pengirimnya. Jangan membalas SMS-nya.
+oo_limits|Yang tidak bisa dihentikan
+oo_limits_b|Penipu mengabaikan daftar ini. Perusahaan yang sudah menjadi langganan Anda tetap bisa menghubungi sampai Anda memintanya berhenti.
+pr_2on|Internet hanya untuk kotak surat
+pr_2onb|Anda yang mengaktifkannya. Tersambung langsung ke penyedia email Anda dan tidak ke tempat lain.
+pr_6|Kunci aplikasi
+pr_6on|Aktif. Aplikasi harus dibuka kuncinya sebelum menampilkan apa pun.
+pr_6off|Mati. Ketuk untuk menambah sidik jari, PIN, atau sandi.
+P next_write|other=Tulis ke %d perusahaan
+P write_all|other=Tulis ke semua %d perusahaan
+P fin_body|other=%d permintaan sedang dikirim. Setiap perusahaan punya satu bulan untuk membalas.
+P all_go|other=Kirim %1$d surat
+P all_result|other=%1$d surat terkirim. Aplikasi akan memberi tahu saat balasan sudah waktunya.
+P all_forms|other=%2$s hanya menerima permintaan lewat formulirnya sendiri. Itu langkah berikutnya.
+P all_forms_go|other=Isi %1$d formulir sekarang
+A steps_gmail
+- Buka halaman di bawah dan masuk ke Akun Google Anda.
+- Jika sandi aplikasi tidak tersedia, aktifkan Verifikasi 2 Langkah dulu, lalu kembali.
+- Ketik nama, misalnya Delist Me, lalu ketuk Buat.
+- Salin 16 huruf yang ditampilkan, lalu tempel di bawah.
+A steps_yahoo
+- Buka halaman di bawah dan masuk.
+- Di “External connections”, ketuk “Create app password”.
+- Ketik nama, misalnya Delist Me, lalu buat sandinya.
+- Salin sandi yang ditampilkan, lalu tempel di bawah.
+A steps_icloud
+- Buka halaman di bawah dan masuk ke Akun Apple Anda.
+- Buka “Masuk dan Keamanan”, lalu “Kata Sandi Khusus App”.
+- Buat yang baru dan ketik nama, misalnya Delist Me.
+- Salin sandi yang ditampilkan, lalu tempel di bawah.
+A steps_virgin
+- Buka aplikasi atau situs My Virgin Media dan masuk.
+- Buka “Account settings”, lalu “Account details”.
+- Di “Virgin Media Mail”, pilih “Manage”, lalu “Generate new App password”.
+- Salin sandi yang ditampilkan, lalu tempel di bawah.
+A steps_aol
+- Buka halaman di bawah dan masuk.
+- Di “Account Security”, ketuk “Generate app password”, lalu “Get Started”.
+- Ketik nama, misalnya Delist Me, lalu buat sandinya.
+- Salin sandi yang ditampilkan, lalu tempel di bawah.
+A steps_fastmail
+- Buka halaman di bawah dan masuk.
+- Buka “Settings”, lalu “Privacy & Security”.
+- Buat sandi aplikasi baru untuk email (IMAP dan SMTP).
+- Salin sandi yang ditampilkan, lalu tempel di bawah.
+A steps_other
+- Masuk ke situs penyedia email Anda.
+- Di setelan keamanannya, buat sandi aplikasi. Beberapa penyedia memakai sandi email biasa Anda.
+- Cari “setelan IMAP” di halaman bantuannya untuk menemukan dua nama server.
+- Tambahkan semuanya di bawah.
+A steps_id
+- Foto dokumennya, lalu buka di Torus Gallery.
+- Ketuk “Edit”, lalu “Draw”.
+- Pilih hitam dan pena “Thick”.
+- Coret setiap data sampai tidak ada yang terlihat.
+- Ketuk “Save as a copy” agar aslinya tetap ada.
+- Kirim salinannya, jangan pernah aslinya.
+A form_any
+- Buka formulirnya dengan tombol di bawah.
+- Kembali ke sini untuk menyalin setiap data, lalu tempel.
+- Kosongkan semua yang opsional.
+- Kirim formulirnya, lalu tandai di sini bahwa sudah dikirim.
+A form_192
+- Buka formulirnya dengan tombol di bawah.
+- Tempel nama, kode pos, dan email. Telepon opsional, jadi kosongkan.
+- Jawab hitungan sederhananya dan kirim formulirnya.
+- Buka email yang mereka kirim dan ketuk tautannya. Tidak ada yang dihapus sebelum itu.
+- Jika pernah tinggal di tempat lain, isi formulir lagi untuk setiap alamat lama.
+A form_liveramp
+- Buka formulirnya dengan tombol di bawah.
+- Pilih “Objection Request” dulu. Ini menghentikan mereka memakai data Anda mulai sekarang.
+- Lalu kirim formulir kedua dan pilih “Erasure Request”, yang menghapus data yang sudah ada.
+- Tempel hanya data yang diminta formulir.
+A form_epsilon
+- Buka formulirnya dengan tombol di bawah.
+- Pilih dulu negara tempat Anda tinggal.
+- Pilih opsi untuk menghapus data Anda.
+- Tempel hanya data yang diminta formulir.

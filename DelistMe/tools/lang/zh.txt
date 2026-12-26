@@ -1,0 +1,764 @@
+locale_tag|zh-Hans-CN
+back|返回
+next|下一步
+done|完成
+save|保存
+cancel|取消
+copy|复制
+copied|已复制
+remove|移除
+skip|跳过这家
+needed|必填
+tab_home|首页
+tab_firms|公司
+tab_requests|请求
+tab_settings|设置
+d_name|姓名
+d_past_names|曾用名
+d_address|地址
+d_past_addresses|以前的地址
+d_email|邮箱
+d_phone|电话
+d_work_email|工作邮箱
+d_dob|出生日期
+no_browser|这部手机上没有可以打开该网页的浏览器。
+no_mail|这部手机上没有设置邮件应用。您可以改为复制信件。
+copied_letter|信件已复制。
+tagline|拿回您的名字。
+opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
+opening_you|您
+opening_description|%1$s。拿回您的名字。
+welcome_title|把名字从名单上去掉
+welcome_body|有些公司收集并出售您的姓名、地址和电话。法律允许您让他们停下来。难的部分由这个应用来做。
+welcome_1|找出谁有您的信息
+welcome_1b|检查那些列出个人信息的网站，看看哪些公司可能有您的资料。
+welcome_2|发出合适的信
+welcome_2b|每份请求都为您写好。发出前您能看到每一个字。
+welcome_3|始终保密
+welcome_3b|您的资料在这部手机上加密保存。无需账号，没有广告，也不跟踪。
+welcome_start|开始
+step_of|第 %1$d 步，共 %2$d 步
+you_title|您的资料
+you_body|这些会写进信里，方便公司找到您的记录。在您发信之前，它们一直加密保存在这部手机上。
+f_first|名
+f_last|姓
+f_address|街道和门牌号
+f_town|城市
+f_postcode|邮政编码
+f_email|邮箱
+f_email_hint|公司会回复到这个地址
+f_email_bad|请检查这个邮箱地址
+f_work_email|工作邮箱
+narrow_title|缩小范围
+narrow_body|这样名单会更短，您的资料只会发给有理由持有它们的公司。
+narrow_countries|您在哪里住过？
+narrow_work|您的工作
+narrow_work_q|网上能查到您的工作信息吗？
+narrow_work_why|例如在 LinkedIn 或公司网站上。有些公司会收集并出售这些信息。
+hello|您好，%1$s
+ring_title|您的请求
+ring_of|已发/共 %1$d 份
+ring_closed|已完成
+ring_waiting|等待中
+ring_late|需要您处理
+ring_said|已发出 %1$d 份请求，共 %2$d 份。%3$d 份已完成，%4$d 份等待中，%5$d 份需要您处理。
+next_label|接下来做这个
+next_register|退出公开选民册
+next_register_body|寻人网站从那里购买您的地址。退出就能切断来源。
+next_register_go|告诉我怎么做
+next_lookup|检查 %1$s
+next_lookup_body|先看看上面有没有您，再决定是否提供信息。
+next_lookup_go|现在检查
+next_write_body|信件都准备好了。检查后从您自己的邮件应用发出。
+next_write_go|开始发送
+next_late|%1$s 逾期未回复
+next_wait|都处理好了
+next_wait_body|下一份回复应在%1$s前收到。
+next_wait_none|目前没有需要做的事。
+next_wait_go|查看您的请求
+wins|先做最有效的
+win_register|公开选民册
+win_register_sub|阻止您的地址被出售
+win_register_done|已于%1$s退出
+win_check|检查上面有没有您
+win_listed|上面有您。发送删除请求
+win_not_listed|上面没有您
+win_sent|请求已于%1$s发出
+home_private|您的资料已加密，在您发送之前一直留在这部手机上。
+reg_title|公开选民册
+reg_what|英国有两份选民册。完整版用于选举和信用审查。公开版任何人都能购买，包括寻人网站。
+reg_vote|您仍然可以投票
+reg_how|两种退出方式
+reg_1|网上办理
+reg_1b|使用 GOV.UK 的服务。即使您已经登记也可以。
+reg_1go|打开 GOV.UK
+reg_2|写信给当地议会
+reg_2b|复制写好的信，然后在 GOV.UK 上查找当地办公室。
+reg_copy|复制信件
+reg_find|查找办公室
+reg_note|以后的副本不会再出售。已经买过旧副本的网站仍需要您发送删除请求。在北爱尔兰，它叫“edited register”。
+reg_done|我已退出
+reg_undo|标记为未完成
+firms_body|只推荐有理由持有您资料的公司。
+g_confirmed|已确认
+g_check|请自行检查
+g_check_one|先检查
+g_likely|可能有
+g_unlikely|不太可能
+g_clear|上面没有您
+k_public|列出个人
+k_marketing|营销数据
+k_work|工作联系人
+unlikely_warn|这些公司很可能不认识您。写信反而会把资料交给他们，所以除非您主动选择，否则不会包含它们。
+unlikely_show|仍然显示
+unlikely_hide|隐藏
+st_waiting|应在%1$s前回复
+st_late|已逾期，期限为 %1$s
+st_removed|已删除，确认于 %1$s
+st_nothing|没有您的资料，确认于 %1$s
+sent_on|发送于 %1$s，编号 %2$s
+firm_go|写我的请求
+firm_go_form|帮我填写他们的表格
+look_title|上面有您吗？
+look_body|在 %1$s 上搜索您的姓名和城市。网页会在您的浏览器中打开，不会替您填写任何内容。
+look_go|打开 %1$s
+look_q|找到自己了吗？
+look_yes|是的，上面有我
+look_no|没有，上面没有我
+why_title|为什么列在这里
+why_confirmed|您在这个网站上找到了自己，所以不用猜。
+why_check|任何人都能搜索这个网站，所以请先检查。如果没有您，就不用写信。
+why_clear|您检查过，上面没有您。过几个月可以再看看。
+why_likely|这家公司处理您住过的地区的个人资料。只有他们能确定，所以信里会询问。
+why_work|您说过网上能查到您的工作信息。这家公司收集这些信息卖给销售团队。
+why_unlikely|从您告诉应用的情况看，这家公司不像认识您。
+why_unlikely_work|您说过网上查不到您的工作信息，所以这家公司很可能没有您的资料。
+contact_title|如何联系他们
+contact_email|请求会发到这个地址
+contact_form|他们自己的网页表格
+contact_form_sub|他们要求用这种方式提交请求
+chk_page|官网已核实，%1$s
+chk_search|来源已确认，%1$s
+chk_dir|来自共享名录，我们尚未核实
+chk_open|打开来源
+what_192|向任何人显示姓名、地址和电话的寻人网站。
+what_ukphonebook|任何人都能搜索的电话和地址簿。
+what_experian|以信用评分闻名，也出售英国家庭的营销数据。
+what_transunion|一家信用机构，也用公开选民册制作营销产品。
+what_equifax|一家也处理营销数据的信用机构。
+what_caci|为英国家庭建立画像（例如 Acorn），供品牌选择营销对象。
+what_acxiom|一家全球营销数据公司，建立供广告商使用的画像。
+what_sagacity|为其他公司清理并提供客户数据。
+what_epsilon|为大品牌运营营销数据库和在线广告。
+what_liveramp|把来自不同地方的您的信息关联起来，以便向您投放广告。
+what_gbg|为其他公司核查身份。
+what_directory|公开的姓名、地址和电话名录。
+what_work|收集工作邮箱、职位和电话，卖给销售团队。
+what_marketing|为营销提供姓名和地址。
+send_n|第 %1$d 份请求，共 %2$d 份
+they_get|他们会收到
+they_get_note|点按可添加或去掉某项。他们还会看到您的发件邮箱。
+the_letter|信件
+show_english|显示英文
+show_theirs|显示实际发送的内容
+their_language|用该公司自己的语言书写，方便他们处理。
+copy_letter|复制信件
+send_open|在我的邮件应用中打开
+ask_sent|您发送了吗？
+ask_yes|是的，已发送
+ask_no|还没有
+ask_form|您提交表格了吗？
+form_only|通过网页表格接受请求
+form_body|%1$s 有自己的表格。逐项复制下面的资料，再粘贴进去。
+form_details|您的资料，可直接粘贴
+form_open|打开他们的表格
+form_confirm|%1$s 会给您发一封带链接的邮件。在您点按之前什么都不会删除，请查看收件箱和垃圾邮件。
+fin_title|全部已发送
+fin_none|还没有发送
+fin_none_body|您跳过的公司仍在名单上。
+fin_go|查看我的请求
+fin_home|返回首页
+req_body|公司有一个月时间回复。收到消息后请告诉应用。
+req_none|还没有请求
+req_none_body|发出信件后，期限会显示在这里。
+req_none_go|前往下一步
+req_undo|我没有发送这份
+set_you|您
+set_details|我的资料
+set_details_sub|应用所知道的关于您的一切
+set_protect|您的资料如何受到保护
+set_protect_sub|用简单的话说明
+set_look|外观
+theme_system|跟随手机
+theme_light|浅色
+theme_dark|深色
+set_lang|语言
+set_lang_note|无论您在这里选什么，信件和 PDF 记录仍会用各公司自己的语言书写。
+pane_empty|选择一项即可在此查看
+set_opening|开场动画
+set_more|更多
+set_about|关于 %1$s
+version|版本 %1$s
+set_apps|更多应用
+erase|删除全部
+erase_sub|您的资料、请求和设置
+erase_ask|这会从这部手机上删除您的资料和全部请求记录，且无法撤销。已发出的信件不受影响。
+erase_yes|删除
+bad_title|无法打开您的资料
+bad_body|保护它们的密钥丢失或损坏。没有任何内容被更改。您可以用空白应用重新开始。
+bad_reset|删除并重新开始
+det_body|这就是应用保存的关于您的全部内容。每封信只包含该公司需要的部分。
+det_optional|选填
+det_optional_body|只有您加进信里才会使用。有助于公司找到较旧的记录。
+det_dob_hint|除非您在信中启用，否则绝不包含
+det_names_hint|用逗号分隔姓名
+det_old_address|以前的地址 %1$d
+det_add_address|添加以前的地址
+pr_1|只限这部手机
+pr_1b|您的资料用手机安全硬件中的密钥加密。复制出去的文件在别处毫无用处。
+pr_2|互联网已关闭
+pr_2b|信件通过您自己的邮件应用发出。网页在您自己的浏览器中打开。
+pr_3|您先过目
+pr_3b|每封信都会清楚显示公司将收到哪些资料。
+pr_4|私密输入与复制
+pr_4b|应用会要求键盘不要学习您的输入，复制的资料也不会显示在剪贴板预览中。
+pr_5|没有账号、广告或跟踪
+pr_5b|没有人知道您在使用这个应用，包括我们。
+about_dev|开发者：Jonathan Jackson
+about_body|属于 Torus Apps：免费且注重隐私的应用。
+about_legal|须知
+about_legal_body|这些信件依据英国和欧盟数据保护法赋予您的权利，并非法律意见。公司有时可以拒绝，例如法律要求他们保留记录，但如果您提出要求，他们必须停止将您的资料用于营销。
+about_lic|许可
+about_lic_body|本应用是采用 GPL-3.0 的自由软件。部分公司联系方式来自 Datenanfragen.de 数据库（公有领域，CC0）。Manrope 字体：SIL Open Font License 1.1。AndroidX、Jetpack Compose 和 Kotlin：Apache License 2.0。
+next_refused|%1$s 拒绝了
+next_still|%1$s 仍未答复
+next_chase_body|他们本应在%1$s前回复。一封简短的催促信已准备好。
+next_push_body|他们仍必须停止将您的资料用于营销。下一封信已准备好。
+next_complain_body|该提出正式投诉了。信件已准备好。
+next_regulator_body|您已尽力。现在可以交给监管机构。
+next_replied|他们回复了
+next_again|该再检查一次了
+next_again_body|已经过了 %1$d 个月。公司可能会重新添加您，值得再问一次。
+next_again_go|开始新一轮
+g_added|您添加的
+k_custom|您添加的
+what_custom|您自己添加的公司。
+why_added|您添加了这家公司。
+why_named|%1$s 告诉您，这家公司与您的资料有关。
+add_section|还知道别的公司吗？
+add_title|添加公司
+add_sub|任何您认为持有您资料的公司
+add_body|在公司网站上查找隐私或数据保护联系方式，通常在页面底部。
+add_body_by|%1$s 提到了这家公司。请在其网站上查找隐私联系方式，通常在页面底部。
+add_name|公司名称
+add_email|隐私事务邮箱
+add_email_hint|通常以 privacy@ 或 dpo@ 开头
+add_form|网页表格地址
+add_form_hint|仅在没有邮箱时填写
+add_form_bad|请检查这个网址
+add_one|请添加邮箱或网页表格
+add_go|加入我的名单
+add_remove|移除这家公司
+req_reply|我收到了回复
+req_undo_sub|从名单中移除，以便重新开始
+undo_q|将从名单中移除给 %1$s 的请求。
+past_title|以前的轮次
+st_stopped|已停止营销，保留部分记录。%1$s
+st_closed|您已于%1$s关闭
+st_refused|他们拒绝了，您可以反驳
+st_regulator|监管机构处理中
+more_title|更多
+tl_title|经过
+tl_letter|显示信件
+tl_reply|显示回复
+tl_hide|隐藏
+tl_form|通过该公司的网页表格提交。
+tl_regulator|通过监管机构网站提交。
+tl_no_copy|应用中没有保留副本。
+tr_asked|已请求
+tr_chased|已催促
+tr_complained|已投诉
+tr_regulator|监管机构
+tr_said|第 %1$d 步，共 %2$d 步：%3$s
+ex_wait|他们有一个月时间答复。如果没有答复，应用会为您备好催促信。
+ex_wait_chased|已经催促过。如果仍不答复，您可以提出正式投诉。
+ex_wait_chased_eu|已经催促过。如果仍不答复，您可以找监管机构。
+ex_wait_complained|他们必须在 30 天内确认收到投诉，然后及时处理。
+ex_chase|期限已过。发送催促信，再给他们 14 天。
+ex_push|依法他们可以保留部分记录，但不能用于营销。您的下一封信会说明这一点。
+ex_complain|催促没有用。依法他们现在必须处理正式投诉。
+ex_regulator|您已给足机会。现在监管机构可以介入。
+ex_with|监管机构已收到您的投诉。有消息时请回到这里。
+seen_check|在 %1$s 上查找自己
+seen_check_sub|看看上面还有没有您
+seen_q|上面还有您吗？
+seen_q_body|如果 %1$s 上已经没有您，应用可以标记为已删除。
+seen_yes|已经没有我了
+seen_no|还在
+close_it|关闭这份请求
+close_it_sub|如果您想到此为止
+close_q|您不会再收到关于 %1$s 的提醒。以后可以重新打开。
+close_yes|关闭
+reopen|重新打开
+reopen_sub|如果您的资料又出现，或公司弄错了
+a_sent|您发送了请求
+a_chased|您发送了催促信
+a_complained|您提出了正式投诉
+a_regulator|您向监管机构投诉
+a_id|您质疑了他们索要证件
+a_form|您告知无需表格
+a_info|您补充了资料
+a_pushed|您反驳了他们的拒绝
+a_reply|他们回复了
+a_more_time|他们说需要更多时间
+a_removed|他们确认已删除您的资料
+a_seen_gone|您检查过，上面已没有您
+a_nothing|他们确认没有您的资料
+a_refused|他们拒绝了
+a_stopped|他们停止了营销，但保留部分记录
+a_closed|您关闭了请求
+a_reopened|您重新打开了它
+rp_title|公司的回复
+rp_none|您还没有发送请求，所以这份回复无法匹配。
+rp_what|他们怎么说？
+rp_body|复制公司的邮件并粘贴到这里。应用会在这部手机上读取，并建议下一步。
+rp_paste|粘贴回复
+rp_hand|我自己选
+rp_empty|还没有可粘贴的内容。请先复制公司的邮件。
+rp_share|或直接从您的邮件应用
+rp_share_1|选中邮件文字
+rp_share_1b|然后在弹出的菜单中选择 %1$s 或“分享”。
+rp_share_2|只在这部手机上读取
+rp_share_2b|不会发送到任何地方，除非您保存，否则也不会保留。
+rp_theirs|他们的回复
+rp_all|显示全部
+rp_who|来自哪家公司？
+rp_looks|看起来是这样
+rp_choose|他们怎么说？
+rp_check|这只是建议。请对照他们的原话。
+rp_wrong|不对
+rp_unsure|应用无法判断含义。请选择最接近的一项。
+rp_save|保存
+rp_save_next|保存并查看我的答复
+q_removed|他们已删除我的资料
+q_stopped|他们停止了营销，但保留部分记录
+q_nothing|他们没有我的资料
+q_id|他们要我证明身份
+q_link|他们发来了确认链接
+q_form|他们要我填表格
+q_info|他们需要更多资料
+q_refused|他们拒绝了
+q_more_time|他们需要更多时间
+q_received|只说已收到
+h_removed|结果很好。请求将标记为已完成。
+h_stopped|信用机构常见，因为法律要求他们保留部分记录。
+h_nothing|请求将标记为已完成。
+h_id|只有真正怀疑您的身份时才能要求。下一封信会说明。
+h_link|回到那封邮件点按链接，但前提是您确定邮件来自他们。
+h_form|法律不要求您填表。下一封信会说明。
+h_info|在下一屏您可以选择具体分享什么。
+h_refused|您可以反驳。下一封信会为您备好。
+h_more_time|如果说明理由，他们最多可延长两个月。期限会相应推迟。
+h_received|这还不算答复，所以期限不变。
+src_title|他们从哪里得到您的资料
+src_none|如果他们提到别的公司，请在此添加，应用会帮您也写信给它。
+src_body|回复中提到了这些。切断来源可以防止资料再次出现。
+src_add|加入我的名单
+src_added|已在名单上
+src_asked|您已写信给他们
+src_register|选民册
+src_register_go|阻止其出售
+src_register_done|您已退出公开版
+src_other|其他公司
+src_other_sub|添加他们提到的公司
+go_chase|发送催促信
+go_push|反驳拒绝
+go_complain|提出正式投诉
+go_regulator|找监管机构
+f_chase|发送催促信
+f_id|他们要证件
+f_form|他们要表格
+f_info|补充资料
+f_refused|反驳拒绝
+f_complaint|正式投诉
+f_regulator|找监管机构
+y_chase|给 %1$s 的一封简短而坚定的催促信。再给他们 14 天，并附上您的第一封信。
+y_id|%1$s 只有真正怀疑您的身份时才能索要证件。这封信请他们使用已有资料，或具体说明为什么不够。
+y_form|您不必使用表格。这封信告诉 %1$s，您的邮件有效，期限已经开始计算。
+y_info|只选 %1$s 要求的内容。信中会要求他们用后删除。
+y_refused|%1$s 可能必须保留部分记录，但您反对后就不得用于营销，没有例外。
+y_complaint|这会成为正式投诉。%1$s 必须在 30 天内确认收到，并及时处理。
+y_regulator|监管机构可以调查 %1$s 如何处理您的请求。免费，也不需要律师。
+id_tip|如果理由充分，只发送最少的内容
+no_address|%1$s 没有提供邮箱。信件会为您复制，然后打开他们的表格供您粘贴。
+copy_and_open|复制并打开他们的表格
+info_pick|要发送什么
+info_none|您填在应用里的内容他们都已经有了。
+info_add|在应用中添加资料
+the_wording|文字内容
+reg_sent|我已提交投诉
+rg_1|把记录保存为 PDF
+rg_1b|所有信件和回复，可直接附上
+rg_2|复制文字
+rg_2b|粘贴到询问经过的地方
+rg_3|打开他们的网站
+rg_3b|填写表格并附上 PDF
+rg_3_de|德国每个州都有自己的机构。请选择公司所在的州
+rg_wait|ICO 目前很忙，答复可能需要几个月。
+pdf_save|保存 PDF 记录
+pdf_save_sub|所有信件和回复合成一个文件
+pdf_saved|PDF 已保存。
+pdf_failed|无法把 PDF 保存到那里。请换个位置。
+pdf_title|我的数据保护请求
+pdf_sub|记录生成于 %1$s
+pdf_firm|机构
+pdf_contact|使用的联系方式
+pdf_me|我的姓名
+pdf_ref|我的编号
+pdf_sent|首次请求
+pdf_shared|我提供的资料
+pdf_now|目前状态
+pdf_now_open|尚未解决
+pdf_letters|信件与回复
+pdf_letters_sub|信件按应用中所写显示，回复按粘贴内容显示。
+pdf_page|第 %1$d 页，共 %2$d 页
+set_remind|提醒
+set_remind_q|需要我处理时告诉我
+set_round_q|再次询问公司
+set_round_sub|只询问确实持有过您资料的公司。
+round_never|从不
+round_months|每 %1$d 个月
+rem_off|关闭
+rem_discreet|低调
+rem_full|完整内容
+rem_off_sub|打开应用时会看到待办事项。
+rem_discreet_sub|简单提醒，绝不说明内容。
+rem_full_sub|手机解锁后显示公司名称。
+rem_title|回复逾期时提醒您吗？
+rem_on|提醒已开启
+rem_body|不会说明内容。可在设置中更改。
+rem_go|开启提醒
+rem_blocked|手机设置中已屏蔽此应用的通知。
+rem_unblock|允许通知
+rem_channel|提醒
+rem_quiet|小提醒
+rem_quiet_text|有内容等您查看。
+rem_ready|您的下一步已准备好。
+p_sent|我发送了请求
+p_chased|我发送了催促信
+p_complained|我提出了正式投诉
+p_regulator|我向监管机构投诉
+p_id|我质疑了他们索要证件
+p_form|我告知无需表格
+p_info|我发送了他们要求的补充资料
+p_pushed|我反驳了他们的拒绝
+p_removed|他们确认已删除我的资料
+p_seen_gone|我检查过，上面已没有我
+p_closed|我关闭了请求
+p_reopened|我重新打开了它
+pdf_copy|此处附有我首次请求的副本。
+next_read|%1$s 已回复
+next_read_body|看看他们怎么说，再选择下一步。
+next_read_go|查看
+welcome_restore|我有备份
+sending|正在发送…
+send_now|立即发送
+send_open_instead|改用我的邮件应用
+all_title|检查并发送
+all_body|点按公司可阅读信件并选择内容。取消勾选不想写信的公司。
+all_done|全部完成
+all_part|有些没有发出
+all_retry|重试这些
+all_wait|完成前请保持应用打开。
+all_sending|正在发送第 %1$d 封，共 %2$d 封…
+all_sent|已发送
+all_failed|未发送
+me_offline|没有网络连接。没有任何更改。
+me_dropped|连接在完成前中断。重试前请查看“已发送”文件夹，以防已经发出。
+me_off|互联网开关已关闭，应用无法连接。
+me_sign_in|您的邮箱服务商不接受该地址或应用专用密码。请检查两者，或创建新的应用专用密码。
+me_refused|您的邮箱服务商拒收了。可能有每日发送上限，请稍后再试。
+me_not_safe|应用无法建立安全连接，已停止。请换个网络再试。
+me_other|您的邮箱服务商出了问题。请几分钟后再试。
+net_title|互联网与邮箱
+net_switch|互联网开关
+net_off|已关闭。应用完全离线。
+net_on|已开启。仅用于您的邮箱。
+net_on_empty|已开启，但尚未连接。请在下面选择邮箱服务商。
+net_q|保持离线，还是连接邮箱？
+net_a|保持离线
+net_a_sub|信件在您自己的邮件应用中打开，由您发送。应用默认如此。
+net_b|连接邮箱
+net_b_sub|应用一次发出所有信件，并替您找到回复。
+net_safe|连接安全吗？
+net_safe_body|安全。通过加密连接从您的手机直达邮箱服务商，不经过我们。
+net_why|默认关闭，是因为 Torus 应用从设计上就注重隐私。是否联网始终由您决定。
+net_stay|保持离线
+net_connect|连接我的邮箱
+net_change|您可以随时在设置中更改。
+net_pick|您用哪家邮箱？
+net_other|其他服务商
+net_yours|看来是您的
+net_ms|Outlook、Hotmail 或 Live？
+net_ms_body|微软不再允许应用以这种方式连接。请保持离线，从 Outlook 应用发送。其他功能都一样。
+net_box|您的邮箱
+net_checked|上次检查：%1$s
+net_checking|正在查找回复…
+net_never|尚未检查
+net_check|查找回复
+net_does|应用会用它做什么
+net_d1|发送您的信件
+net_d1b|仅在您阅读并点按发送之后。
+net_d2|查找回复
+net_d2b|仅限您写过信的公司。打开应用时检查，最多每小时一次，您也可手动检查。
+net_d3|绝不改动您的邮箱
+net_d3b|不会删除、移动邮件，也不会标为已读。
+net_d4|应用专用密码能打开什么
+net_d4b|它能打开整个邮箱，所以加密保存在这部手机上。您可随时在服务商处取消。
+net_forget|断开我的邮箱
+net_forget_sub|从这部手机移除应用专用密码
+net_forget_ask|将从这部手机移除应用专用密码，并关闭互联网开关。接着会打开 %1$s，您可以在那里也取消该密码。
+net_forget_ask_other|将从这部手机移除应用专用密码，并关闭互联网开关。请也在服务商处取消。
+net_forget_yes|断开
+con_what|什么是应用专用密码？
+con_what_body|这是邮箱服务商为单个应用生成的独立密码。您的主密码保持私密，这个密码可随时取消。
+con_make|第 1 步：创建应用专用密码
+con_open|打开 %1$s 页面
+con_paste|第 2 步：在此填写
+con_address|邮箱地址
+con_password|应用专用密码
+con_password_hint|空格不影响
+con_paste_go|粘贴
+con_imap|收件服务器（IMAP）
+con_imap_hint|例如 imap.example.com
+con_smtp|发件服务器（SMTP）
+con_smtp_hint|例如 smtp.example.com
+con_port|端口 %1$d
+con_host_bad|请检查服务器名称
+con_ms|微软邮箱无法这样连接。请使用 Outlook 应用。
+con_testing|正在检查…
+con_go|连接
+con_kept|加密保存在这部手机上，绝不会包含在备份中。
+note_gmail|工作和学校账号，以及启用高级保护的账号，可能没有应用专用密码。
+note_yahoo|有些账号没有应用专用密码。如果看不到该选项，请保持离线并从邮件应用发送。
+note_icloud|如果更改 Apple 主密码，所有应用专用密码都会被取消，需要重新创建。
+note_fastmail|Basic 套餐不含应用专用密码。
+fd_spam|在垃圾邮件中找到，%1$s
+fd_from|来自 %1$s，%2$s
+fd_other|应用不认识这个地址属于 %1$s。请小心链接。
+fd_in_spam|它在您的垃圾邮件文件夹中。
+fd_files|有附件。请在您自己的邮件应用中打开查看。
+fd_not|这不是对我请求的回复
+form_how|如何填写
+form_message|给他们的留言
+form_message_sub|如果表格有留言栏
+id_tip_b|看看如何遮住他们不需要的内容。
+id_title|安全地发送证件
+id_body|公司只有真正怀疑您的身份时才能索要证件。如果要发，只露出最少的内容。
+id_first|问问他们还接受什么
+id_first_b|很多公司用您的邮箱或以前的地址就能确认。请先试试。
+id_cover|遮住什么
+id_c1|遮住这些
+id_c1b|照片、签名，以及护照、驾照或账户号码。
+id_c2|保留这些
+id_c2b|您的姓名，以及需要核对的地址或日期。其他都不要。
+id_how|如何用 Torus Gallery 遮盖
+id_blur|请用纯黑，不要用模糊或半透明画笔。模糊的内容有时能被还原。
+id_open|打开 Torus Gallery
+id_get|获取 Torus Gallery
+lk_prompt|解锁 Delist Me
+lk_prompt_sub|使用指纹或手机 PIN
+lk_use_password|使用密码
+lk_title|%1$s 已锁定
+lk_open|解锁
+lk_password|密码
+lk_show|显示密码
+lk_hide|隐藏密码
+lk_finger|使用指纹
+lk_finger_on|指纹
+lk_finger_on_sub|除密码外也可用指纹解锁
+lk_finger_gone|由于这部手机上的指纹有变动，指纹解锁已关闭。请使用密码。
+lk_finger_failed|无法开启指纹。请重试。
+lk_wrong|密码不正确。
+lk_memory|手机内存不足。请关闭其他应用后重试。
+lk_broken|应用无法打开数据。请重启手机后重试。
+lk_too_many|错误次数过多。请在 %1$s后重试。
+lk_wait_s|%1$d 秒
+lk_wait_m|%1$d 分钟
+lk_forgot|忘记密码？
+lk_forgot_body|密码无法重置，因为只有您知道。您可以清空应用重新开始，如有备份再恢复。
+lk_erase|清空并重新开始
+lk_waiting|解锁后即可阅读您分享的回复。
+lk_body|如果别人会用您的手机，请加一把锁。默认关闭。
+lk_off|关闭
+lk_off_sub|您的数据仍然加密
+lk_phone|指纹或手机 PIN
+lk_phone_sub|与手机使用同一把锁
+lk_own|独立密码
+lk_own_sub|最安全。即使别人知道手机 PIN 也有效
+lk_no_screen_lock|您的手机没有屏幕锁。请先在手机设置中设置，或使用独立密码。
+lk_change|更改密码
+lk_when|离开应用后锁定
+lk_when_sub|完全关闭应用后总会锁定。
+lk_now|立即
+lk_mins|%1$d 分钟
+lk_current|请先输入当前密码
+lk_own_body|每次打开应用都需要它。三四个不相关的词好记又难猜。
+lk_new|新密码
+lk_new_hint|至少 8 个字符
+lk_again|再输入一次
+lk_differ|两次密码不一致
+lk_sure|我明白忘记后无法找回
+lk_backup|也做个备份，以防忘记
+str_0|太容易猜到。请用更长的。
+str_1|可以更强。再加一个词。
+str_2|不错
+str_3|非常强
+set_safe|隐私与安全
+set_net_off|已关闭，完全离线
+set_net_on|已开启，未连接邮箱
+set_lock|应用锁
+set_backup|备份
+set_backup_sub|由您保管的加密文件
+bk_body|把所有内容保存到一个加密文件，用于换新手机或手机丢失时。
+bk_go|选择保存位置
+bk_saved|备份已保存
+bk_failed|无法把备份保存到那里。请换个位置。
+bk_in|包含什么
+bk_in_sub|您的资料、公司、请求和回复
+bk_out|不包含什么
+bk_out_sub|邮箱密码、应用锁和未读回复
+bk_warn|请妥善保管密码
+bk_warn_sub|没有它谁也打不开文件，包括我们
+bk_back|已经有备份？
+bk_restore|恢复备份
+bk_restore_sub|从文件找回所有内容
+bk_restore_body|选择备份文件，然后输入您为它设置的密码。
+bk_replaces|这会替换应用中现有的全部内容。如需保留，请先备份。
+bk_choose|选择文件
+bk_replace|替换并恢复
+bk_got|已选择文件
+bk_got_sub|现在输入它的密码
+bk_password|备份密码
+bk_wrong|该密码无法打开这个备份。
+bk_not|这不是 Delist Me 备份，或已损坏。请选择其他文件。
+bk_unread|无法读取该文件。请换一个。
+oo_title|广告邮件与来电
+oo_home|阻止推销电话和信件的免费官方名单
+oo_body|这些免费的官方名单会告诉公司不要给您写信或打电话。请与您的请求一起使用。
+oo_open|打开网站
+oo_more|了解更多
+oo_did|我已完成
+oo_undo|标记为未完成
+oo_done|完成于 %1$s
+oo_done_until|完成于 %1$s，%2$s到期，届时请再办一次。
+oo_text|免费发送短信
+oo_no_text|这部手机无法发送短信。请使用网站。
+oo_rm_mail|发邮件索取表格
+oo_mps|写有您姓名的信件
+oo_mps_b|Mailing Preference Service 可阻止大部分寄给您的推销信。最长需要 3 个月才能完全生效。
+oo_tps|推销电话
+oo_tps_b|Telephone Preference Service 涵盖座机和手机，最长需要 28 天。要添加手机号，请发送应用为您写好的短信。
+oo_rm|邮递员送来的传单
+oo_rm_b|Royal Mail 会寄来表格，签名后寄回。最长 6 周生效，有效期 2 年，适用于您地址上的所有人。
+oo_yc|其他传单
+oo_yc_b|“Your Choice”涵盖会员公司派发的传单。约需 12 周，有效期 2 年。
+oo_fps|慈善机构
+oo_fps_b|Fundraising Preference Service 可阻止您指定的慈善机构联系您。涵盖在英格兰、威尔士和北爱尔兰注册的机构，最长需要 28 天。
+oo_de1|广告信件
+oo_de1_b|“Ich habe die Wahl”可阻止寄给您的推销信。免费，有效期 5 年。
+oo_de2|电话、短信和邮件
+oo_de2_b|Robinsonliste 涵盖会员公司的推销电话、短信、邮件和信件。
+oo_at|广告信件
+oo_at_b|Robinsonliste 可阻止寄给您的推销信。
+oo_fr|推销电话
+oo_fr_b|自 2026 年 8 月 11 日起，在法国，未经您同意，公司不得向您拨打推销电话。已没有需要登记的名单。
+oo_it|电话与信件
+oo_it_b|Registro delle Opposizioni 涵盖推销电话和信件。免费。
+oo_es|电话、信件、短信和邮件
+oo_es_b|Lista Robinson 免费。需要 2 至 3 个月才能完全生效。
+oo_nl|广告信件
+oo_nl_b|Postfilter 可阻止寄给您的推销信。有效期由您选择。
+oo_be|推销电话
+oo_be_b|“Do not call me”名单涵盖座机和手机。
+oo_se|推销电话
+oo_se_b|NIX-Telefon 可阻止打给您号码的推销电话。
+oo_texts|垃圾短信
+oo_texts_b|把垃圾短信转发到 7726。免费，并有助于运营商屏蔽发送者。不要回复短信本身。
+oo_limits|它们阻止不了什么
+oo_limits_b|骗子不理会这些名单。您已有往来的公司仍可联系您，直到您让他们停止。
+pr_2on|互联网仅用于您的邮箱
+pr_2onb|这是您开启的。它直接连接您的邮箱服务商，不连接其他任何地方。
+pr_6|应用锁
+pr_6on|已开启。解锁后应用才会显示内容。
+pr_6off|已关闭。点按可添加指纹、PIN 或密码。
+P next_write|other=写信给 %d 家公司
+P write_all|other=写信给全部 %d 家公司
+P fin_body|other=%d 份请求已发出。每家公司有一个月时间回复。
+P all_go|other=发送 %1$d 封信
+P all_result|other=已发送 %1$d 封信。到了回复期限，应用会告诉您。
+P all_forms|other=%2$s 只通过自己的表格接受请求。接下来处理。
+P all_forms_go|other=现在填写 %1$d 份表格
+A steps_gmail
+- 打开下面的页面并登录您的 Google 账号。
+- 如果提示无法使用应用专用密码，请先开启两步验证，再回来。
+- 输入一个名称，例如 Delist Me，然后点按“创建”。
+- 复制显示的 16 个字母，粘贴到下面。
+A steps_yahoo
+- 打开下面的页面并登录。
+- 在“External connections”下，点按“Create app password”。
+- 输入一个名称，例如 Delist Me，然后生成密码。
+- 复制显示的密码，粘贴到下面。
+A steps_icloud
+- 打开下面的页面并登录您的 Apple 账户。
+- 前往“登录与安全”，再选“App 专用密码”。
+- 生成一个新密码，并输入名称，例如 Delist Me。
+- 复制显示的密码，粘贴到下面。
+A steps_virgin
+- 打开 My Virgin Media 应用或网站并登录。
+- 前往“Account settings”，再选“Account details”。
+- 在“Virgin Media Mail”下选择“Manage”，再选“Generate new App password”。
+- 复制显示的密码，粘贴到下面。
+A steps_aol
+- 打开下面的页面并登录。
+- 在“Account Security”中，点按“Generate app password”，再点按“Get Started”。
+- 输入一个名称，例如 Delist Me，然后生成密码。
+- 复制显示的密码，粘贴到下面。
+A steps_fastmail
+- 打开下面的页面并登录。
+- 前往“Settings”，再选“Privacy & Security”。
+- 为邮件（IMAP 和 SMTP）创建新的应用专用密码。
+- 复制显示的密码，粘贴到下面。
+A steps_other
+- 登录您邮箱服务商的网站。
+- 在安全设置中创建应用专用密码。有些服务商直接使用您的普通邮箱密码。
+- 在其帮助页面搜索“IMAP 设置”，找到两个服务器名称。
+- 把所有内容填到下面。
+A steps_id
+- 拍下证件，然后在 Torus Gallery 中打开。
+- 点按“Edit”，再点按“Draw”。
+- 选择黑色和“Thick”画笔。
+- 反复涂抹每项内容，直到完全看不见。
+- 点按“Save as a copy”，这样会保留原图。
+- 发送副本，绝不要发送原图。
+A form_any
+- 用下面的按钮打开他们的表格。
+- 回到这里逐项复制资料，再粘贴进去。
+- 选填项都留空。
+- 提交表格，然后在这里标记已提交。
+A form_192
+- 用下面的按钮打开他们的表格。
+- 粘贴姓名、邮政编码和邮箱。电话是选填的，请留空。
+- 回答简单的算术题并提交表格。
+- 打开他们发来的邮件并点按链接。在此之前什么都不会删除。
+- 如果您在别处住过，请为每个旧地址再填一次表格。
+A form_liveramp
+- 用下面的按钮打开他们的表格。
+- 先选择“Objection Request”。这会让他们从现在起停止使用您的资料。
+- 然后再提交一份表格，选择“Erasure Request”，删除他们已有的资料。
+- 只粘贴表格需要的资料。
+A form_epsilon
+- 用下面的按钮打开他们的表格。
+- 先选择您居住的国家。
+- 选择删除您资料的选项。
+- 只粘贴表格需要的资料。

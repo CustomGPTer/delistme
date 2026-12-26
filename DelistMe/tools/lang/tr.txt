@@ -1,0 +1,764 @@
+locale_tag|tr
+back|Geri
+next|İleri
+done|Bitti
+save|Kaydet
+cancel|İptal
+copy|Kopyala
+copied|Kopyalandı
+remove|Kaldır
+skip|Bunu atla
+needed|Gerekli
+tab_home|Ana sayfa
+tab_firms|Şirketler
+tab_requests|İstekler
+tab_settings|Ayarlar
+d_name|Ad
+d_past_names|Önceki adlar
+d_address|Adres
+d_past_addresses|Önceki adresler
+d_email|E-posta
+d_phone|Telefon
+d_work_email|İş e-postası
+d_dob|Doğum tarihi
+no_browser|Bu telefonda sayfayı açabilecek bir tarayıcı yok.
+no_mail|Bu telefonda kurulu e-posta uygulaması yok. Mektubu kopyalayabilirsiniz.
+copied_letter|Mektup kopyalandı.
+tagline|Adınızı geri alın.
+opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
+opening_you|Siz
+opening_description|%1$s. Adınızı geri alın.
+welcome_title|Adınızı listeden çıkarın
+welcome_body|Şirketler adınızı, adresinizi ve telefonunuzu toplayıp satıyor. Yasaya göre bunu durdurabilirsiniz. Zor kısmı bu uygulama yapar.
+welcome_1|Sizi kim biliyor, bulun
+welcome_1b|Kişileri listeleyen sitelere bakın ve hangi şirketlerde bilgilerinizin olabileceğini görün.
+welcome_2|Doğru mektubu gönderin
+welcome_2b|Her istek sizin için yazılır. Gitmeden önce her kelimeyi görürsünüz.
+welcome_3|Gizli kalsın
+welcome_3b|Bilgileriniz bu telefonda şifrelidir. Hesap yok, reklam yok, izleme yok.
+welcome_start|Başla
+step_of|Adım %1$d / %2$d
+you_title|Bilgileriniz
+you_body|Şirketler kayıtlarınızı bulabilsin diye mektuplara eklenir. Mektup gönderene kadar bu telefonda şifreli kalır.
+f_first|Ad
+f_last|Soyad
+f_address|Sokak ve kapı no
+f_town|Şehir
+f_postcode|Posta kodu
+f_email|E-posta
+f_email_hint|Şirketler bu adrese yanıt verecek
+f_email_bad|Bu e-posta adresini kontrol edin
+f_work_email|İş e-postası
+narrow_title|Listeyi daraltın
+narrow_body|Böylece listeniz kısa kalır ve bilgileriniz yalnızca onlara sahip olabilecek şirketlere gider.
+narrow_countries|Nerelerde yaşadınız?
+narrow_work|İşiniz
+narrow_work_q|İş bilgileriniz internette var mı?
+narrow_work_why|Örneğin LinkedIn’de veya bir şirket sitesinde. Bazı şirketler bunları toplayıp satar.
+hello|Merhaba, %1$s
+ring_title|İstekleriniz
+ring_of|/ %1$d gönderildi
+ring_closed|tamamlandı
+ring_waiting|bekliyor
+ring_late|sizi bekliyor
+ring_said|%2$d istekten %1$d tanesi gönderildi. %3$d tamamlandı, %4$d bekliyor, %5$d sizi bekliyor.
+next_label|Sıradaki adım
+next_register|Açık kütükten çıkın
+next_register_body|Kişi arama siteleri adresinizi oradan alır. Çıkınca kaynak kesilir.
+next_register_go|Nasıl yapılır
+next_lookup|%1$s sitesine bakın
+next_lookup_body|Onlara bir şey vermeden önce listede olup olmadığınıza bakın.
+next_lookup_go|Şimdi bak
+next_write_body|Mektuplar hazır. Kontrol edin, sonra kendi e-posta uygulamanızdan gönderin.
+next_write_go|Göndermeye başla
+next_late|%1$s gecikti
+next_wait|Her şey güncel
+next_wait_body|Sıradaki yanıt için son gün %1$s.
+next_wait_none|Şu anda yapacak bir şey yok.
+next_wait_go|İsteklerinizi görün
+wins|Önce en etkilileri
+win_register|Açık kütük
+win_register_sub|Adresinizin satılmasını durdurun
+win_register_done|Çıkış tarihi: %1$s
+win_check|Listede olup olmadığınıza bakın
+win_listed|Listedesiniz. Silme isteği gönderin
+win_not_listed|Listede değilsiniz
+win_sent|İstek gönderildi: %1$s
+home_private|Bilgileriniz şifrelidir ve siz gönderene kadar bu telefonda kalır.
+reg_title|Açık kütük
+reg_what|Birleşik Krallık’ta iki seçmen kütüğü var. Tam olanı seçimler ve kredi kontrolleri içindir. Açık olanı, kişi arama siteleri dahil herkes satın alabilir.
+reg_vote|Yine oy kullanabilirsiniz
+reg_how|Çıkmanın iki yolu
+reg_1|İnternetten
+reg_1b|GOV.UK hizmetini kullanın. Zaten kayıtlıysanız da çalışır.
+reg_1go|GOV.UK’yi aç
+reg_2|Belediyenize yazın
+reg_2b|Hazır mektubu kopyalayın, sonra GOV.UK’de yerel ofisinizi bulun.
+reg_copy|Mektubu kopyala
+reg_find|Ofisi bul
+reg_note|Artık yeni kopyalar satılmaz. Eski bir kopyayı almış siteler için yine de silme isteği gerekir. Kuzey İrlanda’da adı “edited register”.
+reg_done|Kütükten çıktım
+reg_undo|Yapılmadı olarak işaretle
+firms_body|Yalnızca bilgileriniz bulunabilecek şirketler önerilir.
+g_confirmed|Doğrulandı
+g_check|Bunlara siz bakın
+g_check_one|Önce bakın
+g_likely|Olası
+g_unlikely|Düşük olasılık
+g_clear|Listede değilsiniz
+k_public|Kişileri listeler
+k_marketing|Pazarlama verisi
+k_work|İş kişileri
+unlikely_warn|Bu şirketler sizi büyük olasılıkla tanımıyor. Yazmak bilgilerinizi onlara verirdi, bu yüzden siz seçmedikçe dışarıda kalırlar.
+unlikely_show|Yine de göster
+unlikely_hide|Gizle
+st_waiting|Yanıt için son gün %1$s
+st_late|Gecikti. Son gün %1$s idi
+st_removed|Silindi, doğrulandı: %1$s
+st_nothing|Sizinle ilgili kayıt yok, doğrulandı: %1$s
+sent_on|Gönderildi: %1$s. Referans %2$s
+firm_go|İsteğimi yaz
+firm_go_form|Formlarını doldurmama yardım et
+look_title|Listede misiniz?
+look_body|%1$s sitesinde adınızı ve şehrinizi arayın. Sayfa tarayıcınızda açılır ve sizin yerinize hiçbir şey doldurulmaz.
+look_go|%1$s sitesini aç
+look_q|Kendinizi buldunuz mu?
+look_yes|Evet, listedeyim
+look_no|Hayır, orada değilim
+why_title|Neden burada
+why_confirmed|Kendinizi bu sitede buldunuz, yani tahmin yok.
+why_check|Bu sitede herkes arama yapabilir, o yüzden önce bakın. Orada değilseniz yazmanıza gerek yok.
+why_clear|Baktınız ve listede değildiniz. Birkaç ay sonra yeniden bakmaya değer.
+why_likely|Bu şirket, yaşadığınız yerlerdeki kişilerin bilgileriyle iş yapar. Kesin olarak yalnızca kendileri bilir, mektup da bunu sorar.
+why_work|İş bilgilerinizin internette olduğunu söylediniz. Bu şirket bunları toplayıp satış ekiplerine satar.
+why_unlikely|Uygulamaya söyledikleriniz, bu şirketin sizi tanıdığını göstermiyor.
+why_unlikely_work|İş bilgilerinizin internette olmadığını söylediniz, bu yüzden bu şirkette büyük olasılıkla kaydınız yok.
+contact_title|Nasıl ulaşılır
+contact_email|İstekler bu adrese gider
+contact_form|Kendi web formları
+contact_form_sub|İsteklerin böyle gönderilmesini istiyorlar
+chk_page|Kendi sayfalarından kontrol edildi, %1$s
+chk_search|Yayımlanmış kaynaklarla doğrulandı, %1$s
+chk_dir|Ortak bir dizinden, henüz kontrol etmedik
+chk_open|Kaynağı aç
+what_192|Adları, adresleri ve telefonları herkese gösteren bir kişi arama sitesi.
+what_ukphonebook|Herkesin arama yapabildiği bir telefon ve adres rehberi.
+what_experian|Kredi puanlarıyla bilinir. Britanya’daki haneler hakkında pazarlama verisi de satar.
+what_transunion|Açık kütüğü kullanarak pazarlama ürünleri de üreten bir kredi kuruluşu.
+what_equifax|Pazarlama verisiyle de çalışan bir kredi kuruluşu.
+what_caci|Britanya’daki haneler için Acorn gibi profiller oluşturur; markalar hedef kitlesini bunlarla seçer.
+what_acxiom|Küresel bir pazarlama verisi şirketi. Reklamverenlerin kullandığı profiller oluşturur.
+what_sagacity|Başka şirketler için müşteri verisini temizler ve sağlar.
+what_epsilon|Büyük markalar için pazarlama veritabanları ve internet reklamları yönetir.
+what_liveramp|Size reklam gösterilebilsin diye farklı yerlerdeki bilgilerinizi birleştirir.
+what_gbg|Başka şirketler için kimlik kontrolü yapar.
+what_directory|Adlar, adresler ve telefonlar içeren herkese açık bir rehber.
+what_work|İş e-postalarını, unvanları ve telefonları toplar, satış ekiplerine satar.
+what_marketing|Pazarlama için ad ve adres sağlar.
+send_n|İstek %1$d / %2$d
+they_get|Alacakları bilgiler
+they_get_note|Bilgi eklemek veya çıkarmak için dokunun. Gönderdiğiniz e-posta adresini de görecekler.
+the_letter|Mektup
+show_english|İngilizce göster
+show_theirs|Gönderileni göster
+their_language|Kolay işlem yapabilmeleri için şirketin kendi dilinde yazıldı.
+copy_letter|Mektubu kopyala
+send_open|E-posta uygulamamda aç
+ask_sent|Gönderdiniz mi?
+ask_yes|Evet, gönderdim
+ask_no|Henüz değil
+ask_form|Formu gönderdiniz mi?
+form_only|İstekleri web formuyla alıyor
+form_body|%1$s kendi formunu kullanıyor. Aşağıdaki bilgileri tek tek kopyalayıp oraya yapıştırın.
+form_details|Bilgileriniz, yapıştırmaya hazır
+form_open|Formlarını aç
+form_confirm|%1$s size e-postayla bir bağlantı gönderecek. Dokunana kadar hiçbir şey silinmez, gelen kutunuza ve spam klasörüne bakın.
+fin_title|Hepsi gönderildi
+fin_none|Henüz gönderilen yok
+fin_none_body|Atladıklarınız hâlâ listenizde.
+fin_go|İsteklerimi gör
+fin_home|Ana sayfaya dön
+req_body|Şirketlerin yanıt için bir ayı var. Haber gelince uygulamaya söyleyin.
+req_none|Henüz istek yok
+req_none_body|Mektup gönderince son günü burada görünür.
+req_none_go|Sıradaki adıma git
+req_undo|Bunu göndermedim
+set_you|Siz
+set_details|Bilgilerim
+set_details_sub|Uygulamanın hakkınızda bildiği her şey
+set_protect|Bilgileriniz nasıl korunuyor
+set_protect_sub|Sade bir dille
+set_look|Görünüm
+theme_system|Telefona uy
+theme_light|Açık
+theme_dark|Koyu
+set_lang|Dil
+set_lang_note|Burada ne seçerseniz seçin, mektuplar ve PDF kayıtları her şirketin kendi dilinde yazılır.
+pane_empty|Burada görmek için bir şey seçin
+set_opening|Açılış animasyonu
+set_more|Daha fazla
+set_about|%1$s hakkında
+version|Sürüm %1$s
+set_apps|Diğer uygulamalar
+erase|Her şeyi sil
+erase_sub|Bilgileriniz, istekleriniz ve ayarlar
+erase_ask|Bilgileriniz ve tüm istek geçmişi bu telefondan silinir. Geri alınamaz. Gönderdiğiniz mektuplar etkilenmez.
+erase_yes|Sil
+bad_title|Bilgileriniz açılamıyor
+bad_body|Onları koruyan anahtar yok veya bozuk. Hiçbir şey değiştirilmedi. Boş bir uygulamayla yeniden başlayabilirsiniz.
+bad_reset|Sil ve yeniden başla
+det_body|Uygulamanın hakkınızda tuttuğu her şey bu. Her mektupta yalnızca o şirkete gereken yer alır.
+det_optional|İsteğe bağlı
+det_optional_body|Yalnızca mektuba eklerseniz kullanılır. Eski kayıtların bulunmasına yardım edebilir.
+det_dob_hint|Bir mektupta siz açmadıkça asla eklenmez
+det_names_hint|Adları virgülle ayırın
+det_old_address|Önceki adres %1$d
+det_add_address|Önceki adres ekle
+pr_1|Bu telefona kilitli
+pr_1b|Bilgileriniz, telefonun güvenli donanımındaki bir anahtarla şifrelenir. Kopyalanan dosyalar başka yerde işe yaramaz.
+pr_2|İnternet kapalı
+pr_2b|Mektuplar kendi e-posta uygulamanızdan gider. Web sayfaları kendi tarayıcınızda açılır.
+pr_3|Önce siz görürsünüz
+pr_3b|Her mektup, şirketin tam olarak hangi bilgileri alacağını gösterir.
+pr_4|Gizli yazma ve kopyalama
+pr_4b|Klavyeden yazdıklarınızı öğrenmemesi istenir, kopyalanan bilgiler pano önizlemesinde gizlenir.
+pr_5|Hesap, reklam veya izleme yok
+pr_5b|Bu uygulamayı kullandığınızı kimse bilmez, biz de dahil.
+about_dev|Geliştiren: Jonathan Jackson
+about_body|Torus Apps’in parçası: baştan gizlilik için tasarlanmış ücretsiz uygulamalar.
+about_legal|Bilmenizde yarar var
+about_legal_body|Mektuplar, Birleşik Krallık ve AB veri koruma yasalarındaki haklarınızı kullanır. Hukuki tavsiye değildir. Şirketler bazen reddedebilir, örneğin yasa bir kaydı tutmalarını gerektiriyorsa; ama isterseniz bilgilerinizi pazarlamada kullanmayı bırakmak zorundadırlar.
+about_lic|Lisanslar
+about_lic_body|GPL-3.0 lisanslı özgür yazılım. Bazı şirket bilgileri Datenanfragen.de veritabanından gelir (kamu malı, CC0). Manrope yazı tipi: SIL Open Font License 1.1. AndroidX, Jetpack Compose ve Kotlin: Apache License 2.0.
+next_refused|%1$s reddetti
+next_still|%1$s hâlâ yanıt vermedi
+next_chase_body|Son gün %1$s idi. Kısa bir hatırlatma göndermeye hazır.
+next_push_body|Bilgilerinizi pazarlamada kullanmayı yine de bırakmaları gerekir. Sıradaki mektup hazır.
+next_complain_body|Resmî şikâyet zamanı. Mektup göndermeye hazır.
+next_regulator_body|Üzerinize düşeni yaptınız. Artık denetim kurumuna gidebilirsiniz.
+next_replied|Yanıt verdiler
+next_again|Yeniden kontrol zamanı
+next_again_body|%1$d ay oldu. Şirketler sizi yeniden ekleyebilir, tekrar sormaya değer.
+next_again_go|Yeni tur başlat
+g_added|Sizin ekledikleriniz
+k_custom|Siz eklediniz
+what_custom|Kendi eklediğiniz bir şirket.
+why_added|Bu şirketi siz eklediniz.
+why_named|%1$s, bu şirketin bilgilerinizle bağlantılı olduğunu söyledi.
+add_section|Bildiğiniz başka var mı?
+add_title|Şirket ekle
+add_sub|Bilgilerinizin olduğunu düşündüğünüz herhangi bir şirket
+add_body|Şirketin sitesinde gizlilik veya veri koruma iletişim bilgisini arayın. Genelde sayfanın en altındadır.
+add_body_by|%1$s bu şirketin adını verdi. Sitesinde gizlilik iletişim bilgisini arayın, genelde sayfanın en altındadır.
+add_name|Şirketin adı
+add_email|Gizlilik e-posta adresi
+add_email_hint|Genelde privacy@ veya dpo@ ile başlar
+add_form|Web formu adresi
+add_form_hint|Yalnızca e-posta adresi yoksa
+add_form_bad|Bu web adresini kontrol edin
+add_one|Bir e-posta adresi veya web formu ekleyin
+add_go|Listeme ekle
+add_remove|Bu şirketi kaldır
+req_reply|Yanıt aldım
+req_undo_sub|Yeniden başlamanız için listeden çıkarır
+undo_q|%1$s için istek listenizden çıkarılacak.
+past_title|Önceki turlar
+st_stopped|Pazarlama durdu, bazı kayıtlar tutuldu. %1$s
+st_closed|Siz kapattınız: %1$s
+st_refused|Reddettiler. İtiraz edebilirsiniz
+st_regulator|Denetim kurumunda
+more_title|Daha fazla
+tl_title|Neler oldu
+tl_letter|Mektubu göster
+tl_reply|Yanıtı göster
+tl_hide|Gizle
+tl_form|Şirketin web formuyla gönderildi.
+tl_regulator|Denetim kurumunun sitesinden gönderildi.
+tl_no_copy|Uygulamada kopyası tutulmadı.
+tr_asked|İstek
+tr_chased|Hatırlatma
+tr_complained|Şikâyet
+tr_regulator|Kurum
+tr_said|Adım %1$d / %2$d: %3$s
+ex_wait|Yanıt için bir ayları var. Yanıt gelmezse uygulamada hazır bir hatırlatma var.
+ex_wait_chased|Hatırlatma yapıldı. Yine yanıt vermezlerse resmî şikâyette bulunabilirsiniz.
+ex_wait_chased_eu|Hatırlatma yapıldı. Yine yanıt vermezlerse denetim kurumuna gidebilirsiniz.
+ex_wait_complained|Şikâyetinizi aldıklarını 30 gün içinde doğrulamaları, sonra gecikmeden ele almaları gerekir.
+ex_chase|Süreleri doldu. Hatırlatma gönderin ve 14 gün verin.
+ex_push|Yasaya göre bazı kayıtları tutabilirler ama pazarlama için değil. Sıradaki mektubunuz bunu söylüyor.
+ex_complain|Hatırlatma işe yaramadı. Yasaya göre artık resmî bir şikâyeti ele almak zorundalar.
+ex_regulator|Onlara her şansı verdiniz. Artık denetim kurumu devreye girebilir.
+ex_with|Şikâyetiniz denetim kurumunda. Onlardan veya şirketten haber alınca buraya dönün.
+seen_check|%1$s sitesinde kendinizi arayın
+seen_check_sub|Hâlâ listede misiniz, bakın
+seen_q|Hâlâ listede misiniz?
+seen_q_body|Artık %1$s sitesinde yoksanız uygulama bunu silindi olarak işaretleyebilir.
+seen_yes|Artık yokum
+seen_no|Hâlâ orada
+close_it|Bu isteği kapat
+close_it_sub|Burada bırakmak isterseniz
+close_q|%1$s için artık hatırlatma almayacaksınız. Daha sonra yeniden açabilirsiniz.
+close_yes|Kapat
+reopen|Yeniden aç
+reopen_sub|Bilgileriniz geri gelirse veya şirket yanıldıysa
+a_sent|İsteğinizi gönderdiniz
+a_chased|Hatırlatma gönderdiniz
+a_complained|Resmî şikâyette bulundunuz
+a_regulator|Denetim kurumuna şikâyet ettiniz
+a_id|Kimlik istemelerini sorguladınız
+a_form|Form gerekmediğini söylediniz
+a_info|Ek bilgi gönderdiniz
+a_pushed|Ret kararına itiraz ettiniz
+a_reply|Yanıt verdiler
+a_more_time|Daha çok süre gerektiğini söylediler
+a_removed|Bilgilerinizin silindiğini doğruladılar
+a_seen_gone|Baktınız, artık listede değilsiniz
+a_nothing|Kayıt olmadığını doğruladılar
+a_refused|Reddettiler
+a_stopped|Pazarlamayı durdurdular ama bazı kayıtları tuttular
+a_closed|İsteği kapattınız
+a_reopened|Yeniden açtınız
+rp_title|Bir şirketin yanıtı
+rp_none|Henüz istek göndermediniz, bu yüzden yanıtın eşleşeceği bir şey yok.
+rp_what|Ne dediler?
+rp_body|Şirketin e-postasını kopyalayıp buraya yapıştırın. Uygulama onu bu telefonda okur ve ne yapmanız gerektiğini önerir.
+rp_paste|Yanıtı yapıştır
+rp_hand|Kendim seçeyim
+rp_empty|Henüz yapıştıracak bir şey yok. Önce şirketin e-postasını kopyalayın.
+rp_share|Ya da doğrudan e-posta uygulamanızdan
+rp_share_1|E-postanın metnini seçin
+rp_share_1b|Sonra açılan menüden %1$s veya Paylaş’ı seçin.
+rp_share_2|Yalnızca bu telefonda okunur
+rp_share_2b|Hiçbir yere bir şey gönderilmez, siz kaydetmedikçe hiçbir şey tutulmaz.
+rp_theirs|Yanıtları
+rp_all|Tümünü göster
+rp_who|Hangi şirketten geldi?
+rp_looks|Buna benziyor
+rp_choose|Ne dediler?
+rp_check|Bu bir öneri. Lütfen yazdıklarıyla karşılaştırın.
+rp_wrong|Bu doğru değil
+rp_unsure|Uygulama bunun ne anlama geldiğini çözemedi. En yakınını seçin.
+rp_save|Kaydet
+rp_save_next|Kaydet ve yanıtımı gör
+q_removed|Bilgilerimi sildiler
+q_stopped|Pazarlamayı durdurdular ama bazı kayıtları tuttular
+q_nothing|Benimle ilgili kayıtları yok
+q_id|Kim olduğuma dair kanıt istiyorlar
+q_link|Onay için bağlantı gönderdiler
+q_form|Form kullanmamı istiyorlar
+q_info|Daha fazla bilgi istiyorlar
+q_refused|Reddettiler
+q_more_time|Daha çok süre istiyorlar
+q_received|Yalnızca aldıklarını söylediler
+h_removed|Güzel sonuç. İstek tamamlandı olarak işaretlenecek.
+h_stopped|Bazı kayıtları yasal olarak tutması gereken kredi kuruluşlarında yaygındır.
+h_nothing|İstek tamamlandı olarak işaretlenecek.
+h_id|Yalnızca kim olduğunuzdan gerçekten şüphe ederlerse isteyebilirler. Sıradaki mektup bunu söylüyor.
+h_link|E-postalarına dönüp bağlantıya dokunun, ama yalnızca onlardan geldiğine eminseniz.
+h_form|Yasa form kullanmanızı şart koşmaz. Sıradaki mektup bunu söylüyor.
+h_info|Sonraki ekranda tam olarak neyi paylaşacağınızı seçersiniz.
+h_refused|İtiraz edebilirsiniz. Sıradaki mektup hazır olacak.
+h_more_time|Nedenini söylerlerse iki aya kadar ek süre alabilirler. Son gün değişecek.
+h_received|Bu henüz bir yanıt değil, son gün aynı kalır.
+src_title|Bilgilerinizi nereden aldılar
+src_none|Başka bir şirketin adını verdilerse buraya ekleyin, uygulama ona da yazmanıza yardım eder.
+src_body|Yanıtta bunlar geçiyor. Kaynağı durdurmak bilgilerinizin geri gelmesini önler.
+src_add|Listeme ekle
+src_added|Listenizde
+src_asked|Onlara zaten yazdınız
+src_register|Seçmen kütüğü
+src_register_go|Satılmasını durdur
+src_register_done|Açık olandan zaten çıktınız
+src_other|Başka biri
+src_other_sub|Adını verdikleri bir şirket ekleyin
+go_chase|Hatırlatma gönder
+go_push|Redde itiraz et
+go_complain|Resmî şikâyette bulun
+go_regulator|Denetim kurumuna git
+f_chase|Hatırlatma gönder
+f_id|Kimlik istiyorlar
+f_form|Form istiyorlar
+f_info|Ek bilgi gönder
+f_refused|Redde itiraz et
+f_complaint|Resmî şikâyet
+f_regulator|Denetim kurumuna git
+y_chase|%1$s için kısa ve net bir hatırlatma. 14 gün daha verir ve ilk mektubunuzu içerir.
+y_id|%1$s, kimliği yalnızca kim olduğunuzdan gerçekten şüphe ederse isteyebilir. Bu mektup ellerindekini kullanmalarını veya neden yetmediğini tam olarak açıklamalarını ister.
+y_form|Form kullanmak zorunda değilsiniz. Bu mektup %1$s şirketine e-postanızın geçerli olduğunu ve sürenin başladığını söyler.
+y_info|Yalnızca %1$s şirketinin istediğini seçin. Mektup sonrasında silmelerini söyler.
+y_refused|%1$s bazı kayıtları tutmak zorunda olabilir, ama itiraz ettiğinizde bunları pazarlamada kullanamaz. İstisnası yok.
+y_complaint|Bu işi resmîleştirir. %1$s şikâyeti aldığını 30 gün içinde doğrulamalı ve gecikmeden ele almalıdır.
+y_regulator|Denetim kurumu, %1$s şirketinin isteğinizi nasıl ele aldığını inceleyebilir. Ücretsizdir, avukat gerekmez.
+id_tip|İyi bir neden verirlerse en azını gönderin
+no_address|%1$s e-posta adresi vermiyor. Mektup sizin için kopyalanır, sonra yapıştırmanız için formları açılır.
+copy_and_open|Kopyala ve formlarını aç
+info_pick|Ne gönderilecek
+info_none|Uygulamaya girdiğiniz her şey zaten onlarda var.
+info_add|Uygulamaya bilgi ekle
+the_wording|Metin
+reg_sent|Şikâyetimi gönderdim
+rg_1|Kaydınızı PDF olarak saklayın
+rg_1b|Tüm mektup ve yanıtlar, eklemeye hazır
+rg_2|Metni kopyalayın
+rg_2b|Ne olduğunu sordukları yere yapıştırın
+rg_3|Sitelerini açın
+rg_3b|Formlarını doldurup PDF’yi ekleyin
+rg_3_de|Almanya’da her eyaletin kendi kurumu var. Şirketin bulunduğu eyaleti seçin
+rg_wait|ICO yoğun, bu yüzden yanıt birkaç ay sürebilir.
+pdf_save|PDF kaydı oluştur
+pdf_save_sub|Tüm mektup ve yanıtlar tek dosyada
+pdf_saved|PDF kaydedildi.
+pdf_failed|PDF oraya kaydedilemedi. Başka bir yer deneyin.
+pdf_title|Veri koruma isteğim
+pdf_sub|Oluşturma tarihi: %1$s
+pdf_firm|Kuruluş
+pdf_contact|Kullanılan iletişim
+pdf_me|Adım
+pdf_ref|Referansım
+pdf_sent|İlk istek
+pdf_shared|Verdiğim bilgiler
+pdf_now|Son durum
+pdf_now_open|Henüz sonuçlanmadı
+pdf_letters|Mektuplar ve yanıtlar
+pdf_letters_sub|Mektuplar uygulamada yazıldığı gibi, yanıtlar yapıştırıldığı gibi gösterilir.
+pdf_page|Sayfa %1$d / %2$d
+set_remind|Hatırlatmalar
+set_remind_q|Yapmam gereken bir şey olunca haber ver
+set_round_q|Şirketlere yeniden sor
+set_round_sub|Yalnızca bilgileriniz gerçekten bulunan şirketler.
+round_never|Asla
+round_months|%1$d ayda bir
+rem_off|Kapalı
+rem_discreet|Gizli
+rem_full|Ayrıntılı
+rem_off_sub|Uygulamayı açınca yapılacakları görürsünüz.
+rem_discreet_sub|Konusunu asla söylemeyen sade bir hatırlatma.
+rem_full_sub|Telefon kilidi açıkken şirketin adını gösterir.
+rem_title|Yanıt gecikince hatırlatılsın mı?
+rem_on|Hatırlatmalar açık
+rem_body|Konusunu söylemez. Bunu Ayarlar’dan değiştirebilirsiniz.
+rem_go|Hatırlatmaları aç
+rem_blocked|Bu uygulamanın bildirimleri telefon ayarlarında engellenmiş.
+rem_unblock|Bildirimlere izin ver
+rem_channel|Hatırlatmalar
+rem_quiet|Kısa bir hatırlatma
+rem_quiet_text|Bakmanız için bir şey hazır.
+rem_ready|Sıradaki adımınız hazır.
+p_sent|İsteğimi gönderdim
+p_chased|Hatırlatma gönderdim
+p_complained|Resmî şikâyette bulundum
+p_regulator|Denetim kurumuna şikâyet ettim
+p_id|Kimlik istemelerini sorguladım
+p_form|Form gerekmediğini söyledim
+p_info|İstedikleri ek bilgiyi gönderdim
+p_pushed|Ret kararına itiraz ettim
+p_removed|Bilgilerimin silindiğini doğruladılar
+p_seen_gone|Baktım, artık listede değilim
+p_closed|İsteği kapattım
+p_reopened|Yeniden açtım
+pdf_copy|Burada ilk isteğimin bir kopyası yer alıyordu.
+next_read|%1$s yanıt verdi
+next_read_body|Ne dediklerini okuyun, sonra ne yapılacağını seçin.
+next_read_go|Oku
+welcome_restore|Yedeğim var
+sending|Gönderiliyor…
+send_now|Şimdi gönder
+send_open_instead|E-posta uygulamamda aç
+all_title|Kontrol et ve gönder
+all_body|Mektubunu okumak ve içeriğini seçmek için bir şirkete dokunun. Yazmak istemediklerinizin işaretini kaldırın.
+all_done|Tamamlandı
+all_part|Bazıları gitmedi
+all_retry|Onları yeniden dene
+all_wait|Bitene kadar uygulamayı açık tutun.
+all_sending|Gönderiliyor: %1$d / %2$d…
+all_sent|Gönderildi
+all_failed|Gönderilmedi
+me_offline|İnternet bağlantısı yok. Hiçbir şey değişmedi.
+me_dropped|Bağlantı bitmeden koptu. Yeniden denemeden önce, gitmiş olabilir diye Gönderilenler klasörüne bakın.
+me_off|İnternet anahtarı kapalı, bu yüzden uygulama bağlanamıyor.
+me_sign_in|E-posta sağlayıcınız adresi veya uygulama şifresini kabul etmedi. İkisini de kontrol edin ya da yeni bir uygulama şifresi oluşturun.
+me_refused|E-posta sağlayıcınız bunu almadı. Günlük e-posta sınırı olabilir, daha sonra deneyin.
+me_not_safe|Uygulama güvenli bağlantı kuramadı ve durdu. Başka bir ağda deneyin.
+me_other|E-posta sağlayıcınızda bir sorun oldu. Birkaç dakika sonra yeniden deneyin.
+net_title|İnternet ve posta kutusu
+net_switch|İnternet anahtarı
+net_off|Kapalı. Uygulama tamamen çevrimdışı.
+net_on|Açık. Yalnızca posta kutunuz için.
+net_on_empty|Açık ama henüz bağlı bir şey yok. Aşağıdan e-posta sağlayıcınızı seçin.
+net_q|Çevrimdışı mı kalınsın, posta kutusu mu bağlansın?
+net_a|Çevrimdışı kal
+net_a_sub|Mektuplar kendi e-posta uygulamanızda açılır, siz gönderirsiniz. Uygulama böyle başlar.
+net_b|Posta kutunuzu bağlayın
+net_b_sub|Uygulama tüm mektupları tek seferde gönderir ve yanıtları sizin için bulur.
+net_safe|Bağlamak güvenli mi?
+net_safe_body|Evet. Güvenli bir bağlantıyla doğrudan telefonunuzdan e-posta sağlayıcınıza gider. Hiçbir şey bizden geçmez.
+net_why|Başta kapalıdır, çünkü Torus uygulamaları baştan gizlilik için tasarlanır. İnternete bağlanmak her zaman sizin kararınız olmalı.
+net_stay|Çevrimdışı kal
+net_connect|Posta kutumu bağla
+net_change|Bunu istediğiniz zaman Ayarlar’dan değiştirebilirsiniz.
+net_pick|E-postanız hangi sağlayıcıda?
+net_other|Başka bir sağlayıcı
+net_yours|Sizinki bu gibi görünüyor
+net_ms|Outlook, Hotmail veya Live mı?
+net_ms_body|Microsoft artık uygulamaların böyle bağlanmasına izin vermiyor. Çevrimdışı kalın ve Outlook uygulamanızdan gönderin. Diğer her şey aynı çalışır.
+net_box|Posta kutunuz
+net_checked|Son kontrol: %1$s
+net_checking|Yanıtlar aranıyor…
+net_never|Henüz bakılmadı
+net_check|Yanıtlara bak
+net_does|Uygulama bununla ne yapar
+net_d1|Mektuplarınızı gönderir
+net_d1b|Yalnızca siz okuyup gönder’e bastıktan sonra.
+net_d2|Yanıtları arar
+net_d2b|Yalnızca yazdığınız şirketlerden. Uygulamayı açınca en fazla saatte bir ve siz isteyince.
+net_d3|Posta kutunuzu asla değiştirmez
+net_d3b|Hiçbir şeyi silmez, taşımaz veya okundu yapmaz.
+net_d4|Uygulama şifresi neyi açar
+net_d4b|Posta kutunuzun tamamını açar, bu yüzden bu telefonda şifreli tutulur. Sağlayıcınızdan istediğiniz zaman iptal edebilirsiniz.
+net_forget|Posta kutumun bağlantısını kes
+net_forget_sub|Uygulama şifresini bu telefondan kaldırır
+net_forget_ask|Uygulama şifresi bu telefondan kaldırılır ve internet anahtarı kapanır. Ardından şifreyi orada da iptal edebilmeniz için %1$s açılır.
+net_forget_ask_other|Uygulama şifresi bu telefondan kaldırılır ve internet anahtarı kapanır. Sağlayıcınızda da iptal edin.
+net_forget_yes|Bağlantıyı kes
+con_what|Uygulama şifresi nedir?
+con_what_body|E-posta sağlayıcınızın tek bir uygulama için oluşturduğu ayrı bir şifredir. Ana şifreniz gizli kalır, bunu istediğiniz zaman iptal edebilirsiniz.
+con_make|1. adım: uygulama şifresi oluşturun
+con_open|%1$s sayfasını aç
+con_paste|2. adım: buraya ekleyin
+con_address|E-posta adresi
+con_password|Uygulama şifresi
+con_password_hint|Boşluklar önemli değil
+con_paste_go|Yapıştır
+con_imap|Gelen posta sunucusu (IMAP)
+con_imap_hint|Örneğin imap.example.com
+con_smtp|Giden posta sunucusu (SMTP)
+con_smtp_hint|Örneğin smtp.example.com
+con_port|Bağlantı noktası %1$d
+con_host_bad|Sunucu adını kontrol edin
+con_ms|Microsoft adresleri böyle bağlanamaz. Outlook uygulamanızı kullanın.
+con_testing|Çalışıyor mu, bakılıyor…
+con_go|Bağlan
+con_kept|Bu telefonda şifreli tutulur. Yedeklere asla eklenmez.
+note_gmail|İş ve okul hesapları ile Gelişmiş Koruma kullanan hesaplarda uygulama şifresi olmayabilir.
+note_yahoo|Bazı hesaplarda uygulama şifresi yok. Seçeneği göremiyorsanız çevrimdışı kalın ve e-posta uygulamanızdan gönderin.
+note_icloud|Ana Apple şifrenizi değiştirirseniz tüm uygulama şifreleri iptal olur. Yenisini oluşturmanız gerekir.
+note_fastmail|Basic planında uygulama şifresi yok.
+fd_spam|Spam klasöründe bulundu, %1$s
+fd_from|Gönderen: %1$s, %2$s
+fd_other|Uygulama bu adresi %1$s için tanımıyor. Bağlantılara dikkat edin.
+fd_in_spam|Bu, spam klasörünüzdeydi.
+fd_files|Eki var. Görmek için e-postayı kendi uygulamanızda açın.
+fd_not|Bu, isteğime verilen bir yanıt değil
+form_how|Nasıl doldurulur
+form_message|Onlara mesaj
+form_message_sub|Formda bunun için alan varsa
+id_tip_b|Gerekmeyen bilgileri nasıl kapatacağınızı görün.
+id_title|Kimliği güvenle gönderme
+id_body|Şirket, kimliği yalnızca kim olduğunuzdan gerçekten şüphe ederse isteyebilir. Gönderirseniz mümkün olan en azını gösterin.
+id_first|Başka neyi kabul ettiklerini sorun
+id_first_b|Birçok şirket için e-posta adresiniz veya eski bir adres yeterlidir. Önce bunu deneyin.
+id_cover|Neler kapatılmalı
+id_c1|Bunları kapatın
+id_c1b|Fotoğrafınız, imzanız ve her türlü pasaport, ehliyet veya hesap numarası.
+id_c2|Bunları açık bırakın
+id_c2b|Adınız ile eşleştirecekleri adres veya tarih. Başka bir şey değil.
+id_how|Torus Gallery ile nasıl kapatılır
+id_blur|Düz siyah kullanın; bulanıklık veya saydam kalem değil. Bulanık bilgiler bazen çözülebilir.
+id_open|Torus Gallery’yi aç
+id_get|Torus Gallery’yi edin
+lk_prompt|Delist Me kilidini aç
+lk_prompt_sub|Parmak izinizi veya telefon PIN’inizi kullanın
+lk_use_password|Şifre kullan
+lk_title|%1$s kilitli
+lk_open|Kilidi aç
+lk_password|Şifre
+lk_show|Şifreyi göster
+lk_hide|Şifreyi gizle
+lk_finger|Parmak izi kullan
+lk_finger_on|Parmak izi
+lk_finger_on_sub|Şifrenin yanı sıra parmak iziyle de açın
+lk_finger_gone|Bu telefondaki parmak izleri değiştiği için parmak iziyle açma kapatıldı. Şifrenizi kullanın.
+lk_finger_failed|Parmak izi açılamadı. Yeniden deneyin.
+lk_wrong|Bu şifre doğru değil.
+lk_memory|Telefonda bellek yetmedi. Başka uygulamaları kapatıp yeniden deneyin.
+lk_broken|Uygulama verilerini açamadı. Telefonu yeniden başlatıp deneyin.
+lk_too_many|Çok fazla yanlış deneme. %1$s sonra deneyin.
+lk_wait_s|%1$d saniye
+lk_wait_m|%1$d dakika
+lk_forgot|Şifrenizi mi unuttunuz?
+lk_forgot_body|Sıfırlanamaz, çünkü yalnızca siz bilirsiniz. Uygulamayı silip yeniden başlayabilir, varsa bir yedeği geri yükleyebilirsiniz.
+lk_erase|Sil ve yeniden başla
+lk_waiting|Paylaştığınız yanıtı okumak için kilidi açın.
+lk_body|Telefonunuzu başkaları da kullanıyorsa kilit ekleyin. Siz açana kadar kapalıdır.
+lk_off|Kapalı
+lk_off_sub|Verileriniz yine de şifrelidir
+lk_phone|Parmak izi veya telefon PIN’i
+lk_phone_sub|Telefonunuzla aynı kilidi kullanır
+lk_own|Kendi şifresi
+lk_own_sub|En güçlüsü. Biri telefon PIN’inizi bilse bile korur
+lk_no_screen_lock|Telefonunuzda ekran kilidi yok. Önce telefon ayarlarından bir tane ekleyin veya ayrı bir şifre kullanın.
+lk_change|Şifreyi değiştir
+lk_when|Uygulamadan çıkınca kilitle
+lk_when_sub|Uygulama tamamen kapatılınca her zaman kilitlenir.
+lk_now|Hemen
+lk_mins|%1$d dk
+lk_current|Önce mevcut şifreniz
+lk_own_body|Uygulamayı her açışınızda gerekir. İlgisiz üç dört kelime akılda kolay kalır, tahmin etmesi zordur.
+lk_new|Yeni şifre
+lk_new_hint|En az 8 karakter
+lk_again|Yeniden yazın
+lk_differ|İki şifre aynı değil
+lk_sure|Unutursam geri alınamayacağını anlıyorum
+lk_backup|Unutma ihtimaline karşı yedek de alın
+str_0|Tahmin etmesi çok kolay. Daha uzun bir şey deneyin.
+str_1|Daha güçlü olabilir. Bir kelime daha ekleyin.
+str_2|İyi
+str_3|Çok güçlü
+set_safe|Gizlilik ve güvenlik
+set_net_off|Kapalı. Tamamen çevrimdışı
+set_net_on|Açık, posta kutusu bağlı değil
+set_lock|Uygulama kilidi
+set_backup|Yedek
+set_backup_sub|Sizde kalan, şifreli bir dosya
+bk_body|Yeni bir telefon için veya bu kaybolursa diye her şeyi kilitli tek bir dosyaya kaydedin.
+bk_go|Nereye kaydedileceğini seç
+bk_saved|Yedek kaydedildi
+bk_failed|Yedek oraya kaydedilemedi. Başka bir yer deneyin.
+bk_in|İçinde ne var
+bk_in_sub|Bilgileriniz, şirketler, istekler ve yanıtlar
+bk_out|Ne yok
+bk_out_sub|Posta kutusu şifreniz, uygulama kilidi ve okunmamış yanıtlar
+bk_warn|Şifreyi iyi saklayın
+bk_warn_sub|Onsuz dosyayı kimse açamaz, biz de dahil
+bk_back|Zaten yedeğiniz var mı?
+bk_restore|Yedeği geri yükle
+bk_restore_sub|Her şeyi bir dosyadan geri getirin
+bk_restore_body|Yedek dosyanızı seçin, sonra ona verdiğiniz şifreyi yazın.
+bk_replaces|Bu, şu an uygulamada olan her şeyin yerine geçer. Saklamak istiyorsanız önce yedek alın.
+bk_choose|Dosyayı seç
+bk_replace|Değiştir ve geri yükle
+bk_got|Dosya seçildi
+bk_got_sub|Şimdi şifresini yazın
+bk_password|Yedek şifresi
+bk_wrong|Bu şifre yedeği açmıyor.
+bk_not|Bu bir Delist Me yedeği değil veya bozuk. Başka bir dosya seçin.
+bk_unread|Dosya okunamadı. Başka birini deneyin.
+oo_title|Reklam ve aramalar
+oo_home|Satış aramalarını ve mektuplarını durduran ücretsiz resmî listeler
+oo_body|Bu ücretsiz resmî listeler, şirketlere size yazmamalarını ve sizi aramamalarını söyler. İsteklerinizle birlikte kullanın.
+oo_open|Siteyi aç
+oo_more|Daha fazla oku
+oo_did|Bunu yaptım
+oo_undo|Yapılmadı olarak işaretle
+oo_done|Yapıldı: %1$s
+oo_done_until|Yapıldı: %1$s. %2$s tarihinde biter, o zaman yineleyin.
+oo_text|Ücretsiz SMS gönder
+oo_no_text|Bu telefon SMS gönderemiyor. Siteyi kullanın.
+oo_rm_mail|Formu e-postayla iste
+oo_mps|Adınıza gelen mektuplar
+oo_mps_b|Mailing Preference Service, adınıza gelen reklam mektuplarının çoğunu durdurur. Tam etkisi 3 aya kadar sürebilir.
+oo_tps|Satış aramaları
+oo_tps_b|Telephone Preference Service sabit ve cep telefonlarını kapsar. 28 güne kadar sürer. Cep telefonu için uygulamanın yazdığı SMS’i gönderin.
+oo_rm|Postacının getirdiği broşürler
+oo_rm_b|Royal Mail, imzalayıp geri göndermeniz için bir form yollar. 6 haftaya kadar sürer, 2 yıl geçerlidir ve adresinizdeki herkesi kapsar.
+oo_yc|Diğer broşürler
+oo_yc_b|“Your Choice”, üye şirketlerin dağıttığı broşürleri kapsar. Yaklaşık 12 hafta sürer, 2 yıl geçerlidir.
+oo_fps|Hayır kurumları
+oo_fps_b|Fundraising Preference Service, adını verdiğiniz kurumların iletişimini durdurur. İngiltere, Galler ve Kuzey İrlanda’da kayıtlı kurumları kapsar, 28 güne kadar sürer.
+oo_de1|Reklam mektupları
+oo_de1_b|“Ich habe die Wahl”, adınıza gelen reklam mektuplarını durdurur. Ücretsizdir, 5 yıl geçerlidir.
+oo_de2|Arama, SMS ve e-posta
+oo_de2_b|Robinsonliste, üye şirketlerin satış araması, SMS, e-posta ve mektuplarını kapsar.
+oo_at|Reklam mektupları
+oo_at_b|Robinsonliste, adınıza gelen reklam mektuplarını durdurur.
+oo_fr|Satış aramaları
+oo_fr_b|11 Ağustos 2026’dan beri Fransa’da şirketler izniniz olmadan sizi satış için arayamaz. Artık katılacak bir liste yok.
+oo_it|Aramalar ve mektuplar
+oo_it_b|Registro delle Opposizioni satış aramalarını ve mektuplarını kapsar. Ücretsizdir.
+oo_es|Arama, mektup, SMS ve e-posta
+oo_es_b|Lista Robinson ücretsizdir. Tam etkisi 2–3 ay sürer.
+oo_nl|Reklam mektupları
+oo_nl_b|Postfilter, adınıza gelen reklam mektuplarını durdurur. Süresini siz seçersiniz.
+oo_be|Satış aramaları
+oo_be_b|“Do not call me” listesi sabit ve cep telefonlarını kapsar.
+oo_se|Satış aramaları
+oo_se_b|NIX-Telefon, numaranıza gelen satış aramalarını durdurur.
+oo_texts|Spam SMS
+oo_texts_b|Spam SMS’leri 7726’ya iletin. Ücretsizdir ve operatörünüzün göndereni engellemesine yardım eder. SMS’in kendisine yanıt vermeyin.
+oo_limits|Neleri durduramazlar
+oo_limits_b|Dolandırıcılar bu listelere uymaz. Müşterisi olduğunuz şirketler, siz durmalarını söyleyene kadar size ulaşabilir.
+pr_2on|İnternet yalnızca posta kutunuz için
+pr_2onb|Bunu siz açtınız. Doğrudan e-posta sağlayıcınıza bağlanır, başka hiçbir yere bağlanmaz.
+pr_6|Uygulama kilidi
+pr_6on|Açık. Kilit açılmadan uygulama hiçbir şey göstermez.
+pr_6off|Kapalı. Parmak izi, PIN veya şifre eklemek için dokunun.
+P next_write|one=%d şirkete yazın|other=%d şirkete yazın
+P write_all|one=%d şirkete yaz|other=%d şirketin hepsine yaz
+P fin_body|one=%d istek yolda. Şirketin yanıt için bir ayı var.|other=%d istek yolda. Her şirketin yanıt için bir ayı var.
+P all_go|one=%1$d mektup gönder|other=%1$d mektup gönder
+P all_result|one=%1$d mektup gönderildi. Yanıt günü gelince uygulama haber verecek.|other=%1$d mektup gönderildi. Yanıt günleri gelince uygulama haber verecek.
+P all_forms|one=%2$s istekleri yalnızca kendi formuyla alıyor. Sırada o var.|other=%2$s istekleri yalnızca kendi formlarıyla alıyor. Sırada onlar var.
+P all_forms_go|one=Şimdi formu doldur|other=Şimdi %1$d formu doldur
+A steps_gmail
+- Aşağıdaki sayfayı açıp Google Hesabınızda oturum açın.
+- Uygulama şifreleri kullanılamıyor diyorsa önce 2 Adımlı Doğrulama’yı açın, sonra geri dönün.
+- Delist Me gibi bir ad yazıp Oluştur’a dokunun.
+- Gösterilen 16 harfi kopyalayıp aşağıya yapıştırın.
+A steps_yahoo
+- Aşağıdaki sayfayı açıp oturum açın.
+- “External connections” altında “Create app password” seçeneğine dokunun.
+- Delist Me gibi bir ad yazıp şifreyi oluşturun.
+- Gösterilen şifreyi kopyalayıp aşağıya yapıştırın.
+A steps_icloud
+- Aşağıdaki sayfayı açıp Apple Hesabınızda oturum açın.
+- “Giriş Yapma ve Güvenlik”, sonra “Uygulamaya Özel Parolalar” bölümüne gidin.
+- Yeni bir tane oluşturup Delist Me gibi bir ad yazın.
+- Gösterilen şifreyi kopyalayıp aşağıya yapıştırın.
+A steps_virgin
+- My Virgin Media uygulamasını veya sitesini açıp oturum açın.
+- “Account settings”, sonra “Account details” bölümüne gidin.
+- “Virgin Media Mail” altında “Manage”, sonra “Generate new App password” seçin.
+- Gösterilen şifreyi kopyalayıp aşağıya yapıştırın.
+A steps_aol
+- Aşağıdaki sayfayı açıp oturum açın.
+- “Account Security” içinde “Generate app password”, sonra “Get Started” seçeneğine dokunun.
+- Delist Me gibi bir ad yazıp şifreyi oluşturun.
+- Gösterilen şifreyi kopyalayıp aşağıya yapıştırın.
+A steps_fastmail
+- Aşağıdaki sayfayı açıp oturum açın.
+- “Settings”, sonra “Privacy & Security” bölümüne gidin.
+- E-posta için (IMAP ve SMTP) yeni bir uygulama şifresi oluşturun.
+- Gösterilen şifreyi kopyalayıp aşağıya yapıştırın.
+A steps_other
+- E-posta sağlayıcınızın sitesinde oturum açın.
+- Güvenlik ayarlarında bir uygulama şifresi oluşturun. Bazı sağlayıcılar normal e-posta şifrenizi kullanır.
+- İki sunucu adını bulmak için yardım sayfalarında “IMAP ayarları” diye arayın.
+- Hepsini aşağıya ekleyin.
+A steps_id
+- Belgenin fotoğrafını çekip Torus Gallery’de açın.
+- “Edit”, sonra “Draw” seçeneğine dokunun.
+- Siyahı ve “Thick” kalemi seçin.
+- Hiçbir şey görünmeyene kadar her bilginin üzerini çizin.
+- Aslı kalsın diye “Save as a copy” seçeneğine dokunun.
+- Kopyayı gönderin, aslını asla göndermeyin.
+A form_any
+- Aşağıdaki düğmeyle formlarını açın.
+- Her bilgiyi kopyalamak için buraya dönün, sonra yapıştırın.
+- İsteğe bağlı alanları boş bırakın.
+- Formu gönderin, sonra burada gönderdiğinizi işaretleyin.
+A form_192
+- Aşağıdaki düğmeyle formlarını açın.
+- Adınızı, posta kodunuzu ve e-postanızı yapıştırın. Telefon isteğe bağlı, boş bırakın.
+- Basit toplama işlemini yanıtlayıp formu gönderin.
+- Gönderdikleri e-postayı açıp bağlantıya dokunun. O zamana kadar hiçbir şey silinmez.
+- Başka yerde yaşadıysanız her eski adres için formu yeniden doldurun.
+A form_liveramp
+- Aşağıdaki düğmeyle formlarını açın.
+- Önce “Objection Request” seçin. Böylece bilgilerinizi artık kullanamazlar.
+- Sonra ikinci bir form gönderip “Erasure Request” seçin; ellerindekini siler.
+- Yalnızca formun istediği bilgileri yapıştırın.
+A form_epsilon
+- Aşağıdaki düğmeyle formlarını açın.
+- Önce yaşadığınız ülkeyi seçin.
+- Bilgilerinizi silme seçeneğini seçin.
+- Yalnızca formun istediği bilgileri yapıştırın.

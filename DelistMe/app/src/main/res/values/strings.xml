@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared -->
+    <string name="locale_tag">en-GB</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="done">Done</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="remove">Remove</string>
+    <string name="skip">Skip this one</string>
+    <string name="needed">Needed</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_firms">Firms</string>
+    <string name="tab_requests">Requests</string>
+    <string name="tab_settings">Settings</string>
+    <string name="d_name">Name</string>
+    <string name="d_past_names">Previous names</string>
+    <string name="d_address">Address</string>
+    <string name="d_past_addresses">Previous addresses</string>
+    <string name="d_email">Email</string>
+    <string name="d_phone">Phone</string>
+    <string name="d_work_email">Work email</string>
+    <string name="d_dob">Date of birth</string>
+    <string name="no_browser">There\'s no web browser on this phone that can open the page.</string>
+    <string name="no_mail">There\'s no email app set up on this phone. You can copy the letter instead.</string>
+    <string name="copied_letter">Letter copied.</string>
+
+    <!-- Opening and set-up -->
+    <string name="tagline">Take your name back.</string>
+    <string name="opening_footer">TORUS APPS  ·  PRIVACY BY DESIGN</string>
+    <string name="opening_you">You</string>
+    <string name="opening_description">%1$s. Take your name back.</string>
+    <string name="welcome_title">Take your name off the list</string>
+    <string name="welcome_body">Companies collect and sell your name, address and phone number. The law says you can make them stop. This app does the hard part.</string>
+    <string name="welcome_1">Find who has you</string>
+    <string name="welcome_1b">Check the sites that list people, and see which firms are likely to hold your details.</string>
+    <string name="welcome_2">Send the right letter</string>
+    <string name="welcome_2b">Each request is written for you. You see every word before it goes.</string>
+    <string name="welcome_3">Keep it private</string>
+    <string name="welcome_3b">Your details are encrypted on this phone. No account, no adverts, no tracking.</string>
+    <string name="welcome_start">Get started</string>
+    <string name="step_of">Step %1$d of %2$d</string>
+    <string name="you_title">Your details</string>
+    <string name="you_body">These go in the letters so firms can find your records. They stay encrypted on this phone until you send a letter.</string>
+    <string name="f_first">First name</string>
+    <string name="f_last">Last name</string>
+    <string name="f_address">House and street</string>
+    <string name="f_town">Town or city</string>
+    <string name="f_postcode">Postcode</string>
+    <string name="f_email">Email</string>
+    <string name="f_email_hint">Firms will reply to this address</string>
+    <string name="f_email_bad">Check this email address</string>
+    <string name="f_work_email">Work email</string>
+    <string name="narrow_title">Narrow it down</string>
+    <string name="narrow_body">This keeps your list short, so your details only go to firms with a good reason to hold them.</string>
+    <string name="narrow_countries">Where have you lived?</string>
+    <string name="narrow_work">Your work</string>
+    <string name="narrow_work_q">Are your work details online?</string>
+    <string name="narrow_work_why">For example on LinkedIn or a company website. Some firms collect and sell these.</string>
+
+    <!-- Home -->
+    <string name="hello">Hello, %1$s</string>
+    <string name="ring_title">Your requests</string>
+    <string name="ring_of">of %1$d sent</string>
+    <string name="ring_closed">finished</string>
+    <string name="ring_waiting">waiting</string>
+    <string name="ring_late">need you</string>
+    <string name="ring_said">%1$d of %2$d requests sent. %3$d finished, %4$d waiting, %5$d need you.</string>
+    <string name="next_label">Do this next</string>
+    <string name="next_register">Leave the open register</string>
+    <string name="next_register_body">People-search sites buy your address from it. Opting out cuts off the supply.</string>
+    <string name="next_register_go">Show me how</string>
+    <string name="next_lookup">Check %1$s</string>
+    <string name="next_lookup_body">See if you\'re listed before giving them anything.</string>
+    <string name="next_lookup_go">Check now</string>
+    <plurals name="next_write">
+        <item quantity="one">Write to %d firm</item>
+        <item quantity="other">Write to %d firms</item>
+    </plurals>
+    <string name="next_write_body">Each letter is ready. Check it, then send it from your own email app.</string>
+    <string name="next_write_go">Start sending</string>
+    <string name="next_late">%1$s is late</string>
+    <string name="next_wait">You\'re up to date</string>
+    <string name="next_wait_body">The next reply is due by %1$s.</string>
+    <string name="next_wait_none">There\'s nothing left to do right now.</string>
+    <string name="next_wait_go">See your requests</string>
+    <string name="wins">Biggest wins first</string>
+    <string name="win_register">Open register</string>
+    <string name="win_register_sub">Stop your address being sold</string>
+    <string name="win_register_done">Opted out %1$s</string>
+    <string name="win_check">Check if you\'re listed</string>
+    <string name="win_listed">You\'re listed. Send a removal request</string>
+    <string name="win_not_listed">You\'re not listed</string>
+    <string name="win_sent">Request sent %1$s</string>
+    <string name="home_private">Your details are encrypted and stay on this phone until you send them.</string>
+
+    <!-- Open register -->
+    <string name="reg_title">Open register</string>
+    <string name="reg_what">There are two electoral registers. The full one is for elections and credit checks. The open one can be bought by anyone, including people-search sites.</string>
+    <string name="reg_vote">You can still vote</string>
+    <string name="reg_how">Two ways to opt out</string>
+    <string name="reg_1">Online</string>
+    <string name="reg_1b">Use the GOV.UK service. It works even if you\'re already registered.</string>
+    <string name="reg_1go">Open GOV.UK</string>
+    <string name="reg_2">Write to your council</string>
+    <string name="reg_2b">Copy the ready-made letter, then find your local office on GOV.UK.</string>
+    <string name="reg_copy">Copy letter</string>
+    <string name="reg_find">Find office</string>
+    <string name="reg_note">This stops future copies being sold. Sites that already bought an older copy still need a removal request. In Northern Ireland it\'s called the edited register.</string>
+    <string name="reg_done">I\'ve opted out</string>
+    <string name="reg_undo">Mark as not done</string>
+
+    <!-- Firms -->
+    <string name="firms_body">Only firms with a reason to hold your details are suggested.</string>
+    <plurals name="write_all">
+        <item quantity="one">Write to %d firm</item>
+        <item quantity="other">Write to all %d firms</item>
+    </plurals>
+    <string name="g_confirmed">Confirmed</string>
+    <string name="g_check">Check these yourself</string>
+    <string name="g_check_one">Check first</string>
+    <string name="g_likely">Likely</string>
+    <string name="g_unlikely">Unlikely</string>
+    <string name="g_clear">Not listed</string>
+    <string name="k_public">Lists people</string>
+    <string name="k_marketing">Marketing data</string>
+    <string name="k_work">Work contacts</string>
+    <string name="unlikely_warn">These firms probably don\'t know you. Writing to them would give them your details, so they\'re left out unless you choose one.</string>
+    <string name="unlikely_show">Show them anyway</string>
+    <string name="unlikely_hide">Hide them</string>
+    <string name="st_waiting">Reply due by %1$s</string>
+    <string name="st_late">Late. Was due by %1$s</string>
+    <string name="st_removed">Removed, confirmed %1$s</string>
+    <string name="st_nothing">Holds nothing on you, confirmed %1$s</string>
+    <string name="sent_on">Sent %1$s. Reference %2$s</string>
+    <string name="firm_go">Write my request</string>
+    <string name="firm_go_form">Help me fill in their form</string>
+    <string name="look_title">Are you listed?</string>
+    <string name="look_body">Search for your name and town on %1$s. The page opens in your browser and nothing is filled in for you.</string>
+    <string name="look_go">Open %1$s</string>
+    <string name="look_q">Did you find yourself?</string>
+    <string name="look_yes">Yes, I\'m listed</string>
+    <string name="look_no">No, I\'m not there</string>
+    <string name="why_title">Why it\'s here</string>
+    <string name="why_confirmed">You found yourself on this site, so there\'s no guesswork.</string>
+    <string name="why_check">Anyone can search this site, so check it first. If you\'re not on it, you don\'t need to write.</string>
+    <string name="why_clear">You checked and weren\'t listed. It\'s worth looking again in a few months.</string>
+    <string name="why_likely">This firm deals in details about people where you\'ve lived. Only they can say for certain, so the letter asks.</string>
+    <string name="why_work">You said your work details are online. This firm collects them to sell to sales teams.</string>
+    <string name="why_unlikely">Nothing you\'ve told the app suggests this firm knows you.</string>
+    <string name="why_unlikely_work">You said your work details aren\'t online, so this firm probably has nothing on you.</string>
+    <string name="contact_title">How to reach them</string>
+    <string name="contact_email">Requests go to this address</string>
+    <string name="contact_form">Their own web form</string>
+    <string name="contact_form_sub">This is how they ask for requests to be sent</string>
+    <string name="chk_page">Checked on their own page, %1$s</string>
+    <string name="chk_search">Confirmed by published sources, %1$s</string>
+    <string name="chk_dir">From a shared directory, not yet checked by us</string>
+    <string name="chk_open">Open the source</string>
+    <string name="what_192">A people-search site that shows names, addresses and phone numbers to anyone.</string>
+    <string name="what_ukphonebook">A phone and address directory that anyone can search.</string>
+    <string name="what_experian">Known for credit scores. It also sells marketing data about UK homes.</string>
+    <string name="what_transunion">A credit agency that also builds marketing products using the open register.</string>
+    <string name="what_equifax">A credit agency that also handles marketing data.</string>
+    <string name="what_caci">Builds profiles of UK homes, such as Acorn, that brands use to decide who to target.</string>
+    <string name="what_acxiom">A global marketing data firm. It builds profiles that advertisers use.</string>
+    <string name="what_sagacity">Cleans and supplies customer data for other companies.</string>
+    <string name="what_epsilon">Runs marketing databases and online adverts for large brands.</string>
+    <string name="what_liveramp">Links data about you from different places so adverts can be aimed at you.</string>
+    <string name="what_gbg">Checks identities for other companies.</string>
+    <string name="what_directory">A public directory of names, addresses and phone numbers.</string>
+    <string name="what_work">Collects work emails, job titles and phone numbers, then sells them to sales teams.</string>
+    <string name="what_marketing">Supplies names and addresses for marketing.</string>
+
+    <!-- Sending -->
+    <string name="send_n">Request %1$d of %2$d</string>
+    <string name="they_get">They\'ll get</string>
+    <string name="they_get_note">Tap to add or remove a detail. They\'ll also see the email address you send from.</string>
+    <string name="the_letter">The letter</string>
+    <string name="show_english">Show in English</string>
+    <string name="show_theirs">Show what\'s sent</string>
+    <string name="their_language">Written in the firm\'s own language, so it\'s easier for them to deal with.</string>
+    <string name="copy_letter">Copy the letter</string>
+    <string name="send_open">Open in my email app</string>
+    <string name="ask_sent">Did you send it?</string>
+    <string name="ask_yes">Yes, it\'s sent</string>
+    <string name="ask_no">Not yet</string>
+    <string name="ask_form">Did you send the form?</string>
+    <string name="form_only">Takes requests through a web form</string>
+    <string name="form_body">%1$s has its own form. Copy each detail below, then paste it in.</string>
+    <string name="form_details">Your details, ready to paste</string>
+    <string name="form_open">Open their form</string>
+    <string name="form_confirm">%1$s will email you a link. Nothing is removed until you tap it, so check your inbox and spam folder.</string>
+    <string name="fin_title">All sent</string>
+    <plurals name="fin_body">
+        <item quantity="one">%d request is on its way. The firm has one month to reply.</item>
+        <item quantity="other">%d requests are on their way. Each firm has one month to reply.</item>
+    </plurals>
+    <string name="fin_none">Nothing sent yet</string>
+    <string name="fin_none_body">The ones you skipped are still on your list.</string>
+    <string name="fin_go">See my requests</string>
+    <string name="fin_home">Back to Home</string>
+
+    <!-- Requests -->
+    <string name="req_body">Firms have one month to reply. Tell the app when you hear back.</string>
+    <string name="req_none">No requests yet</string>
+    <string name="req_none_body">Once you send a letter, its deadline shows here.</string>
+    <string name="req_none_go">Go to my next step</string>
+    <string name="req_undo">I didn\'t send this</string>
+
+    <!-- Settings -->
+    <string name="set_you">You</string>
+    <string name="set_details">My details</string>
+    <string name="set_details_sub">Everything the app knows about you</string>
+    <string name="set_protect">How your details are protected</string>
+    <string name="set_protect_sub">In plain English</string>
+    <string name="set_look">Look</string>
+    <string name="theme_system">Follow phone</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="set_lang">Language</string>
+    <string name="set_lang_note">Letters and PDF records are still written in each firm\'s own language, whatever you choose here.</string>
+    <string name="pane_empty">Choose something to see it here</string>
+    <string name="set_opening">Opening animation</string>
+    <string name="set_more">More</string>
+    <string name="set_about">About %1$s</string>
+    <string name="version">Version %1$s</string>
+    <string name="set_apps">More apps</string>
+    <string name="erase">Delete everything</string>
+    <string name="erase_sub">Your details, requests and settings</string>
+    <string name="erase_ask">This deletes your details and all request history from this phone. It can\'t be undone. Letters you\'ve already sent aren\'t affected.</string>
+    <string name="erase_yes">Delete</string>
+    <string name="bad_title">Your details can\'t be opened</string>
+    <string name="bad_body">The key that protects them is missing or damaged. Nothing has been changed. You can start again with a clean app.</string>
+    <string name="bad_reset">Delete and start again</string>
+    <string name="det_body">This is all the app holds about you. Each letter only includes what that firm needs.</string>
+    <string name="det_optional">Optional</string>
+    <string name="det_optional_body">Only used if you add them to a letter. They can help a firm find older records.</string>
+    <string name="det_dob_hint">Never included unless you switch it on for a letter</string>
+    <string name="det_names_hint">Separate names with a comma</string>
+    <string name="det_old_address">Previous address %1$d</string>
+    <string name="det_add_address">Add a previous address</string>
+    <string name="pr_1">Locked to this phone</string>
+    <string name="pr_1b">Your details are encrypted with a key held in the phone\'s secure hardware. Copied files are useless anywhere else.</string>
+    <string name="pr_2">Internet switched off</string>
+    <string name="pr_2b">Letters go through your own email app. Web pages open in your own browser.</string>
+    <string name="pr_3">You see it first</string>
+    <string name="pr_3b">Every letter shows exactly which details the firm will get.</string>
+    <string name="pr_4">Private typing and copying</string>
+    <string name="pr_4b">Your keyboard is asked not to learn what you type, and copied details are hidden from clipboard previews.</string>
+    <string name="pr_5">No account, adverts or tracking</string>
+    <string name="pr_5b">Nobody is told that you use this app, including us.</string>
+    <string name="about_dev">Developed by Jonathan Jackson</string>
+    <string name="about_body">Part of Torus Apps: free apps that are private by design.</string>
+    <string name="about_legal">Good to know</string>
+    <string name="about_legal_body">The letters use your rights under UK and EU data protection law. They aren\'t legal advice. Firms can sometimes refuse, for example where the law makes them keep a record, but they must stop using your details for marketing if you ask.</string>
+    <string name="about_lic">Licences</string>
+    <string name="about_lic_body">Free software under GPL-3.0. Some firm contacts come from the Datenanfragen.de company database (public domain, CC0). Manrope font: SIL Open Font License 1.1. AndroidX, Jetpack Compose and Kotlin: Apache License 2.0.</string>
+
+    <!-- Stage 2: Home -->
+    <string name="next_refused">%1$s refused</string>
+    <string name="next_still">%1$s still hasn\'t answered</string>
+    <string name="next_chase_body">They should have replied by %1$s. A short reminder is ready to send.</string>
+    <string name="next_push_body">They must still stop using your details for marketing. The next letter is ready.</string>
+    <string name="next_complain_body">It\'s time for a formal complaint. The letter is ready to send.</string>
+    <string name="next_regulator_body">You\'ve done your part. You can now take it to the regulator.</string>
+    <string name="next_replied">They\'ve replied</string>
+    <string name="next_again">Time for another check</string>
+    <string name="next_again_body">It\'s been %1$d months. Firms can add people back, so it\'s worth asking again.</string>
+    <string name="next_again_go">Start a new round</string>
+
+    <!-- Stage 2: Firms -->
+    <string name="g_added">Added by you</string>
+    <string name="k_custom">Added by you</string>
+    <string name="what_custom">A firm you added yourself.</string>
+    <string name="why_added">You added this firm.</string>
+    <string name="why_named">%1$s told you this firm is linked to your details.</string>
+    <string name="add_section">Know another one?</string>
+    <string name="add_title">Add a firm</string>
+    <string name="add_sub">Any firm you think holds your details</string>
+    <string name="add_body">Look for the privacy or data protection contact on the firm\'s website. It\'s usually at the bottom of the page.</string>
+    <string name="add_body_by">%1$s named this firm. Look for its privacy contact on its website, usually at the bottom of the page.</string>
+    <string name="add_name">Firm\'s name</string>
+    <string name="add_email">Privacy email address</string>
+    <string name="add_email_hint">Often starts with privacy@ or dpo@</string>
+    <string name="add_form">Web form address</string>
+    <string name="add_form_hint">Only if they don\'t give an email address</string>
+    <string name="add_form_bad">Check this web address</string>
+    <string name="add_one">Add an email address or a web form</string>
+    <string name="add_go">Add to my list</string>
+    <string name="add_remove">Remove this firm</string>
+
+    <!-- Stage 2: Requests -->
+    <string name="req_reply">I\'ve had a reply</string>
+    <string name="req_undo_sub">Takes it off your list so you can start again</string>
+    <string name="undo_q">This removes the request to %1$s from your list.</string>
+    <string name="past_title">Earlier rounds</string>
+    <string name="st_stopped">Marketing stopped, some records kept. %1$s</string>
+    <string name="st_closed">Closed by you on %1$s</string>
+    <string name="st_refused">They refused. You can push back</string>
+    <string name="st_regulator">With the regulator</string>
+    <string name="more_title">More</string>
+    <string name="tl_title">What\'s happened</string>
+    <string name="tl_letter">Show the letter</string>
+    <string name="tl_reply">Show their reply</string>
+    <string name="tl_hide">Hide</string>
+    <string name="tl_form">Sent through the firm\'s web form.</string>
+    <string name="tl_regulator">Sent through the regulator\'s website.</string>
+    <string name="tl_no_copy">No copy was kept in the app.</string>
+    <string name="tr_asked">Asked</string>
+    <string name="tr_chased">Chased</string>
+    <string name="tr_complained">Complained</string>
+    <string name="tr_regulator">Regulator</string>
+    <string name="tr_said">Step %1$d of %2$d: %3$s</string>
+    <string name="ex_wait">They have one month to answer. If they don\'t, the app has a reminder ready for you.</string>
+    <string name="ex_wait_chased">They\'ve been reminded. If they still don\'t answer, you can make a formal complaint.</string>
+    <string name="ex_wait_chased_eu">They\'ve been reminded. If they still don\'t answer, you can go to the regulator.</string>
+    <string name="ex_wait_complained">They must confirm they\'ve got your complaint within 30 days, then deal with it without delay.</string>
+    <string name="ex_chase">Their time is up. Send a reminder and give them 14 days.</string>
+    <string name="ex_push">They can keep some records by law, but not for marketing. Your next letter says so.</string>
+    <string name="ex_complain">The reminder didn\'t work. By law, they must now handle a formal complaint.</string>
+    <string name="ex_regulator">You\'ve given them every chance. The regulator can now step in.</string>
+    <string name="ex_with">The regulator has your complaint. Come back here when you hear from them or the firm.</string>
+    <string name="seen_check">Look yourself up on %1$s</string>
+    <string name="seen_check_sub">See if you\'re still listed</string>
+    <string name="seen_q">Are you still listed?</string>
+    <string name="seen_q_body">If you\'re no longer on %1$s, the app can mark this as removed.</string>
+    <string name="seen_yes">I\'m gone</string>
+    <string name="seen_no">Still there</string>
+    <string name="close_it">Close this request</string>
+    <string name="close_it_sub">If you\'d rather leave it there</string>
+    <string name="close_q">You\'ll get no more reminders about %1$s. You can open it again later.</string>
+    <string name="close_yes">Close it</string>
+    <string name="reopen">Open it again</string>
+    <string name="reopen_sub">If your details come back or the firm got it wrong</string>
+    <string name="a_sent">You sent your request</string>
+    <string name="a_chased">You sent a reminder</string>
+    <string name="a_complained">You made a formal complaint</string>
+    <string name="a_regulator">You complained to the regulator</string>
+    <string name="a_id">You questioned their need for ID</string>
+    <string name="a_form">You told them no form is needed</string>
+    <string name="a_info">You sent more details</string>
+    <string name="a_pushed">You challenged their refusal</string>
+    <string name="a_reply">They replied</string>
+    <string name="a_more_time">They said they need more time</string>
+    <string name="a_removed">They confirmed your data is removed</string>
+    <string name="a_seen_gone">You checked and you\'re no longer listed</string>
+    <string name="a_nothing">They confirmed they hold nothing</string>
+    <string name="a_refused">They refused</string>
+    <string name="a_stopped">They stopped marketing but kept some records</string>
+    <string name="a_closed">You closed the request</string>
+    <string name="a_reopened">You opened it again</string>
+
+    <!-- Stage 2: Reading a reply -->
+    <string name="rp_title">A firm\'s reply</string>
+    <string name="rp_none">You haven\'t sent any requests yet, so there\'s nothing to match this reply to.</string>
+    <string name="rp_what">What did they say?</string>
+    <string name="rp_body">Copy the firm\'s email and paste it here. The app reads it on this phone and suggests what to do next.</string>
+    <string name="rp_paste">Paste their reply</string>
+    <string name="rp_hand">Choose it myself</string>
+    <string name="rp_empty">There\'s nothing to paste yet. Copy the firm\'s email first.</string>
+    <string name="rp_share">Or straight from your email app</string>
+    <string name="rp_share_1">Select the text of their email</string>
+    <string name="rp_share_1b">Then pick %1$s or Share from the menu that pops up.</string>
+    <string name="rp_share_2">Read only on this phone</string>
+    <string name="rp_share_2b">Nothing is sent anywhere, and nothing is kept unless you save it.</string>
+    <string name="rp_theirs">Their reply</string>
+    <string name="rp_all">Show all of it</string>
+    <string name="rp_who">Which firm is this from?</string>
+    <string name="rp_looks">It looks like this</string>
+    <string name="rp_choose">What did they say?</string>
+    <string name="rp_check">This is a suggestion. Please check it against their words.</string>
+    <string name="rp_wrong">That\'s not right</string>
+    <string name="rp_unsure">The app can\'t tell what this one means. Pick the closest match.</string>
+    <string name="rp_save">Save</string>
+    <string name="rp_save_next">Save and see my answer</string>
+    <string name="q_removed">They\'ve removed my details</string>
+    <string name="q_stopped">They\'ve stopped marketing but kept some records</string>
+    <string name="q_nothing">They hold nothing about me</string>
+    <string name="q_id">They want proof of who I am</string>
+    <string name="q_link">They sent a link to confirm</string>
+    <string name="q_form">They want me to use a form</string>
+    <string name="q_info">They need more details</string>
+    <string name="q_refused">They\'ve refused</string>
+    <string name="q_more_time">They need more time</string>
+    <string name="q_received">They\'ve only said they got it</string>
+    <string name="h_removed">Good result. The request will be marked as finished.</string>
+    <string name="h_stopped">Common with credit agencies, which must keep some records by law.</string>
+    <string name="h_nothing">The request will be marked as finished.</string>
+    <string name="h_id">They can only ask if they really doubt who you are. The next letter says so.</string>
+    <string name="h_link">Go back to their email and tap the link, but only if you\'re sure the email came from them.</string>
+    <string name="h_form">The law doesn\'t make you use one. The next letter says so.</string>
+    <string name="h_info">You\'ll choose exactly what to share on the next screen.</string>
+    <string name="h_refused">You can push back. The next letter will be ready for you.</string>
+    <string name="h_more_time">They can take up to two extra months if they tell you why. The deadline will move.</string>
+    <string name="h_received">That isn\'t an answer yet, so the deadline stays the same.</string>
+    <string name="src_title">Where they got your details</string>
+    <string name="src_none">If they named another firm, add it here and the app will help you write to them too.</string>
+    <string name="src_body">Their reply mentions these. Stopping the source keeps your details from coming back.</string>
+    <string name="src_add">Add to my list</string>
+    <string name="src_added">On your list</string>
+    <string name="src_asked">You\'ve already written to them</string>
+    <string name="src_register">The electoral register</string>
+    <string name="src_register_go">Stop it being sold</string>
+    <string name="src_register_done">You\'ve already opted out of the open one</string>
+    <string name="src_other">Someone else</string>
+    <string name="src_other_sub">Add a firm they named</string>
+
+    <!-- Stage 2: Follow-up letters -->
+    <string name="go_chase">Send a reminder</string>
+    <string name="go_push">Challenge the refusal</string>
+    <string name="go_complain">Make a formal complaint</string>
+    <string name="go_regulator">Go to the regulator</string>
+    <string name="f_chase">Send a reminder</string>
+    <string name="f_id">They want ID</string>
+    <string name="f_form">They want a form</string>
+    <string name="f_info">Send more details</string>
+    <string name="f_refused">Challenge the refusal</string>
+    <string name="f_complaint">Formal complaint</string>
+    <string name="f_regulator">Go to the regulator</string>
+    <string name="y_chase">A short, firm reminder to %1$s. It gives them 14 more days and includes your first letter.</string>
+    <string name="y_id">%1$s can only ask for ID if they really doubt who you are. This letter asks them to use what they already have, or to say exactly why that isn\'t enough.</string>
+    <string name="y_form">You don\'t have to use a form. This letter tells %1$s that your email counts and the clock is already running.</string>
+    <string name="y_info">Pick only what %1$s asked for. The letter tells them to delete it afterwards.</string>
+    <string name="y_refused">%1$s may have to keep some records, but they must stop using them for marketing once you object. There are no exceptions.</string>
+    <string name="y_complaint">This makes it official. %1$s must confirm they\'ve got it within 30 days and deal with it without delay.</string>
+    <string name="y_regulator">The regulator can look into how %1$s handled your request. It\'s free, and you don\'t need a lawyer.</string>
+    <string name="id_tip">If they give a good reason, send the least you can</string>
+    <string name="no_address">%1$s doesn\'t give an email address. The letter is copied for you, then their form opens so you can paste it in.</string>
+    <string name="copy_and_open">Copy and open their form</string>
+    <string name="info_pick">What to send</string>
+    <string name="info_none">They already have everything you\'ve put in the app.</string>
+    <string name="info_add">Add a detail to the app</string>
+    <string name="the_wording">The wording</string>
+    <string name="reg_sent">I\'ve sent my complaint</string>
+    <string name="rg_1">Save your record as a PDF</string>
+    <string name="rg_1b">Every letter and reply, ready to attach</string>
+    <string name="rg_2">Copy the wording</string>
+    <string name="rg_2b">Paste it where they ask what happened</string>
+    <string name="rg_3">Open their website</string>
+    <string name="rg_3b">Fill in their form and attach the PDF</string>
+    <string name="rg_3_de">Each German state has its own. Pick the state where the firm is based</string>
+    <string name="rg_wait">The ICO is busy, so an answer can take several months.</string>
+
+    <!-- Stage 2: PDF -->
+    <string name="pdf_save">Save a PDF record</string>
+    <string name="pdf_save_sub">Every letter and reply in one file</string>
+    <string name="pdf_saved">PDF saved.</string>
+    <string name="pdf_failed">The PDF couldn\'t be saved there. Try another place.</string>
+    <string name="pdf_title">My data protection request</string>
+    <string name="pdf_sub">Record made on %1$s</string>
+    <string name="pdf_firm">Organisation</string>
+    <string name="pdf_contact">Contact used</string>
+    <string name="pdf_me">My name</string>
+    <string name="pdf_ref">My reference</string>
+    <string name="pdf_sent">First request</string>
+    <string name="pdf_shared">Details I gave</string>
+    <string name="pdf_now">Where it stands</string>
+    <string name="pdf_now_open">Not settled yet</string>
+    <string name="pdf_letters">Letters and replies</string>
+    <string name="pdf_letters_sub">Letters are shown as written in the app. Replies are shown as pasted in.</string>
+    <string name="pdf_page">Page %1$d of %2$d</string>
+
+    <!-- Stage 2: Reminders -->
+    <string name="set_remind">Reminders</string>
+    <string name="set_remind_q">Tell me when something needs me</string>
+    <string name="set_round_q">Ask firms again</string>
+    <string name="set_round_sub">Only firms that really held your details.</string>
+    <string name="round_never">Never</string>
+    <string name="round_months">Every %1$d months</string>
+    <string name="rem_off">Off</string>
+    <string name="rem_discreet">Discreet</string>
+    <string name="rem_full">Full details</string>
+    <string name="rem_off_sub">You\'ll see what\'s due when you open the app.</string>
+    <string name="rem_discreet_sub">A plain reminder that never says what it\'s about.</string>
+    <string name="rem_full_sub">Names the firm once your phone is unlocked.</string>
+    <string name="rem_title">Want a reminder when a reply is late?</string>
+    <string name="rem_on">Reminders are on</string>
+    <string name="rem_body">It won\'t say what it\'s about. You can change this in Settings.</string>
+    <string name="rem_go">Turn on reminders</string>
+    <string name="rem_blocked">Notifications are blocked for this app in your phone\'s settings.</string>
+    <string name="rem_unblock">Allow notifications</string>
+    <string name="rem_channel">Reminders</string>
+    <string name="rem_quiet">A quick reminder</string>
+    <string name="rem_quiet_text">Something is ready for you to look at.</string>
+    <string name="rem_ready">Your next step is ready.</string>
+    <string name="p_sent">I sent my request</string>
+    <string name="p_chased">I sent a reminder</string>
+    <string name="p_complained">I made a formal complaint</string>
+    <string name="p_regulator">I complained to the regulator</string>
+    <string name="p_id">I questioned their need for ID</string>
+    <string name="p_form">I told them no form is needed</string>
+    <string name="p_info">I sent the extra details they asked for</string>
+    <string name="p_pushed">I challenged their refusal</string>
+    <string name="p_removed">They confirmed my data is removed</string>
+    <string name="p_seen_gone">I checked and I\'m no longer listed</string>
+    <string name="p_closed">I closed the request</string>
+    <string name="p_reopened">I opened it again</string>
+    <string name="pdf_copy">A copy of my first request followed here.</string>
+    <string name="next_read">%1$s has replied</string>
+    <string name="next_read_body">Read what they said, then choose what happens next.</string>
+    <string name="next_read_go">Read it</string>
+    <string name="welcome_restore">I have a backup</string>
+    <string name="sending">Sending…</string>
+    <string name="send_now">Send now</string>
+    <string name="send_open_instead">Open in my email app instead</string>
+    <string name="all_title">Check and send</string>
+    <string name="all_body">Tap a firm to read its letter and choose what it includes. Untick any you don\'t want to write to.</string>
+    <string name="all_done">All done</string>
+    <string name="all_part">Some didn\'t go</string>
+    <string name="all_retry">Try those again</string>
+    <string name="all_wait">Keep the app open until it finishes.</string>
+    <string name="all_sending">Sending %1$d of %2$d…</string>
+    <string name="all_sent">Sent</string>
+    <string name="all_failed">Not sent</string>
+    <string name="me_offline">There\'s no internet connection. Nothing was changed.</string>
+    <string name="me_dropped">The connection dropped before it finished. Check your Sent folder before you try again, in case it went.</string>
+    <string name="me_off">The internet switch is off, so the app can\'t connect.</string>
+    <string name="me_sign_in">Your email provider didn\'t accept the address or app password. Check both, or make a new app password.</string>
+    <string name="me_refused">Your email provider wouldn\'t take this. It may limit how many emails you can send in a day, so try again later.</string>
+    <string name="me_not_safe">The app couldn\'t make a secure connection, so it stopped. Try again on a different network.</string>
+    <string name="me_other">Something went wrong at your email provider. Try again in a few minutes.</string>
+    <string name="net_title">Internet and mailbox</string>
+    <string name="net_switch">Internet switch</string>
+    <string name="net_off">Off. The app is fully offline.</string>
+    <string name="net_on">On. Used only for your mailbox.</string>
+    <string name="net_on_empty">On, but nothing is connected yet. Choose your email provider below.</string>
+    <string name="net_q">Stay offline, or connect your mailbox?</string>
+    <string name="net_a">Stay offline</string>
+    <string name="net_a_sub">Letters open in your own email app and you press send. This is how the app starts.</string>
+    <string name="net_b">Connect your mailbox</string>
+    <string name="net_b_sub">The app sends every letter in one go and spots the replies for you.</string>
+    <string name="net_safe">Is connecting safe?</string>
+    <string name="net_safe_body">Yes. It goes straight from your phone to your email provider over a secure connection. Nothing passes through us.</string>
+    <string name="net_why">It starts off because Torus apps are private by design. Going online should always be your choice.</string>
+    <string name="net_stay">Stay offline</string>
+    <string name="net_connect">Connect my mailbox</string>
+    <string name="net_change">You can change this at any time in Settings.</string>
+    <string name="net_pick">Who is your email with?</string>
+    <string name="net_other">Another provider</string>
+    <string name="net_yours">This looks like yours</string>
+    <string name="net_ms">Outlook, Hotmail or Live?</string>
+    <string name="net_ms_body">Microsoft no longer lets apps connect this way. Stay offline and send from your Outlook app instead. Everything else works the same.</string>
+    <string name="net_box">Your mailbox</string>
+    <string name="net_checked">Last checked %1$s</string>
+    <string name="net_checking">Checking for replies…</string>
+    <string name="net_never">Not checked yet</string>
+    <string name="net_check">Check for replies</string>
+    <string name="net_does">What the app does with it</string>
+    <string name="net_d1">Sends your letters</string>
+    <string name="net_d1b">Only after you\'ve read them and pressed send.</string>
+    <string name="net_d2">Looks for replies</string>
+    <string name="net_d2b">Only from firms you\'ve written to. It checks when you open the app, at most once an hour, and when you ask.</string>
+    <string name="net_d3">Never changes your mailbox</string>
+    <string name="net_d3b">It doesn\'t delete, move or mark anything as read.</string>
+    <string name="net_d4">What an app password can open</string>
+    <string name="net_d4b">It opens your whole mailbox, so it\'s kept encrypted on this phone. You can cancel it with your provider at any time.</string>
+    <string name="net_forget">Disconnect my mailbox</string>
+    <string name="net_forget_sub">Removes the app password from this phone</string>
+    <string name="net_forget_ask">The app password is removed from this phone and the internet switch goes off. %1$s will open next, so you can cancel the password there too.</string>
+    <string name="net_forget_ask_other">The app password is removed from this phone and the internet switch goes off. Cancel it with your provider too.</string>
+    <string name="net_forget_yes">Disconnect</string>
+    <string name="con_what">What\'s an app password?</string>
+    <string name="con_what_body">It\'s a separate password your email provider makes for one app. Your main password stays private, and you can cancel this one whenever you like.</string>
+    <string name="con_make">Step 1: make an app password</string>
+    <string name="con_open">Open the %1$s page</string>
+    <string name="con_paste">Step 2: add it here</string>
+    <string name="con_address">Email address</string>
+    <string name="con_password">App password</string>
+    <string name="con_password_hint">Spaces don\'t matter</string>
+    <string name="con_paste_go">Paste it</string>
+    <string name="con_imap">Incoming mail server (IMAP)</string>
+    <string name="con_imap_hint">For example imap.example.com</string>
+    <string name="con_smtp">Outgoing mail server (SMTP)</string>
+    <string name="con_smtp_hint">For example smtp.example.com</string>
+    <string name="con_port">Port %1$d</string>
+    <string name="con_host_bad">Check the server name</string>
+    <string name="con_ms">Microsoft addresses can\'t connect this way. Use your Outlook app instead.</string>
+    <string name="con_testing">Checking it works…</string>
+    <string name="con_go">Connect</string>
+    <string name="con_kept">Kept encrypted on this phone. Never included in a backup.</string>
+    <string name="note_gmail">Work and school accounts, and accounts with Advanced Protection, may not offer app passwords.</string>
+    <string name="note_yahoo">Some accounts aren\'t offered app passwords. If you can\'t see the option, stay offline and send from your email app.</string>
+    <string name="note_icloud">If you change your main Apple password, Apple cancels all your app passwords. You\'d need to make a new one.</string>
+    <string name="note_fastmail">The Basic plan doesn\'t include app passwords.</string>
+    <string name="fd_spam">Found in your spam folder, %1$s</string>
+    <string name="fd_from">From %1$s, %2$s</string>
+    <string name="fd_other">This address isn\'t one the app knows for %1$s. Be careful with any links.</string>
+    <string name="fd_in_spam">This was in your spam folder.</string>
+    <string name="fd_files">It has an attachment. Open the email in your own email app to see it.</string>
+    <string name="fd_not">This isn\'t a reply to my request</string>
+    <string name="form_how">How to fill it in</string>
+    <string name="form_message">Message for them</string>
+    <string name="form_message_sub">If the form has a box for one</string>
+    <string name="id_tip_b">See how to cover the details they don\'t need.</string>
+    <string name="id_title">Sending ID safely</string>
+    <string name="id_body">A firm can only ask for ID if it has real doubts about who you are. If you do send it, send as little as you can.</string>
+    <string name="id_first">Ask what else they\'ll accept</string>
+    <string name="id_first_b">Many firms will confirm it\'s you from your email address or a past address. Try that first.</string>
+    <string name="id_cover">What to cover</string>
+    <string name="id_c1">Cover these</string>
+    <string name="id_c1b">Your photo, signature, and any passport, licence or account number.</string>
+    <string name="id_c2">Leave these showing</string>
+    <string name="id_c2b">Your name, and the address or date they need to match. Nothing else.</string>
+    <string name="id_how">How to cover it with Torus Gallery</string>
+    <string name="id_blur">Use solid black, not blur or a see-through pen. Blurred details can sometimes be worked out.</string>
+    <string name="id_open">Open Torus Gallery</string>
+    <string name="id_get">Get Torus Gallery</string>
+    <string name="lk_prompt">Unlock Delist Me</string>
+    <string name="lk_prompt_sub">Use your fingerprint or phone PIN</string>
+    <string name="lk_use_password">Use password</string>
+    <string name="lk_title">%1$s is locked</string>
+    <string name="lk_open">Unlock</string>
+    <string name="lk_password">Password</string>
+    <string name="lk_show">Show password</string>
+    <string name="lk_hide">Hide password</string>
+    <string name="lk_finger">Use fingerprint</string>
+    <string name="lk_finger_on">Fingerprint</string>
+    <string name="lk_finger_on_sub">Unlock with your fingerprint as well as the password</string>
+    <string name="lk_finger_gone">Fingerprint unlock was switched off because the fingerprints on this phone changed. Use your password.</string>
+    <string name="lk_finger_failed">Fingerprint couldn\'t be turned on. Try again.</string>
+    <string name="lk_wrong">That password isn\'t right.</string>
+    <string name="lk_memory">Your phone ran short of memory. Close some other apps and try again.</string>
+    <string name="lk_broken">The app couldn\'t open its data. Restart your phone and try again.</string>
+    <string name="lk_too_many">Too many wrong tries. Try again in %1$s.</string>
+    <string name="lk_wait_s">%1$d seconds</string>
+    <string name="lk_wait_m">%1$d minutes</string>
+    <string name="lk_forgot">Forgot your password?</string>
+    <string name="lk_forgot_body">It can\'t be reset, because only you know it. You can erase the app and start again, then restore a backup if you have one.</string>
+    <string name="lk_erase">Erase and start again</string>
+    <string name="lk_waiting">Unlock to read the reply you shared.</string>
+    <string name="lk_body">Add a lock if other people use your phone. It\'s off unless you turn it on.</string>
+    <string name="lk_off">Off</string>
+    <string name="lk_off_sub">Your data is still encrypted</string>
+    <string name="lk_phone">Fingerprint or phone PIN</string>
+    <string name="lk_phone_sub">Uses the same lock as your phone</string>
+    <string name="lk_own">Its own password</string>
+    <string name="lk_own_sub">Strongest. Works even if someone knows your phone PIN</string>
+    <string name="lk_no_screen_lock">Your phone has no screen lock. Set one in your phone\'s settings first, or use a separate password.</string>
+    <string name="lk_change">Change password</string>
+    <string name="lk_when">Lock after leaving the app</string>
+    <string name="lk_when_sub">It always locks when the app is closed fully.</string>
+    <string name="lk_now">Straight away</string>
+    <string name="lk_mins">%1$d min</string>
+    <string name="lk_current">First, your current password</string>
+    <string name="lk_own_body">You\'ll need this each time you open the app. Three or four unrelated words are easy to remember and hard to guess.</string>
+    <string name="lk_new">New password</string>
+    <string name="lk_new_hint">At least 8 characters</string>
+    <string name="lk_again">Type it again</string>
+    <string name="lk_differ">The two passwords don\'t match</string>
+    <string name="lk_sure">I understand it can\'t be recovered if I forget it</string>
+    <string name="lk_backup">Make a backup too, in case you forget it</string>
+    <string name="str_0">Too easy to guess. Try something longer.</string>
+    <string name="str_1">Could be stronger. Add another word.</string>
+    <string name="str_2">Good</string>
+    <string name="str_3">Very strong</string>
+    <string name="set_safe">Privacy and safety</string>
+    <string name="set_net_off">Off. Fully offline</string>
+    <string name="set_net_on">On, no mailbox connected</string>
+    <string name="set_lock">App lock</string>
+    <string name="set_backup">Backup</string>
+    <string name="set_backup_sub">A password-locked file you keep</string>
+    <string name="bk_body">Save everything in one locked file, for a new phone or in case this one is lost.</string>
+    <string name="bk_go">Choose where to save it</string>
+    <string name="bk_saved">Backup saved</string>
+    <string name="bk_failed">The backup couldn\'t be saved there. Try a different place.</string>
+    <string name="bk_in">What\'s in it</string>
+    <string name="bk_in_sub">Your details, firms, requests and replies</string>
+    <string name="bk_out">What\'s left out</string>
+    <string name="bk_out_sub">Your mailbox password, the app lock, and replies you haven\'t read yet</string>
+    <string name="bk_warn">Keep the password safe</string>
+    <string name="bk_warn_sub">Nobody can open the file without it, including us</string>
+    <string name="bk_back">Already have one?</string>
+    <string name="bk_restore">Restore a backup</string>
+    <string name="bk_restore_sub">Bring everything back from a file</string>
+    <string name="bk_restore_body">Choose your backup file, then type the password you gave it.</string>
+    <string name="bk_replaces">This replaces everything in the app now. Make a backup first if you want to keep it.</string>
+    <string name="bk_choose">Choose the file</string>
+    <string name="bk_replace">Replace and restore</string>
+    <string name="bk_got">File chosen</string>
+    <string name="bk_got_sub">Now type its password</string>
+    <string name="bk_password">Backup password</string>
+    <string name="bk_wrong">That password doesn\'t open this backup.</string>
+    <string name="bk_not">This isn\'t a Delist Me backup, or it\'s damaged. Choose another file.</string>
+    <string name="bk_unread">That file couldn\'t be read. Try another.</string>
+    <string name="oo_title">Junk mail and calls</string>
+    <string name="oo_home">Free official lists that stop sales calls and post</string>
+    <string name="oo_body">These free official lists tell firms not to write to you or call you. Use them alongside your requests.</string>
+    <string name="oo_open">Open the website</string>
+    <string name="oo_more">Read more</string>
+    <string name="oo_did">I\'ve done this</string>
+    <string name="oo_undo">Mark as not done</string>
+    <string name="oo_done">Done on %1$s</string>
+    <string name="oo_done_until">Done on %1$s. It runs out on %2$s, so do it again then.</string>
+    <string name="oo_text">Text it for free</string>
+    <string name="oo_no_text">This phone can\'t send texts. Use the website instead.</string>
+    <string name="oo_rm_mail">Email for the form</string>
+    <string name="oo_mps">Post with your name on it</string>
+    <string name="oo_mps_b">The Mailing Preference Service stops most sales post addressed to you. It takes up to 3 months to work fully.</string>
+    <string name="oo_tps">Sales calls</string>
+    <string name="oo_tps_b">The Telephone Preference Service covers landlines and mobiles. It takes up to 28 days. To add a mobile, send the text the app writes for you.</string>
+    <string name="oo_rm">Leaflets from your postman</string>
+    <string name="oo_rm_b">Royal Mail sends you a form to sign and post back. It takes up to 6 weeks, lasts 2 years, and covers everyone at your address.</string>
+    <string name="oo_yc">Other leaflets</string>
+    <string name="oo_yc_b">\'Your Choice\' covers leaflets delivered by member firms. It takes about 12 weeks and lasts 2 years.</string>
+    <string name="oo_fps">Charities</string>
+    <string name="oo_fps_b">The Fundraising Preference Service stops contact from the charities you name. It covers charities registered in England, Wales and Northern Ireland, and takes up to 28 days.</string>
+    <string name="oo_de1">Junk mail</string>
+    <string name="oo_de1_b">\'Ich habe die Wahl\' stops sales post addressed to you. It\'s free and lasts 5 years.</string>
+    <string name="oo_de2">Calls, texts and email</string>
+    <string name="oo_de2_b">The Robinson list covers sales calls, texts, email and post from member firms.</string>
+    <string name="oo_at">Junk mail</string>
+    <string name="oo_at_b">The Robinson list stops sales post addressed to you.</string>
+    <string name="oo_fr">Sales calls</string>
+    <string name="oo_fr_b">Since 11 August 2026, firms in France can\'t cold-call you unless you\'ve agreed. There\'s no list to join any more.</string>
+    <string name="oo_it">Calls and post</string>
+    <string name="oo_it_b">The Registro delle Opposizioni covers sales calls and post. It\'s free.</string>
+    <string name="oo_es">Calls, post, texts and email</string>
+    <string name="oo_es_b">The Robinson list is free. It takes 2 to 3 months to work fully.</string>
+    <string name="oo_nl">Junk mail</string>
+    <string name="oo_nl_b">Postfilter stops sales post addressed to you. You choose how long it lasts.</string>
+    <string name="oo_be">Sales calls</string>
+    <string name="oo_be_b">The \'Do not call me\' list covers landlines and mobiles.</string>
+    <string name="oo_se">Sales calls</string>
+    <string name="oo_se_b">NIX-Telefon stops sales calls to your number.</string>
+    <string name="oo_texts">Spam texts</string>
+    <string name="oo_texts_b">Forward any spam text to 7726. It\'s free, and helps your network block the sender. Don\'t reply to the text itself.</string>
+    <string name="oo_limits">What they can\'t stop</string>
+    <string name="oo_limits_b">Scammers ignore these lists. Firms you already deal with can still contact you until you tell them to stop.</string>
+    <string name="pr_2on">Internet used only for your mailbox</string>
+    <string name="pr_2onb">You turned this on. It connects straight to your email provider and nowhere else.</string>
+    <string name="pr_6">App lock</string>
+    <string name="pr_6on">On. The app needs unlocking before it shows anything.</string>
+    <string name="pr_6off">Off. Tap to add a fingerprint, PIN or password.</string>
+    <plurals name="all_go">
+        <item quantity="one">Send %1$d letter</item>
+        <item quantity="other">Send %1$d letters</item>
+    </plurals>
+    <plurals name="all_result">
+        <item quantity="one">%1$d letter sent. The app will tell you when a reply is due.</item>
+        <item quantity="other">%1$d letters sent. The app will tell you when replies are due.</item>
+    </plurals>
+    <plurals name="all_forms">
+        <item quantity="one">%2$s only takes requests through its own form. That comes next.</item>
+        <item quantity="other">%2$s only take requests through their own forms. Those come next.</item>
+    </plurals>
+    <plurals name="all_forms_go">
+        <item quantity="one">Do the form now</item>
+        <item quantity="other">Do the %1$d forms now</item>
+    </plurals>
+    <string-array name="steps_gmail">
+        <item>Open the page below and sign in to your Google Account.</item>
+        <item>If it says app passwords aren\'t available, turn on 2-Step Verification first, then come back.</item>
+        <item>Type a name, such as Delist Me, and tap Create.</item>
+        <item>Copy the 16 letters it shows you, then paste them below.</item>
+    </string-array>
+    <string-array name="steps_yahoo">
+        <item>Open the page below and sign in.</item>
+        <item>Under External connections, tap Create app password.</item>
+        <item>Type a name, such as Delist Me, and tap Generate password.</item>
+        <item>Copy the password it shows you, then paste it below.</item>
+    </string-array>
+    <string-array name="steps_icloud">
+        <item>Open the page below and sign in to your Apple Account.</item>
+        <item>Go to Sign-In and Security, then App-Specific Passwords.</item>
+        <item>Tap Generate and type a name, such as Delist Me.</item>
+        <item>Copy the password it shows you, then paste it below.</item>
+    </string-array>
+    <string-array name="steps_virgin">
+        <item>Open the My Virgin Media app or website and sign in.</item>
+        <item>Go to Account settings, then Account details.</item>
+        <item>Under Virgin Media Mail, choose Manage, then Generate new App password.</item>
+        <item>Copy the password it shows you, then paste it below.</item>
+    </string-array>
+    <string-array name="steps_aol">
+        <item>Open the page below and sign in.</item>
+        <item>In Account Security, tap Generate app password, then Get Started.</item>
+        <item>Type a name, such as Delist Me, and tap Generate password.</item>
+        <item>Copy the password it shows you, then paste it below.</item>
+    </string-array>
+    <string-array name="steps_fastmail">
+        <item>Open the page below and sign in.</item>
+        <item>Go to Settings, then Privacy and Security.</item>
+        <item>Make a new app password for mail (IMAP and SMTP).</item>
+        <item>Copy the password it shows you, then paste it below.</item>
+    </string-array>
+    <string-array name="steps_other">
+        <item>Sign in to your email provider\'s website.</item>
+        <item>In its security settings, make an app password. Some providers just use your normal email password.</item>
+        <item>Search its help pages for \"IMAP settings\" to find the two server names.</item>
+        <item>Add everything below.</item>
+    </string-array>
+    <string-array name="steps_id">
+        <item>Take a photo of the document, then open it in Torus Gallery.</item>
+        <item>Tap Edit, then Draw.</item>
+        <item>Choose black and the Thick pen.</item>
+        <item>Draw over each detail until nothing shows through.</item>
+        <item>Tap Save as a copy, so your original is kept.</item>
+        <item>Send the copy, never the original.</item>
+    </string-array>
+    <string-array name="form_any">
+        <item>Open their form with the button below.</item>
+        <item>Come back here to copy each detail, then paste it in.</item>
+        <item>Leave out anything marked optional.</item>
+        <item>Send the form, then tap that you\'ve sent it.</item>
+    </string-array>
+    <string-array name="form_192">
+        <item>Open their form with the button below.</item>
+        <item>Copy in your name, postcode and email. Phone is optional, so leave it blank.</item>
+        <item>Answer the simple sum and send the form.</item>
+        <item>Open the email they send and tap the link. Nothing is removed until you do.</item>
+        <item>If you\'ve lived elsewhere, fill in the form again for each old address.</item>
+    </string-array>
+    <string-array name="form_liveramp">
+        <item>Open their form with the button below.</item>
+        <item>Choose Objection Request first. This stops them using your data from now on.</item>
+        <item>Then send a second form and choose Erasure Request, which deletes what they already have.</item>
+        <item>Copy in only the details the form needs.</item>
+    </string-array>
+    <string-array name="form_epsilon">
+        <item>Open their form with the button below.</item>
+        <item>Choose the country you live in first.</item>
+        <item>Choose the option to delete your data.</item>
+        <item>Copy in only the details the form needs.</item>
+    </string-array>
+</resources>

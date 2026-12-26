@@ -1,0 +1,626 @@
+{
+ "version": 1,
+ "updated": "2026-12-26",
+ "firms": [
+  {
+   "id": "192",
+   "name": "192.com",
+   "kind": "public",
+   "method": "form",
+   "needs": [
+    "NAME",
+    "ADDRESS",
+    "EMAIL"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "form": "https://www.192.com/c01/new-request/",
+   "lookup": "https://www.192.com/",
+   "email": "feedback@192.com",
+   "checked": "search",
+   "date": "2026-12-26",
+   "source": "https://www.192.com/c01/new-request/",
+   "confirmLink": true
+  },
+  {
+   "id": "ukphonebook",
+   "name": "ukphonebook.com",
+   "kind": "public",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "dpo@simunix.com",
+   "form": "https://www.ukphonebook.com/remove-me",
+   "lookup": "https://www.ukphonebook.com/",
+   "checked": "search",
+   "date": "2026-12-26",
+   "source": "https://ukphonebook.com/privacy"
+  },
+  {
+   "id": "experian",
+   "name": "Experian",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "customerservices@uk.experian.com",
+   "credit": true,
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.experian.co.uk/privacy/consumer-information-portal/data-rights/your-rights/"
+  },
+  {
+   "id": "transunion",
+   "name": "TransUnion",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "ukconsumer@transunion.com",
+   "credit": true,
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.transunion.co.uk/legal/privacy-centre/marketing-services-information"
+  },
+  {
+   "id": "equifax",
+   "name": "Equifax",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "UKDPO@equifax.com",
+   "credit": true,
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.equifax.co.uk/privacy-hub/privacy-notice"
+  },
+  {
+   "id": "caci",
+   "name": "CACI",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "compliance@caci.co.uk",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.caci.co.uk/data-privacy/consumer-hub"
+  },
+  {
+   "id": "acxiom",
+   "name": "Acxiom",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS",
+    "EMAIL"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "ukconsumerservices@acxiom.com",
+   "checked": "page",
+   "source": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "sagacity",
+   "name": "Sagacity",
+   "kind": "marketing",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "enquiries@sagacitysolutions.co.uk",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.sagacitysolutions.co.uk/privacy-policy/"
+  },
+  {
+   "id": "epsilon",
+   "name": "Epsilon",
+   "kind": "marketing",
+   "method": "form",
+   "needs": [
+    "NAME",
+    "ADDRESS",
+    "EMAIL"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "form": "https://legal.epsilon.com/dsr/",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://legal.epsilon.com/eu/privacy-policy-services"
+  },
+  {
+   "id": "liveramp",
+   "name": "LiveRamp",
+   "kind": "marketing",
+   "method": "form",
+   "needs": [
+    "NAME",
+    "ADDRESS",
+    "EMAIL"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "form": "https://liveramp.com/uk/privacy/your-rights",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://liveramp.com/uk/privacy/your-rights"
+  },
+  {
+   "id": "zoominfo",
+   "name": "ZoomInfo",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@zoominfo.com",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.zoominfo.com/trust-center/misconceptions"
+  },
+  {
+   "id": "cognism",
+   "name": "Cognism",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@cognism.com",
+   "checked": "page",
+   "date": "2026-12-26",
+   "source": "https://www.cognism.com/en/privacy-policy"
+  },
+  {
+   "id": "apollo",
+   "name": "Apollo.io",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@apollo.io",
+   "checked": "page",
+   "source": "https://www.apollo.io/privacy-policy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "lusha",
+   "name": "Lusha",
+   "kind": "work",
+   "method": "form",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "checked": "page",
+   "source": "https://www.lusha.com/legal/privacy-notice/",
+   "date": "2026-12-26",
+   "form": "https://www.lusha.com/privacy-center/request-removal/"
+  },
+  {
+   "id": "rocketreach",
+   "name": "RocketReach",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@rocketreach.co",
+   "checked": "page",
+   "source": "https://rocketreach.co/privacy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "kaspr",
+   "name": "Kaspr",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@kaspr.io",
+   "checked": "page",
+   "source": "https://www.kaspr.io/privacy-policy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "contactout",
+   "name": "ContactOut",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "support@contactout.com",
+   "checked": "page",
+   "source": "https://contactout.com/privacy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "dealfront",
+   "name": "Leadfeeder (Dealfront)",
+   "kind": "work",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "*"
+   ],
+   "email": "privacy@leadfeeder.com",
+   "checked": "page",
+   "source": "https://www.leadfeeder.com/privacy/privacy-notice/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "gbg",
+   "name": "GBG",
+   "kind": "other",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "DPO@gbgplc.com",
+   "checked": "page",
+   "source": "https://www.gbg.com/privacy-policy/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "merkle",
+   "name": "Merkle UK",
+   "kind": "other",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "dpo@dentsu.com",
+   "checked": "page",
+   "source": "https://www.merkle.com/en/privacy-policy.html",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "databroker",
+   "name": "Databroker",
+   "kind": "other",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "compliance@data-broker.co.uk",
+   "checked": "page",
+   "source": "https://www.data-broker.co.uk/privacy-policy/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "marketscan",
+   "name": "Marketscan",
+   "kind": "other",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "WORK_EMAIL"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "email": "dataprotection@marketscan.co.uk",
+   "checked": "page",
+   "source": "https://www.marketscan.co.uk/terms-privacy/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "acxiom_de",
+   "name": "Acxiom Deutschland",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "email": "datenschutz@acxiom.com",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://www.acxiom.de/datenschutz/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "azdirect",
+   "name": "AZ Direct",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "email": "datenschutz@az-direct.com",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://www.az-direct.com/site/dm",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "postdirekt",
+   "name": "Deutsche Post Direkt",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "email": "datenschutz@postdirekt.de",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://service.postdirekt.de/portal/datenschutz",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "telefonbuch",
+   "name": "Das Telefonbuch",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "email": "datenschutzbeauftragter@dastelefonbuch-marketing.de",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://www.dastelefonbuch.de/Datenschutz",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "herold",
+   "name": "Herold",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "AT"
+   ],
+   "email": "datenschutz@herold.at",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://www.herold.at/datenschutzerklaerung/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "azdirect_at",
+   "name": "AZ Direct Österreich",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "AT"
+   ],
+   "email": "datenschutz@bertelsmann.at",
+   "lang": "de",
+   "checked": "page",
+   "source": "https://www.az-direct.com/site/dm",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "liveramp_fr",
+   "name": "LiveRamp France",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "email": "cil@liveramp.com",
+   "lang": "fr",
+   "checked": "page",
+   "source": "https://liveramp.fr/politique-de-confidentialite-de-nos-produits-et-services-2/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "italiaonline",
+   "name": "Italiaonline (PagineBianche)",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "IT"
+   ],
+   "email": "info@italiaonline.it",
+   "lang": "it",
+   "checked": "page",
+   "source": "https://privacy.italiaonline.it/common/cookie/privacy_detail.php",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "liveramp_it",
+   "name": "LiveRamp Italia",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "IT"
+   ],
+   "email": "privacy.it@liveramp.com",
+   "lang": "it",
+   "checked": "page",
+   "source": "https://liveramp.com/uk/privacy-policy-italia",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "liveramp_es",
+   "name": "LiveRamp España",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "email": "privacy.es@liveramp.com",
+   "lang": "es",
+   "checked": "page",
+   "source": "https://liveramp.es/politica-de-privacidad-de-servicios/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "liveramp_nl",
+   "name": "LiveRamp Nederland",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "NL"
+   ],
+   "email": "privacy.nl@liveramp.com",
+   "lang": "en",
+   "checked": "page",
+   "source": "https://liveramp.com/uk/privacy/netherlands-privacy-policy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "blacktiger",
+   "name": "Black Tiger Belgium",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "BE"
+   ],
+   "email": "privacy@blacktiger.tech",
+   "lang": "en",
+   "checked": "page",
+   "source": "https://www.blacktiger.tech/privacy-policy",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "activeleads",
+   "name": "Active Leads",
+   "kind": "country",
+   "method": "email",
+   "needs": [
+    "NAME",
+    "ADDRESS"
+   ],
+   "countries": [
+    "SE"
+   ],
+   "email": "privacy@activeleads.se",
+   "lang": "en",
+   "checked": "page",
+   "source": "https://activeleads.se/your-personal-data",
+   "date": "2026-12-26"
+  }
+ ]
+}

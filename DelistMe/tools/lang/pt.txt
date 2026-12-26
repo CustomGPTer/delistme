@@ -1,0 +1,764 @@
+locale_tag|pt-BR
+back|Voltar
+next|Avançar
+done|Pronto
+save|Salvar
+cancel|Cancelar
+copy|Copiar
+copied|Copiado
+remove|Remover
+skip|Pular esta
+needed|Obrigatório
+tab_home|Início
+tab_firms|Empresas
+tab_requests|Pedidos
+tab_settings|Ajustes
+d_name|Nome
+d_past_names|Nomes anteriores
+d_address|Endereço
+d_past_addresses|Endereços anteriores
+d_email|E-mail
+d_phone|Telefone
+d_work_email|E-mail do trabalho
+d_dob|Data de nascimento
+no_browser|Não há navegador neste celular que consiga abrir a página.
+no_mail|Não há app de e-mail configurado neste celular. Você pode copiar a carta.
+copied_letter|Carta copiada.
+tagline|Recupere o seu nome.
+opening_footer|TORUS APPS  ·  PRIVACY BY DESIGN
+opening_you|Você
+opening_description|%1$s. Recupere o seu nome.
+welcome_title|Tire seu nome da lista
+welcome_body|Empresas coletam e vendem seu nome, endereço e telefone. A lei permite que você as faça parar. Este app cuida da parte difícil.
+welcome_1|Descubra quem tem seus dados
+welcome_1b|Verifique os sites que listam pessoas e veja quais empresas provavelmente têm seus dados.
+welcome_2|Envie a carta certa
+welcome_2b|Cada pedido é escrito para você. Você vê cada palavra antes do envio.
+welcome_3|Tudo em sigilo
+welcome_3b|Seus dados ficam criptografados neste celular. Sem conta, sem anúncios, sem rastreamento.
+welcome_start|Começar
+step_of|Etapa %1$d de %2$d
+you_title|Seus dados
+you_body|Eles vão nas cartas para que as empresas achem seus registros. Ficam criptografados neste celular até você enviar uma carta.
+f_first|Nome
+f_last|Sobrenome
+f_address|Rua e número
+f_town|Cidade
+f_postcode|Código postal
+f_email|E-mail
+f_email_hint|As empresas vão responder a este endereço
+f_email_bad|Confira este e-mail
+f_work_email|E-mail do trabalho
+narrow_title|Reduza a lista
+narrow_body|Assim a lista fica curta e seus dados só vão a empresas com motivo para tê-los.
+narrow_countries|Onde você já morou?
+narrow_work|Seu trabalho
+narrow_work_q|Seus dados de trabalho estão na internet?
+narrow_work_why|Por exemplo, no LinkedIn ou no site de uma empresa. Algumas empresas coletam e vendem esses dados.
+hello|Olá, %1$s
+ring_title|Seus pedidos
+ring_of|de %1$d enviados
+ring_closed|concluídos
+ring_waiting|em espera
+ring_late|precisam de você
+ring_said|%1$d de %2$d pedidos enviados. %3$d concluídos, %4$d em espera, %5$d precisam de você.
+next_label|Faça isto agora
+next_register|Saia do registro aberto
+next_register_body|Sites de busca de pessoas compram seu endereço ali. Ao sair, você corta a fonte.
+next_register_go|Mostre como
+next_lookup|Verifique %1$s
+next_lookup_body|Veja se você está lá antes de dar qualquer coisa a eles.
+next_lookup_go|Verificar agora
+next_write_body|As cartas estão prontas. Confira e envie pelo seu próprio app de e-mail.
+next_write_go|Começar a enviar
+next_late|%1$s está atrasada
+next_wait|Está tudo em dia
+next_wait_body|A próxima resposta deve chegar até %1$s.
+next_wait_none|Não há nada a fazer agora.
+next_wait_go|Ver seus pedidos
+wins|O mais útil primeiro
+win_register|Registro aberto
+win_register_sub|Impeça a venda do seu endereço
+win_register_done|Você saiu em %1$s
+win_check|Veja se você está lá
+win_listed|Você está lá. Peça a remoção
+win_not_listed|Você não está lá
+win_sent|Pedido enviado em %1$s
+home_private|Seus dados são criptografados e ficam neste celular até você enviá-los.
+reg_title|Registro aberto
+reg_what|No Reino Unido há dois registros eleitorais. O completo serve para eleições e análises de crédito. O aberto pode ser comprado por qualquer um, inclusive sites de busca de pessoas.
+reg_vote|Você ainda poderá votar
+reg_how|Duas formas de sair
+reg_1|Pela internet
+reg_1b|Use o serviço do GOV.UK. Funciona mesmo se você já estiver registrado.
+reg_1go|Abrir GOV.UK
+reg_2|Escreva para sua prefeitura
+reg_2b|Copie a carta pronta e encontre o escritório local no GOV.UK.
+reg_copy|Copiar carta
+reg_find|Achar escritório
+reg_note|Novas cópias não serão mais vendidas. Sites que já compraram uma cópia antiga ainda precisam de um pedido de remoção. Na Irlanda do Norte, chama-se “edited register”.
+reg_done|Já saí do registro
+reg_undo|Marcar como não feito
+firms_body|Só são sugeridas empresas com motivo para ter seus dados.
+g_confirmed|Confirmadas
+g_check|Verifique você mesmo
+g_check_one|Verifique antes
+g_likely|Prováveis
+g_unlikely|Pouco prováveis
+g_clear|Você não está lá
+k_public|Lista pessoas
+k_marketing|Dados de marketing
+k_work|Contatos de trabalho
+unlikely_warn|Essas empresas provavelmente não conhecem você. Escrever daria seus dados a elas, por isso ficam de fora, a menos que você escolha uma.
+unlikely_show|Mostrar mesmo assim
+unlikely_hide|Ocultar
+st_waiting|Resposta até %1$s
+st_late|Atrasada. Venceu em %1$s
+st_removed|Removido, confirmado em %1$s
+st_nothing|Não tem nada sobre você, confirmado em %1$s
+sent_on|Enviado em %1$s. Referência %2$s
+firm_go|Escrever meu pedido
+firm_go_form|Me ajude com o formulário
+look_title|Você está lá?
+look_body|Procure seu nome e sua cidade em %1$s. A página abre no seu navegador e nada é preenchido por você.
+look_go|Abrir %1$s
+look_q|Você se encontrou?
+look_yes|Sim, estou lá
+look_no|Não, não estou
+why_title|Por que está aqui
+why_confirmed|Você se encontrou neste site, então não há dúvida.
+why_check|Qualquer um pode buscar neste site, então verifique antes. Se você não estiver lá, não precisa escrever.
+why_clear|Você verificou e não estava lá. Vale olhar de novo em alguns meses.
+why_likely|Esta empresa lida com dados de pessoas dos lugares onde você morou. Só ela sabe ao certo, por isso a carta pergunta.
+why_work|Você disse que seus dados de trabalho estão na internet. Esta empresa os coleta para vender a equipes de vendas.
+why_unlikely|Nada do que você informou sugere que esta empresa conheça você.
+why_unlikely_work|Você disse que seus dados de trabalho não estão na internet, então esta empresa provavelmente não tem nada sobre você.
+contact_title|Como falar com ela
+contact_email|Os pedidos vão para este endereço
+contact_form|O formulário dela na web
+contact_form_sub|É assim que ela pede para receber pedidos
+chk_page|Verificado na página da empresa, %1$s
+chk_search|Confirmado por fontes publicadas, %1$s
+chk_dir|De um diretório compartilhado, ainda não verificado
+chk_open|Abrir a fonte
+what_192|Um site de busca de pessoas que mostra nomes, endereços e telefones a qualquer um.
+what_ukphonebook|Uma lista de telefones e endereços em que qualquer um pode buscar.
+what_experian|Conhecida pelas pontuações de crédito. Também vende dados de marketing sobre lares britânicos.
+what_transunion|Uma agência de crédito que também cria produtos de marketing com o registro aberto.
+what_equifax|Uma agência de crédito que também lida com dados de marketing.
+what_caci|Cria perfis de lares britânicos, como o Acorn, que marcas usam para escolher o público.
+what_acxiom|Uma empresa global de dados de marketing. Cria perfis usados por anunciantes.
+what_sagacity|Limpa e fornece dados de clientes para outras empresas.
+what_epsilon|Opera bancos de dados de marketing e anúncios online para grandes marcas.
+what_liveramp|Liga dados sobre você de vários lugares para direcionar anúncios.
+what_gbg|Verifica identidades para outras empresas.
+what_directory|Uma lista pública de nomes, endereços e telefones.
+what_work|Coleta e-mails de trabalho, cargos e telefones e os vende a equipes de vendas.
+what_marketing|Fornece nomes e endereços para marketing.
+send_n|Pedido %1$d de %2$d
+they_get|Vão receber
+they_get_note|Toque para adicionar ou tirar um dado. Também verão o e-mail de onde você envia.
+the_letter|A carta
+show_english|Mostrar em inglês
+show_theirs|Mostrar o que é enviado
+their_language|Escrita no idioma da empresa, para facilitar o atendimento.
+copy_letter|Copiar a carta
+send_open|Abrir no meu app de e-mail
+ask_sent|Você enviou?
+ask_yes|Sim, enviei
+ask_no|Ainda não
+ask_form|Você enviou o formulário?
+form_only|Aceita pedidos por formulário na web
+form_body|%1$s tem um formulário próprio. Copie cada dado abaixo e cole lá.
+form_details|Seus dados, prontos para colar
+form_open|Abrir o formulário
+form_confirm|%1$s vai enviar um link por e-mail. Nada é removido até você tocar nele, então olhe a caixa de entrada e o spam.
+fin_title|Tudo enviado
+fin_none|Nada enviado ainda
+fin_none_body|As que você pulou continuam na lista.
+fin_go|Ver meus pedidos
+fin_home|Voltar ao início
+req_body|As empresas têm um mês para responder. Avise o app quando souber de algo.
+req_none|Nenhum pedido ainda
+req_none_body|Depois de enviar uma carta, o prazo aparece aqui.
+req_none_go|Ir para o próximo passo
+req_undo|Não enviei isto
+set_you|Você
+set_details|Meus dados
+set_details_sub|Tudo o que o app sabe sobre você
+set_protect|Como seus dados são protegidos
+set_protect_sub|Em palavras simples
+set_look|Aparência
+theme_system|Como o celular
+theme_light|Claro
+theme_dark|Escuro
+set_lang|Idioma
+set_lang_note|As cartas e os PDFs continuam no idioma de cada empresa, não importa o que você escolher aqui.
+pane_empty|Escolha algo para ver aqui
+set_opening|Animação de abertura
+set_more|Mais
+set_about|Sobre o %1$s
+version|Versão %1$s
+set_apps|Mais apps
+erase|Apagar tudo
+erase_sub|Seus dados, pedidos e ajustes
+erase_ask|Isto apaga deste celular seus dados e todo o histórico de pedidos. Não dá para desfazer. As cartas já enviadas não mudam.
+erase_yes|Apagar
+bad_title|Não é possível abrir seus dados
+bad_body|A chave que os protege está ausente ou danificada. Nada foi alterado. Você pode recomeçar com o app vazio.
+bad_reset|Apagar e recomeçar
+det_body|Isto é tudo o que o app tem sobre você. Cada carta inclui só o que a empresa precisa.
+det_optional|Opcional
+det_optional_body|Usado só se você adicionar a uma carta. Pode ajudar a achar registros antigos.
+det_dob_hint|Nunca incluída, a menos que você ative em uma carta
+det_names_hint|Separe os nomes com vírgula
+det_old_address|Endereço anterior %1$d
+det_add_address|Adicionar endereço anterior
+pr_1|Preso a este celular
+pr_1b|Seus dados são criptografados com uma chave guardada no hardware seguro do celular. Arquivos copiados não servem em nenhum outro lugar.
+pr_2|Internet desligada
+pr_2b|As cartas vão pelo seu próprio app de e-mail. As páginas abrem no seu navegador.
+pr_3|Você vê primeiro
+pr_3b|Cada carta mostra exatamente quais dados a empresa vai receber.
+pr_4|Digitação e cópia privadas
+pr_4b|O app pede ao teclado que não aprenda o que você digita, e os dados copiados ficam ocultos na prévia da área de transferência.
+pr_5|Sem conta, anúncios ou rastreamento
+pr_5b|Ninguém fica sabendo que você usa este app, nem nós.
+about_dev|Desenvolvido por Jonathan Jackson
+about_body|Parte da Torus Apps: apps gratuitos e privados desde a concepção.
+about_legal|Bom saber
+about_legal_body|As cartas usam seus direitos nas leis de proteção de dados do Reino Unido e da UE. Não são consultoria jurídica. Às vezes a empresa pode recusar, por exemplo se a lei a obriga a guardar um registro, mas precisa parar de usar seus dados para marketing se você pedir.
+about_lic|Licenças
+about_lic_body|Software livre sob GPL-3.0. Alguns contatos vêm do banco de dados do Datenanfragen.de (domínio público, CC0). Fonte Manrope: SIL Open Font License 1.1. AndroidX, Jetpack Compose e Kotlin: Apache License 2.0.
+next_refused|%1$s recusou
+next_still|%1$s ainda não respondeu
+next_chase_body|Deviam ter respondido até %1$s. Um lembrete curto está pronto para enviar.
+next_push_body|Mesmo assim, precisam parar de usar seus dados para marketing. A próxima carta está pronta.
+next_complain_body|É hora de uma reclamação formal. A carta está pronta para enviar.
+next_regulator_body|Você fez sua parte. Agora pode levar o caso à autoridade.
+next_replied|Responderam
+next_again|Hora de verificar de novo
+next_again_body|Já se passaram %1$d meses. As empresas podem incluir você de novo, então vale pedir outra vez.
+next_again_go|Começar nova rodada
+g_added|Adicionadas por você
+k_custom|Adicionada por você
+what_custom|Uma empresa que você adicionou.
+why_added|Você adicionou esta empresa.
+why_named|%1$s disse que esta empresa tem ligação com seus dados.
+add_section|Conhece outra?
+add_title|Adicionar empresa
+add_sub|Qualquer empresa que você ache que tem seus dados
+add_body|Procure o contato de privacidade ou proteção de dados no site da empresa. Costuma ficar no fim da página.
+add_body_by|%1$s citou esta empresa. Procure o contato de privacidade no site dela, em geral no fim da página.
+add_name|Nome da empresa
+add_email|E-mail de privacidade
+add_email_hint|Costuma começar com privacy@ ou dpo@
+add_form|Endereço do formulário na web
+add_form_hint|Só se não houver e-mail
+add_form_bad|Confira este endereço da web
+add_one|Adicione um e-mail ou um formulário na web
+add_go|Adicionar à minha lista
+add_remove|Remover esta empresa
+req_reply|Recebi uma resposta
+req_undo_sub|Tira da lista para você recomeçar
+undo_q|Isto tira da sua lista o pedido para %1$s.
+past_title|Rodadas anteriores
+st_stopped|Marketing parado, alguns registros mantidos. %1$s
+st_closed|Fechado por você em %1$s
+st_refused|Recusaram. Você pode insistir
+st_regulator|Com a autoridade
+more_title|Mais
+tl_title|O que aconteceu
+tl_letter|Mostrar a carta
+tl_reply|Mostrar a resposta
+tl_hide|Ocultar
+tl_form|Enviado pelo formulário da empresa.
+tl_regulator|Enviado pelo site da autoridade.
+tl_no_copy|Nenhuma cópia ficou no app.
+tr_asked|Pedido
+tr_chased|Lembrete
+tr_complained|Queixa
+tr_regulator|Autoridade
+tr_said|Etapa %1$d de %2$d: %3$s
+ex_wait|Eles têm um mês para responder. Se não responderem, o app tem um lembrete pronto.
+ex_wait_chased|O lembrete foi enviado. Se ainda não responderem, você pode fazer uma reclamação formal.
+ex_wait_chased_eu|O lembrete foi enviado. Se ainda não responderem, você pode ir à autoridade.
+ex_wait_complained|Eles precisam confirmar que receberam a reclamação em até 30 dias e tratá-la sem demora.
+ex_chase|O prazo deles acabou. Envie um lembrete e dê mais 14 dias.
+ex_push|Por lei, podem manter alguns registros, mas não para marketing. A próxima carta diz isso.
+ex_complain|O lembrete não funcionou. Por lei, agora precisam tratar uma reclamação formal.
+ex_regulator|Você deu todas as chances. Agora a autoridade pode agir.
+ex_with|A autoridade está com sua reclamação. Volte aqui quando tiver notícias dela ou da empresa.
+seen_check|Procure por você em %1$s
+seen_check_sub|Veja se você ainda está lá
+seen_q|Você ainda está lá?
+seen_q_body|Se você não está mais em %1$s, o app pode marcar como removido.
+seen_yes|Não estou mais
+seen_no|Ainda estou
+close_it|Fechar este pedido
+close_it_sub|Se preferir deixar assim
+close_q|Você não vai receber mais lembretes sobre %1$s. Pode reabrir depois.
+close_yes|Fechar
+reopen|Reabrir
+reopen_sub|Se seus dados voltarem ou a empresa errou
+a_sent|Você enviou o pedido
+a_chased|Você enviou um lembrete
+a_complained|Você fez uma reclamação formal
+a_regulator|Você reclamou à autoridade
+a_id|Você questionou a exigência de documento
+a_form|Você disse que não precisa de formulário
+a_info|Você enviou mais dados
+a_pushed|Você contestou a recusa
+a_reply|Eles responderam
+a_more_time|Disseram que precisam de mais tempo
+a_removed|Confirmaram que seus dados foram removidos
+a_seen_gone|Você verificou e não está mais lá
+a_nothing|Confirmaram que não têm nada
+a_refused|Eles recusaram
+a_stopped|Pararam o marketing, mas mantiveram alguns registros
+a_closed|Você fechou o pedido
+a_reopened|Você reabriu
+rp_title|Resposta de uma empresa
+rp_none|Você ainda não enviou pedidos, então esta resposta não corresponde a nenhum.
+rp_what|O que disseram?
+rp_body|Copie o e-mail da empresa e cole aqui. O app lê neste celular e sugere o que fazer.
+rp_paste|Colar a resposta
+rp_hand|Eu escolho
+rp_empty|Ainda não há nada para colar. Copie antes o e-mail da empresa.
+rp_share|Ou direto do seu app de e-mail
+rp_share_1|Selecione o texto do e-mail
+rp_share_1b|Depois escolha %1$s ou Compartilhar no menu que aparece.
+rp_share_2|Lido só neste celular
+rp_share_2b|Nada é enviado, e nada fica guardado se você não salvar.
+rp_theirs|A resposta
+rp_all|Mostrar tudo
+rp_who|De qual empresa é?
+rp_looks|Parece ser isto
+rp_choose|O que disseram?
+rp_check|É uma sugestão. Compare com o que eles escreveram.
+rp_wrong|Não é isso
+rp_unsure|O app não entendeu o que esta quer dizer. Escolha a opção mais próxima.
+rp_save|Salvar
+rp_save_next|Salvar e ver minha resposta
+q_removed|Removeram meus dados
+q_stopped|Pararam o marketing, mas mantiveram registros
+q_nothing|Não têm nada sobre mim
+q_id|Querem prova de quem eu sou
+q_link|Mandaram um link para confirmar
+q_form|Querem que eu use um formulário
+q_info|Precisam de mais dados
+q_refused|Recusaram
+q_more_time|Precisam de mais tempo
+q_received|Só disseram que receberam
+h_removed|Bom resultado. O pedido será marcado como concluído.
+h_stopped|Comum com agências de crédito, que por lei precisam manter alguns registros.
+h_nothing|O pedido será marcado como concluído.
+h_id|Só podem pedir isso se duvidarem mesmo de quem você é. A próxima carta diz isso.
+h_link|Volte ao e-mail e toque no link, mas só se tiver certeza de que veio deles.
+h_form|A lei não obriga você a usar um. A próxima carta diz isso.
+h_info|Na próxima tela você escolhe exatamente o que compartilhar.
+h_refused|Você pode insistir. A próxima carta estará pronta.
+h_more_time|Podem levar até dois meses a mais se explicarem por quê. O prazo vai mudar.
+h_received|Isso ainda não é uma resposta, então o prazo continua igual.
+src_title|De onde vieram seus dados
+src_none|Se citaram outra empresa, adicione aqui e o app ajuda você a escrever para ela também.
+src_body|A resposta cita estas. Cortar a fonte impede que seus dados voltem.
+src_add|Adicionar à minha lista
+src_added|Na sua lista
+src_asked|Você já escreveu para eles
+src_register|O registro eleitoral
+src_register_go|Impedir a venda
+src_register_done|Você já saiu do aberto
+src_other|Outra empresa
+src_other_sub|Adicione uma que eles citaram
+go_chase|Enviar um lembrete
+go_push|Contestar a recusa
+go_complain|Fazer reclamação formal
+go_regulator|Ir à autoridade
+f_chase|Enviar um lembrete
+f_id|Querem um documento
+f_form|Querem um formulário
+f_info|Enviar mais dados
+f_refused|Contestar a recusa
+f_complaint|Reclamação formal
+f_regulator|Ir à autoridade
+y_chase|Um lembrete curto e firme para %1$s. Dá mais 14 dias e inclui sua primeira carta.
+y_id|%1$s só pode pedir documento se duvidar mesmo de quem você é. Esta carta pede que usem o que já têm ou expliquem por que não basta.
+y_form|Você não precisa usar formulário. Esta carta diz a %1$s que seu e-mail vale e que o prazo já está correndo.
+y_info|Escolha só o que %1$s pediu. A carta diz para apagarem depois.
+y_refused|%1$s talvez precise manter alguns registros, mas não pode usá-los para marketing depois que você se opõe. Sem exceções.
+y_complaint|Isto torna tudo oficial. %1$s precisa confirmar o recebimento em até 30 dias e tratar o caso sem demora.
+y_regulator|A autoridade pode analisar como %1$s tratou seu pedido. É grátis e você não precisa de advogado.
+id_tip|Se o motivo for bom, envie o mínimo
+no_address|%1$s não informa um e-mail. A carta é copiada para você e depois o formulário abre para colar.
+copy_and_open|Copiar e abrir o formulário
+info_pick|O que enviar
+info_none|Eles já têm tudo o que você colocou no app.
+info_add|Adicionar um dado ao app
+the_wording|O texto
+reg_sent|Enviei minha reclamação
+rg_1|Salve seu histórico em PDF
+rg_1b|Todas as cartas e respostas, prontas para anexar
+rg_2|Copie o texto
+rg_2b|Cole onde perguntam o que aconteceu
+rg_3|Abra o site
+rg_3b|Preencha o formulário e anexe o PDF
+rg_3_de|Cada estado alemão tem a sua. Escolha o estado onde fica a empresa
+rg_wait|A ICO está com muita demanda, então a resposta pode levar vários meses.
+pdf_save|Salvar histórico em PDF
+pdf_save_sub|Todas as cartas e respostas em um arquivo
+pdf_saved|PDF salvo.
+pdf_failed|Não foi possível salvar o PDF ali. Tente outro lugar.
+pdf_title|Meu pedido de proteção de dados
+pdf_sub|Criado em %1$s
+pdf_firm|Organização
+pdf_contact|Contato usado
+pdf_me|Meu nome
+pdf_ref|Minha referência
+pdf_sent|Primeiro pedido
+pdf_shared|Dados que informei
+pdf_now|Situação atual
+pdf_now_open|Ainda sem solução
+pdf_letters|Cartas e respostas
+pdf_letters_sub|As cartas aparecem como foram escritas no app. As respostas, como foram coladas.
+pdf_page|Página %1$d de %2$d
+set_remind|Lembretes
+set_remind_q|Avise quando algo precisar de mim
+set_round_q|Pedir de novo às empresas
+set_round_sub|Só às que realmente tinham seus dados.
+round_never|Nunca
+round_months|A cada %1$d meses
+rem_off|Não
+rem_discreet|Discreto
+rem_full|Com detalhes
+rem_off_sub|Você verá o que está pendente ao abrir o app.
+rem_discreet_sub|Um lembrete simples que nunca diz do que se trata.
+rem_full_sub|Mostra o nome da empresa quando o celular está desbloqueado.
+rem_title|Quer um lembrete se uma resposta atrasar?
+rem_on|Os lembretes estão ligados
+rem_body|Ele não diz do que se trata. Você pode mudar isso em Ajustes.
+rem_go|Ligar lembretes
+rem_blocked|As notificações deste app estão bloqueadas nas configurações do celular.
+rem_unblock|Permitir notificações
+rem_channel|Lembretes
+rem_quiet|Um lembrete rápido
+rem_quiet_text|Há algo pronto para você ver.
+rem_ready|Seu próximo passo está pronto.
+p_sent|Enviei meu pedido
+p_chased|Enviei um lembrete
+p_complained|Fiz uma reclamação formal
+p_regulator|Reclamei à autoridade
+p_id|Questionei a exigência de documento
+p_form|Disse que não precisa de formulário
+p_info|Enviei os dados que pediram
+p_pushed|Contestei a recusa
+p_removed|Confirmaram que meus dados foram removidos
+p_seen_gone|Verifiquei e não estou mais lá
+p_closed|Fechei o pedido
+p_reopened|Reabri
+pdf_copy|Aqui vinha uma cópia do meu primeiro pedido.
+next_read|%1$s respondeu
+next_read_body|Leia o que disseram e escolha o que fazer depois.
+next_read_go|Ler
+welcome_restore|Tenho um backup
+sending|Enviando…
+send_now|Enviar agora
+send_open_instead|Abrir no meu app de e-mail
+all_title|Conferir e enviar
+all_body|Toque em uma empresa para ler a carta e escolher o que ela inclui. Desmarque as que você não quer contatar.
+all_done|Tudo pronto
+all_part|Algumas não foram
+all_retry|Tentar essas de novo
+all_wait|Mantenha o app aberto até terminar.
+all_sending|Enviando %1$d de %2$d…
+all_sent|Enviada
+all_failed|Não enviada
+me_offline|Sem conexão com a internet. Nada mudou.
+me_dropped|A conexão caiu antes de terminar. Olhe a pasta de enviados antes de tentar de novo, caso tenha ido.
+me_off|A chave da internet está desligada, então o app não pode se conectar.
+me_sign_in|Seu provedor não aceitou o endereço ou a senha de app. Confira os dois ou crie uma nova senha de app.
+me_refused|Seu provedor não aceitou o envio. Talvez limite os e-mails por dia, então tente mais tarde.
+me_not_safe|O app não conseguiu uma conexão segura e parou. Tente em outra rede.
+me_other|Algo deu errado no seu provedor. Tente de novo em alguns minutos.
+net_title|Internet e caixa de e-mail
+net_switch|Chave da internet
+net_off|Desligada. O app fica totalmente offline.
+net_on|Ligada. Só para sua caixa de e-mail.
+net_on_empty|Ligada, mas nada está conectado. Escolha seu provedor abaixo.
+net_q|Ficar offline ou conectar seu e-mail?
+net_a|Ficar offline
+net_a_sub|As cartas abrem no seu app de e-mail e você envia. O app começa assim.
+net_b|Conectar seu e-mail
+net_b_sub|O app envia todas as cartas de uma vez e acha as respostas para você.
+net_safe|Conectar é seguro?
+net_safe_body|Sim. Vai direto do seu celular ao seu provedor por uma conexão segura. Nada passa por nós.
+net_why|Começa desligada porque os apps da Torus são privados desde a concepção. Ficar online deve ser sempre escolha sua.
+net_stay|Ficar offline
+net_connect|Conectar meu e-mail
+net_change|Você pode mudar isso quando quiser em Ajustes.
+net_pick|Qual é o seu provedor?
+net_other|Outro provedor
+net_yours|Parece ser o seu
+net_ms|Outlook, Hotmail ou Live?
+net_ms_body|A Microsoft não deixa mais os apps se conectarem assim. Fique offline e envie pelo seu app do Outlook. O resto funciona igual.
+net_box|Sua caixa de e-mail
+net_checked|Última verificação: %1$s
+net_checking|Procurando respostas…
+net_never|Ainda não verificada
+net_check|Procurar respostas
+net_does|O que o app faz com ela
+net_d1|Envia suas cartas
+net_d1b|Só depois que você lê e toca em enviar.
+net_d2|Procura respostas
+net_d2b|Só das empresas para as quais você escreveu. Ao abrir o app, no máximo uma vez por hora, e quando você pedir.
+net_d3|Nunca muda sua caixa de e-mail
+net_d3b|Não apaga, move nem marca nada como lido.
+net_d4|O que uma senha de app abre
+net_d4b|Ela abre toda a sua caixa, por isso fica criptografada neste celular. Você pode cancelá-la no provedor quando quiser.
+net_forget|Desconectar meu e-mail
+net_forget_sub|Remove a senha de app deste celular
+net_forget_ask|A senha de app é removida deste celular e a chave da internet é desligada. Depois %1$s abre, para você cancelar a senha lá também.
+net_forget_ask_other|A senha de app é removida deste celular e a chave da internet é desligada. Cancele também no seu provedor.
+net_forget_yes|Desconectar
+con_what|O que é uma senha de app?
+con_what_body|É uma senha separada que seu provedor cria para um só app. A senha principal continua privada, e você pode cancelar esta quando quiser.
+con_make|Etapa 1: crie a senha
+con_open|Abrir a página do %1$s
+con_paste|Etapa 2: adicione aqui
+con_address|Endereço de e-mail
+con_password|Senha de app
+con_password_hint|Os espaços não importam
+con_paste_go|Colar
+con_imap|Servidor de entrada (IMAP)
+con_imap_hint|Por exemplo, imap.example.com
+con_smtp|Servidor de saída (SMTP)
+con_smtp_hint|Por exemplo, smtp.example.com
+con_port|Porta %1$d
+con_host_bad|Confira o nome do servidor
+con_ms|Endereços da Microsoft não conectam assim. Use seu app do Outlook.
+con_testing|Verificando se funciona…
+con_go|Conectar
+con_kept|Criptografada neste celular. Nunca entra em um backup.
+note_gmail|Contas de trabalho ou escola e contas com Proteção Avançada podem não oferecer senhas de app.
+note_yahoo|Algumas contas não têm senhas de app. Se a opção não aparecer, fique offline e envie pelo seu app de e-mail.
+note_icloud|Se você mudar a senha principal da Apple, todas as senhas de app são canceladas. Será preciso criar outra.
+note_fastmail|O plano Basic não inclui senhas de app.
+fd_spam|Encontrada no spam, %1$s
+fd_from|De %1$s, %2$s
+fd_other|O app não conhece este endereço como sendo de %1$s. Cuidado com os links.
+fd_in_spam|Estava na sua pasta de spam.
+fd_files|Há um anexo. Abra o e-mail no seu próprio app para ver.
+fd_not|Não é resposta ao meu pedido
+form_how|Como preencher
+form_message|Mensagem para eles
+form_message_sub|Se o formulário tiver um campo para isso
+id_tip_b|Veja como cobrir os dados de que não precisam.
+id_title|Enviar documento com segurança
+id_body|Uma empresa só pode pedir documento se duvidar mesmo de quem você é. Se enviar, mostre o mínimo.
+id_first|Pergunte o que mais aceitam
+id_first_b|Muitas empresas confirmam pelo seu e-mail ou por um endereço antigo. Tente isso primeiro.
+id_cover|O que cobrir
+id_c1|Cubra isto
+id_c1b|Foto, assinatura e qualquer número de passaporte, habilitação ou conta.
+id_c2|Deixe isto à mostra
+id_c2b|Seu nome e o endereço ou a data que precisam conferir. Nada mais.
+id_how|Como cobrir com o Torus Gallery
+id_blur|Use preto sólido, não desfoque nem caneta transparente. Às vezes dá para decifrar o que está desfocado.
+id_open|Abrir o Torus Gallery
+id_get|Baixar o Torus Gallery
+lk_prompt|Desbloquear o Delist Me
+lk_prompt_sub|Use sua digital ou o PIN do celular
+lk_use_password|Usar senha
+lk_title|%1$s está bloqueado
+lk_open|Desbloquear
+lk_password|Senha
+lk_show|Mostrar senha
+lk_hide|Ocultar senha
+lk_finger|Usar digital
+lk_finger_on|Digital
+lk_finger_on_sub|Desbloqueie com a digital além da senha
+lk_finger_gone|O desbloqueio por digital foi desligado porque as digitais deste celular mudaram. Use sua senha.
+lk_finger_failed|Não foi possível ligar a digital. Tente de novo.
+lk_wrong|A senha não está certa.
+lk_memory|O celular ficou sem memória. Feche outros apps e tente de novo.
+lk_broken|O app não conseguiu abrir os dados. Reinicie o celular e tente de novo.
+lk_too_many|Muitas tentativas erradas. Tente em %1$s.
+lk_wait_s|%1$d segundos
+lk_wait_m|%1$d minutos
+lk_forgot|Esqueceu a senha?
+lk_forgot_body|Ela não pode ser redefinida, porque só você sabe. Você pode apagar o app, recomeçar e restaurar um backup, se tiver.
+lk_erase|Apagar e recomeçar
+lk_waiting|Desbloqueie para ler a resposta que você compartilhou.
+lk_body|Adicione um bloqueio se outras pessoas usam seu celular. Fica desligado até você ligar.
+lk_off|Não
+lk_off_sub|Seus dados continuam criptografados
+lk_phone|Digital ou PIN do celular
+lk_phone_sub|Usa o mesmo bloqueio do celular
+lk_own|Senha própria
+lk_own_sub|A mais forte. Protege mesmo se alguém souber o PIN do celular
+lk_no_screen_lock|Seu celular não tem bloqueio de tela. Crie um nas configurações do celular ou use uma senha separada.
+lk_change|Mudar senha
+lk_when|Bloquear ao sair do app
+lk_when_sub|Sempre bloqueia quando o app é fechado de vez.
+lk_now|Na hora
+lk_mins|%1$d min
+lk_current|Primeiro, sua senha atual
+lk_own_body|Você vai precisar dela sempre que abrir o app. Três ou quatro palavras sem relação são fáceis de lembrar e difíceis de adivinhar.
+lk_new|Nova senha
+lk_new_hint|Pelo menos 8 caracteres
+lk_again|Digite de novo
+lk_differ|As duas senhas não são iguais
+lk_sure|Entendo que não dá para recuperar se eu esquecer
+lk_backup|Faça também um backup, caso você esqueça
+str_0|Fácil demais de adivinhar. Tente algo mais longo.
+str_1|Pode ser mais forte. Adicione outra palavra.
+str_2|Boa
+str_3|Muito forte
+set_safe|Privacidade e segurança
+set_net_off|Desligada. Totalmente offline
+set_net_on|Ligada, sem e-mail conectado
+set_lock|Bloqueio do app
+set_backup|Backup
+set_backup_sub|Um arquivo com senha que fica com você
+bk_body|Salve tudo em um arquivo protegido, para um celular novo ou caso este se perca.
+bk_go|Escolher onde salvar
+bk_saved|Backup salvo
+bk_failed|Não foi possível salvar o backup ali. Tente outro lugar.
+bk_in|O que tem nele
+bk_in_sub|Seus dados, empresas, pedidos e respostas
+bk_out|O que fica de fora
+bk_out_sub|A senha do e-mail, o bloqueio do app e as respostas não lidas
+bk_warn|Guarde bem a senha
+bk_warn_sub|Ninguém abre o arquivo sem ela, nem nós
+bk_back|Já tem um?
+bk_restore|Restaurar um backup
+bk_restore_sub|Traga tudo de volta de um arquivo
+bk_restore_body|Escolha o arquivo de backup e digite a senha que você deu a ele.
+bk_replaces|Isto substitui tudo o que está no app agora. Faça um backup antes se quiser guardar.
+bk_choose|Escolher o arquivo
+bk_replace|Substituir e restaurar
+bk_got|Arquivo escolhido
+bk_got_sub|Agora digite a senha dele
+bk_password|Senha do backup
+bk_wrong|Essa senha não abre este backup.
+bk_not|Não é um backup do Delist Me, ou está danificado. Escolha outro arquivo.
+bk_unread|Não foi possível ler esse arquivo. Tente outro.
+oo_title|Propaganda e ligações
+oo_home|Listas oficiais gratuitas contra ligações e cartas de venda
+oo_body|Estas listas oficiais gratuitas avisam às empresas para não escreverem nem ligarem para você. Use junto com seus pedidos.
+oo_open|Abrir o site
+oo_more|Ler mais
+oo_did|Já fiz isto
+oo_undo|Marcar como não feito
+oo_done|Feito em %1$s
+oo_done_until|Feito em %1$s. Vence em %2$s, então refaça nessa data.
+oo_text|Enviar SMS grátis
+oo_no_text|Este celular não envia SMS. Use o site.
+oo_rm_mail|Pedir o formulário por e-mail
+oo_mps|Cartas com seu nome
+oo_mps_b|O Mailing Preference Service impede a maior parte da propaganda enviada a você. Leva até 3 meses para ter efeito total.
+oo_tps|Ligações de venda
+oo_tps_b|O Telephone Preference Service cobre fixos e celulares. Leva até 28 dias. Para incluir um celular, envie o SMS que o app escreve para você.
+oo_rm|Folhetos do carteiro
+oo_rm_b|A Royal Mail envia um formulário para assinar e devolver. Leva até 6 semanas, dura 2 anos e vale para todos no seu endereço.
+oo_yc|Outros folhetos
+oo_yc_b|“Your Choice” cobre folhetos de empresas associadas. Leva cerca de 12 semanas e dura 2 anos.
+oo_fps|Instituições de caridade
+oo_fps_b|O Fundraising Preference Service impede o contato das instituições que você indicar. Cobre as registradas na Inglaterra, no País de Gales e na Irlanda do Norte, e leva até 28 dias.
+oo_de1|Propaganda pelo correio
+oo_de1_b|“Ich habe die Wahl” impede a propaganda enviada em seu nome. É grátis e dura 5 anos.
+oo_de2|Ligações, SMS e e-mail
+oo_de2_b|A Robinsonliste cobre ligações, SMS, e-mails e cartas de empresas associadas.
+oo_at|Propaganda pelo correio
+oo_at_b|A Robinsonliste impede a propaganda enviada em seu nome.
+oo_fr|Ligações de venda
+oo_fr_b|Desde 11 de agosto de 2026, na França as empresas só podem ligar para você com seu consentimento. Não há mais lista para entrar.
+oo_it|Ligações e cartas
+oo_it_b|O Registro delle Opposizioni cobre ligações e cartas de venda. É grátis.
+oo_es|Ligações, cartas, SMS e e-mail
+oo_es_b|A Lista Robinson é gratuita. Leva de 2 a 3 meses para ter efeito total.
+oo_nl|Propaganda pelo correio
+oo_nl_b|O Postfilter impede a propaganda enviada em seu nome. Você escolhe por quanto tempo.
+oo_be|Ligações de venda
+oo_be_b|A lista “Do not call me” cobre fixos e celulares.
+oo_se|Ligações de venda
+oo_se_b|O NIX-Telefon impede ligações de venda para o seu número.
+oo_texts|SMS de spam
+oo_texts_b|Encaminhe qualquer SMS de spam para 7726. É grátis e ajuda sua operadora a bloquear o remetente. Não responda ao próprio SMS.
+oo_limits|O que elas não impedem
+oo_limits_b|Golpistas ignoram estas listas. Empresas das quais você já é cliente podem contatar você até você mandar parar.
+pr_2on|Internet só para seu e-mail
+pr_2onb|Você ligou isto. Conecta direto ao seu provedor e a mais nada.
+pr_6|Bloqueio do app
+pr_6on|Ligado. O app precisa ser desbloqueado antes de mostrar algo.
+pr_6off|Desligado. Toque para adicionar digital, PIN ou senha.
+P next_write|one=Escreva para %d empresa|other=Escreva para %d empresas
+P write_all|one=Escrever para %d empresa|other=Escrever para todas as %d empresas
+P fin_body|one=%d pedido está a caminho. A empresa tem um mês para responder.|other=%d pedidos estão a caminho. Cada empresa tem um mês para responder.
+P all_go|one=Enviar %1$d carta|other=Enviar %1$d cartas
+P all_result|one=%1$d carta enviada. O app avisa quando a resposta for esperada.|other=%1$d cartas enviadas. O app avisa quando as respostas forem esperadas.
+P all_forms|one=%2$s só aceita pedidos pelo próprio formulário. Isso vem a seguir.|other=%2$s só aceitam pedidos pelos próprios formulários. Isso vem a seguir.
+P all_forms_go|one=Preencher %1$d formulário agora|other=Preencher os %1$d formulários agora
+A steps_gmail
+- Abra a página abaixo e entre na sua Conta do Google.
+- Se disser que as senhas de app não estão disponíveis, ative antes a verificação em duas etapas e volte.
+- Digite um nome, como Delist Me, e toque em Criar.
+- Copie as 16 letras mostradas e cole abaixo.
+A steps_yahoo
+- Abra a página abaixo e entre.
+- Em “External connections”, toque em “Create app password”.
+- Digite um nome, como Delist Me, e gere a senha.
+- Copie a senha mostrada e cole abaixo.
+A steps_icloud
+- Abra a página abaixo e entre na sua Conta Apple.
+- Vá em “Início de Sessão e Segurança” e depois em “Senhas de Apps”.
+- Gere uma nova e digite um nome, como Delist Me.
+- Copie a senha mostrada e cole abaixo.
+A steps_virgin
+- Abra o app ou o site My Virgin Media e entre.
+- Vá em “Account settings” e depois em “Account details”.
+- Em “Virgin Media Mail”, escolha “Manage” e depois “Generate new App password”.
+- Copie a senha mostrada e cole abaixo.
+A steps_aol
+- Abra a página abaixo e entre.
+- Em “Account Security”, toque em “Generate app password” e depois em “Get Started”.
+- Digite um nome, como Delist Me, e gere a senha.
+- Copie a senha mostrada e cole abaixo.
+A steps_fastmail
+- Abra a página abaixo e entre.
+- Vá em “Settings” e depois em “Privacy & Security”.
+- Crie uma senha de app para e-mail (IMAP e SMTP).
+- Copie a senha mostrada e cole abaixo.
+A steps_other
+- Entre no site do seu provedor de e-mail.
+- Nas configurações de segurança, crie uma senha de app. Alguns provedores usam a senha normal do e-mail.
+- Procure “configurações IMAP” na ajuda para achar os dois nomes de servidor.
+- Adicione tudo abaixo.
+A steps_id
+- Fotografe o documento e abra a foto no Torus Gallery.
+- Toque em “Edit” e depois em “Draw”.
+- Escolha preto e a caneta “Thick”.
+- Risque cada dado até nada aparecer.
+- Toque em “Save as a copy” para manter o original.
+- Envie a cópia, nunca o original.
+A form_any
+- Abra o formulário com o botão abaixo.
+- Volte aqui para copiar cada dado e cole lá.
+- Deixe em branco tudo o que for opcional.
+- Envie o formulário e marque aqui que você enviou.
+A form_192
+- Abra o formulário com o botão abaixo.
+- Copie nome, código postal e e-mail. O telefone é opcional, então deixe em branco.
+- Resolva a conta simples e envie o formulário.
+- Abra o e-mail que mandarem e toque no link. Nada é removido antes disso.
+- Se você já morou em outro lugar, preencha de novo para cada endereço antigo.
+A form_liveramp
+- Abra o formulário com o botão abaixo.
+- Escolha primeiro “Objection Request”. Assim param de usar seus dados a partir de agora.
+- Depois envie outro formulário com “Erasure Request”, que apaga o que já têm.
+- Copie só os dados que o formulário pede.
+A form_epsilon
+- Abra o formulário com o botão abaixo.
+- Escolha primeiro o país onde você mora.
+- Escolha a opção de apagar seus dados.
+- Copie só os dados que o formulário pede.
