@@ -42,5 +42,5 @@ jobs:
       - name: Compare
         run: |
           sha256sum published/*.apk
-          git show origin/main:.github/verify_apk.py > /tmp/verify_apk.py 2>/dev/null || cp .github/verify_apk.py /tmp/verify_apk.py
+          git show FETCH_HEAD:.github/verify_apk.py > /tmp/verify_apk.py 2>/dev/null || cp .github/verify_apk.py /tmp/verify_apk.py
           python3 /tmp/verify_apk.py published/*.apk DelistMe/app/build/outputs/apk/release/app-release-unsigned.apk

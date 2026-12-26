@@ -14,7 +14,7 @@ Delist Me is free and open source under the [GNU GPL version 3](LICENSE), with t
 
 - **Source code:** the [`DelistMe/`](DelistMe/) folder.
 - **How it is secured:** [SECURITY.md](SECURITY.md) explains what it protects against and how.
-- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds Delist Me from this code and confirms the published APK matches it file for file (apart from its signature).
+- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds Delist Me from this code and confirms the published APK matches it file for file. Only the signature may differ, and two start-up speed hints that hold no code.
 - **Forks are welcome,** but they must keep the credit "Based on Delist Me by Jonathan Jackson – torusapps.com" in their About screen, use their own name and icon, and stay under GPL-3.0.
 - **A firm's contact out of date?** They are in [`firms.json`](DelistMe/app/src/main/assets/firms.json). Please tell us in the community below.
 - **Questions and ideas:** [Torus Apps community](https://github.com/CustomGPTer/torus-community/discussions).

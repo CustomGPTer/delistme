@@ -33,7 +33,7 @@ It can't protect a phone that is already controlled by someone else, and it can'
 
 ## Check the APK matches this code
 
-The **Verify release** workflow builds Delist Me from this source and compares every file inside the published APK with its own build. The only files allowed to differ are in `META-INF`, which holds the build and signature notes. You can run the same check yourself with `.github/verify_apk.py`.
+The **Verify release** workflow builds Delist Me from this source and compares every file inside the published APK with its own build. Two things are allowed to differ: `META-INF`, which holds the build and signature notes, and two start-up speed hints in `assets/dexopt`, which hold no code. You can run the same check yourself with `.github/verify_apk.py`.
 
 ## Reporting a problem
 
